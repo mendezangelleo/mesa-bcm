@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mesa BCM</title>
+<meta name="theme-color" content="#3d2580">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#130d1f);--ink:light-dark(#1d1430,#f1ebf8);--mute:light-dark(#62577a,#b3a8c7);--hem:#3d2580;--hem2:light-dark(#efe8fa,#1f1633);--line:light-dark(#ddd2ee,#3a2e52);--eos:light-dark(#d9456f,#ff7ba0);--card:light-dark(#fff,#1a1229);--ok:light-dark(#1f7a55,#5fd3a0);--mid:light-dark(#b0700a,#f2b84b);--bad:light-dark(#c02a4f,#ff7b98)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+button,select,input,textarea{font:inherit;color:inherit}
+.btn{min-height:46px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
+.btn.p{background:var(--hem);border-color:var(--hem);color:#fff}.btn.e{background:var(--eos);border-color:var(--eos);color:#fff}
+.btn:disabled{opacity:.5}
+.btn:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--eos);outline-offset:2px}
+select,input,textarea{min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);padding:8px 12px;font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mute{color:var(--mute)}.small{font-size:14px}
+header{background:var(--hem);color:#fff}
+header .wrap{padding-block:22px 18px}
+header h1{font-size:clamp(26px,5vw,38px)}
+header p{margin:6px 0 0;color:#e2d8f7}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.stats b{display:block;font:700 clamp(22px,6vw,30px)/1 Sora;color:#fff}.stats span{font-size:12px;color:#d6c9f2;line-height:1.2;display:block;margin-top:4px}
+.stats .hot b{color:#ff9bb8}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:14px 12px 11px;text-decoration:none;color:var(--mute);font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--eos)}
+main{padding:22px 0 60px}
+section.v{display:none}section.v.on{display:block}
+.v h2{font-size:26px;margin-bottom:6px}
+.lead{color:var(--mute);margin:0 0 16px}
+.card{border:1.5px solid var(--line);border-radius:16px;background:var(--card);padding:18px;margin-top:14px}
+.today{border-color:var(--eos);box-shadow:0 0 0 3px color-mix(in srgb,var(--eos) 20%,transparent)}
+.msg{background:var(--hem2);border-radius:14px;padding:14px 16px;margin-top:14px;font-size:18px}
+.bar{height:8px;border-radius:9px;background:var(--hem2);overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;background:var(--ok)}
+.tp{margin-top:10px}.tp .nm{display:flex;justify-content:space-between;gap:8px;font-size:15px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:14px;color:var(--mute);margin-bottom:10px}
+.pill{border-radius:99px;padding:1px 10px;font-weight:700;font-size:13px;background:var(--hem2);color:var(--ink)}.pill.or{background:var(--eos);color:#fff}
+.qt{white-space:pre-line;font-size:20px;line-height:1.5}
+.follow{border-left:4px solid var(--eos);padding:6px 0 6px 12px;margin-top:12px}
+textarea.ans{width:100%;min-height:150px;margin-top:12px;line-height:1.5}
+.partial{font-style:italic;color:var(--mute);min-height:1.4em;font-size:15px}
+.timer{font:700 22px/1 Sora;font-variant-numeric:tabular-nums}.timer.out{color:var(--bad)}
+.res{margin-top:14px;border-radius:14px;background:var(--hem2);padding:16px}
+.res .nota{font:700 42px/1 Sora}
+.res h4{margin:12px 0 4px;font-family:Sora;font-size:15px}.res ul{margin:0;padding-left:20px}
+.aliento{margin-top:12px;font-weight:600;color:var(--eos)}
+.rec{background:var(--eos)!important;border-color:var(--eos)!important;color:#fff}
+.spin{display:inline-block;width:16px;height:16px;border:2.5px solid currentColor;border-right-color:transparent;border-radius:50%;animation:sp .8s linear infinite;vertical-align:-3px}
+@keyframes sp{to{transform:rotate(1turn)}}
+.prog{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.warn{background:color-mix(in srgb,var(--mid) 15%,var(--card));border:1.5px solid var(--mid);border-radius:12px;padding:12px 14px;margin-top:12px}
+.bl{list-style:none;padding:0;margin:12px 0 0}.bl li{border-bottom:1px solid var(--line);padding:10px 0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--line);margin-right:6px}.d0{background:var(--bad)}.d1{background:var(--mid)}.d2{background:var(--ok)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <h1>Mesa BCM</h1>
+ <p id="hello">Practicá el final como si estuvieras en la mesa.</p>
+ <div class="stats">
+  <div class="hot"><b id="sDays">–</b><span id="sDaysL">días para el final</span></div>
+  <div><b id="sStreak">0</b><span>días seguidos</span></div>
+  <div><b id="sDone">0</b><span>preguntas practicadas</span></div>
+  <div><b id="sAvg">–</b><span>nota promedio</span></div>
+ </div>
+</div></header>
+<nav><div class="wrap">
+ <a href="#hoy">Hoy</a><a href="#oral">Oral</a><a href="#mesa">Mesa completa</a><a href="#escrito">Escrito</a><a href="#progreso">Progreso</a><a href="#ajustes">Ajustes</a>
+</div></nav>
+<main class="wrap">
+<div id="setupWarn"></div>
+
+<section class="v" id="v-hoy">
+ <h2>Hoy</h2>
+ <div class="msg" id="motiv"></div>
+ <div id="todayCard"></div>
+ <h3 style="margin-top:22px">El plan</h3>
+ <div id="plan"></div>
+ <div class="row" style="margin-top:14px"><a class="btn" id="icsBtn" download="plan-final-bcm.ics">Descargar plan para el calendario</a></div>
+ <p class="small mute">Abrí el archivo en el celular para sumar cada bloque de estudio con recordatorio a tu calendario.</p>
+</section>
+
+<section class="v" id="v-oral">
+ <h2>Examinador oral</h2>
+ <p class="lead">Escuchá la pregunta, respondé en voz alta y pedí la corrección. El examinador corrige según el Lodish y el Alberts y te repregunta como en la mesa.</p>
+ <div class="row"><select id="oTopic" aria-label="Tema"></select><button class="btn p" id="oNext">Nueva pregunta</button></div>
+ <div id="oBox"></div>
+</section>
+
+<section class="v" id="v-mesa">
+ <h2>Mesa completa</h2>
+ <p class="lead">Tres preguntas orales de temas distintos, una detrás de otra, como en el final. Al terminar, nota de la mesa.</p>
+ <button class="btn p" id="mStart">Empezar mesa</button>
+ <div id="mBox"></div>
+</section>
+
+<section class="v" id="v-escrito">
+ <h2>Simulacro escrito</h2>
+ <p class="lead">Cuatro preguntas de temas distintos y una hora de reloj. Al entregar, corrección pregunta por pregunta.</p>
+ <div class="row"><button class="btn p" id="eStart">Armar examen</button><span class="timer" id="eTimer">60:00</span><button class="btn e" id="eSubmit" hidden>Entregar</button></div>
+ <div id="eList"></div><div id="eSum"></div>
+</section>
+
+<section class="v" id="v-progreso">
+ <h2>Progreso por tema</h2>
+ <p class="lead">Verde: preguntas con 7 o más. Los temas en rojo son los que hay que repasar en NotebookLM.</p>
+ <div class="prog" id="prog"></div>
+ <h3 style="margin-top:22px">Últimas respuestas</h3>
+ <ul class="bl" id="hist"></ul>
+</section>
+
+<section class="v" id="v-ajustes">
+ <h2>Ajustes</h2>
+ <div class="card">
+  <h3>Clave de Gemini</h3>
+  <p class="small mute">Se guarda solo en este navegador. No se sube a ningún lado.</p>
+  <div class="row"><input id="kKey" type="password" placeholder="Pegá la API key" style="flex:1" autocomplete="off"><button class="btn p" id="kSave">Guardar y probar</button></div>
+  <p class="small" id="kStatus"></p>
+  <label class="small mute">Modelo <input id="kModel" value="gemini-flash-latest" style="width:220px"></label>
+ </div>
+ <div class="card">
+  <h3>Voz</h3>
+  <div class="row"><select id="vVoice" aria-label="Voz"></select><label class="row small"><input type="checkbox" id="vAuto"> Leer cada pregunta automáticamente</label></div>
+ </div>
+ <div class="card">
+  <h3>Banco de preguntas</h3>
+  <p class="small mute" id="bankInfo"></p>
+  <input type="file" id="bankFile" accept=".json">
+ </div>
+ <div class="card">
+  <h3>Borrar progreso</h3>
+  <button class="btn" id="reset">Empezar de cero</button>
+ </div>
+</section>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+let S=Object.assign({r:{},log:[],days:[]},LS('mesa.v1')||{});
+const save=()=>LS('mesa.v1',S);
+const EXAM=new Date(2026,11,16);
+const SHORT=['Proteínas','Membranas y lípidos','Transporte','Compartimientos','Tráfico vesicular','Núcleo y genoma','Regulación génica','Señalización','Técnicas de ADN','Microscopía','Citoesqueleto','Replicación y reparación','Ciclo celular','Uniones y matriz','Apoptosis','Autofagia','Meiosis y fecundación','Diferenciación','Cáncer'];
+const PLAN=[[9,[0,1],'Armar rutina y arrancar'],[10,[2,3,4],''],[11,[5,6,8,9],''],[12,[7,10,13],''],[13,[11,12,16],'Ciclo celular es lo más preguntado'],[14,[14,15,17,18],''],[15,[],'Mesa completa a la mañana, escrito a la tarde, repaso de lo rojo y dormir temprano']];
+const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
+const dkey=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+let B=[],Q=[],G=[];
+
+/* ---------- Gemini ---------- */
+const key=()=>LS('mesa.key')||'';
+const model=()=>(LS('mesa.model')||'gemini-flash-latest').trim();
+async function gemini(system,user){
+ const k=key();if(!k)throw new Error('Falta la clave de Gemini (pestaña Ajustes).');
+ const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model())}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':k},
+  body:JSON.stringify({systemInstruction:{parts:[{text:system}]},contents:[{role:'user',parts:[{text:user}]}],generationConfig:{responseMimeType:'application/json'}})});
+ const j=await r.json().catch(()=>({}));
+ if(!r.ok)throw new Error(j.error?.message||('Error '+r.status));
+ const t=j.candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('')||'';
+ const m=t.match(/\{[\s\S]*\}/);return JSON.parse(m?m[0]:t)}
+function guide(ti){const g=G[ti];return g?`GUÍA DEL TEMA "${g.tema}" (basada en Lodish 7.ª ed. y Alberts 5.ª ed.):\n- ${g.claves.join('\n- ')}\nErrores típicos: ${g.errores.join('; ')}`:''}
+const SYS=ti=>`Sos profesor examinador de la materia Biología Celular y Molecular de la Facultad de Farmacia y Bioquímica (UBA). La bibliografía obligatoria es Lodish, Biología Celular y Molecular, 7.ª ed., y Alberts, Biología Molecular de la Célula, 5.ª ed. Corregís con el criterio y la terminología de esos libros; usá la guía del tema como referencia principal y completá con el contenido estándar de esos libros. Sos exigente pero cálido: la alumna se está preparando para su final y necesita confianza. Español rioplatense.\n\n${guide(ti)}`;
+const FORMAT=`Devolvé SOLO JSON: {"nota": entero 0-10, "veredicto": "una frase", "bien": ["lo correcto"], "falto": ["conceptos clave ausentes"], "errores": ["afirmaciones incorrectas con su corrección"], "repregunta": "una repregunta breve como en el oral", "clave": "respuesta modelo en 4 a 8 líneas que empiezan con •", "aliento": "una frase breve de ánimo, concreta sobre lo que hizo bien"}`;
+async function evaluate(q,ans,mode,follow){
+ const u=`Final ${mode}. ${follow?`Pregunta original: "${q.t}". Repregunta: "${follow}".`:`Pregunta: "${q.t}"`}\nRespuesta de la alumna: """${ans||'(no respondió)'}"""\nSi está vacía o dice que no sabe, nota 0-2 y enseñale el tema en la clave.\n${FORMAT}`;
+ return gemini(SYS(q.ti),u)}
+
+/* ---------- Voz ---------- */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let voices=[];
+function loadVoices(){voices=(speechSynthesis.getVoices()||[]).filter(v=>/^es/i.test(v.lang));const sel=$('#vVoice');const cur=LS('mesa.voice');
+ sel.innerHTML=voices.length?voices.map(v=>`<option ${v.name===cur?'selected':''}>${esc(v.name)}</option>`).join(''):'<option>Voz del sistema</option>'}
+if('speechSynthesis' in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+function speak(t){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);const v=voices.find(x=>x.name===$('#vVoice').value)||voices.find(x=>/es-AR/i.test(x.lang))||voices[0];if(v){u.voice=v;u.lang=v.lang}else u.lang='es-AR';u.rate=.98;speechSynthesis.speak(u)}
+function mic(btn,ta,partial){if(!SR){btn.hidden=true;return}let rec=null;
+ btn.onclick=()=>{if(rec){rec.stop();return}speechSynthesis.cancel();rec=new SR();rec.lang='es-AR';rec.continuous=true;rec.interimResults=true;
+  rec.onresult=e=>{let fin='',tmp='';for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)fin+=r[0].transcript;else tmp+=r[0].transcript}if(fin)ta.value=(ta.value?ta.value.trimEnd()+' ':'')+fin.trim();partial.textContent=tmp};
+  rec.onend=()=>{rec=null;btn.textContent='Responder hablando';btn.classList.remove('rec');partial.textContent=''};
+  rec.onerror=ev=>{partial.textContent=ev.error==='not-allowed'?'Permití el micrófono para responder hablando.':''};
+  rec.start();btn.textContent='Terminar de hablar';btn.classList.add('rec')}}
+
+/* ---------- Selección ---------- */
+function weight(q){let x=1+q.oral*.5+q.rep*.8;const r=S.r[q.id];if(r!==undefined){const n=r.n;x*=n<4?4:n<7?2:.3}return x}
+function pick(list,avoid){const l=list.filter(q=>q!==avoid);if(!l.length)return null;let tot=l.reduce((a,q)=>a+weight(q),0),r=Math.random()*tot;for(const q of l){r-=weight(q);if(r<=0)return q}return l[l.length-1]}
+function todayTopics(){const t=today();const p=PLAN.find(x=>t.getMonth()===11&&t.getDate()===x[0]);return p&&p[1].length?p[1]:null}
+function pool(v){if(v==='hoy'){const tt=todayTopics();return tt?Q.filter(q=>tt.includes(q.ti)):Q}if(v==='all')return Q;if(v==='red')return Q.filter(q=>S.r[q.id]&&S.r[q.id].n<7);return Q.filter(q=>q.ti===+v)}
+function topicOpts(){$('#oTopic').innerHTML='<option value="hoy">Temas de hoy</option><option value="all">Todos los temas</option><option value="red">Lo que me salió mal</option>'+B.map((t,i)=>`<option value="${i}">${esc(SHORT[i]||t.name)}</option>`).join('')}
+
+/* ---------- Registro ---------- */
+function record(q,nota,mode){S.r[q.id]={n:nota,t:Date.now()};S.log.unshift({id:q.id,ti:q.ti,n:nota,m:mode,t:Date.now()});S.log=S.log.slice(0,300);const k=dkey(today());if(!S.days.includes(k))S.days.push(k);save();stats()}
+function streak(){let s=0,d=today();if(!S.days.includes(dkey(d)))d=new Date(d.getTime()-864e5);while(S.days.includes(dkey(d))){s++;d=new Date(d.getTime()-864e5)}return s}
+function stats(){const d=Math.round((EXAM-today())/864e5);$('#sDays').textContent=d>0?d:d===0?'Hoy':'✓';$('#sDaysL').textContent=d>1?'días para el final':d===1?'día para el final':d===0?'¡es hoy, a romperla!':'final rendido';
+ $('#sStreak').textContent=streak();$('#sDone').textContent=S.log.length;const ns=S.log.slice(0,30).map(x=>x.n);$('#sAvg').textContent=ns.length?(ns.reduce((a,b)=>a+b,0)/ns.length).toFixed(1):'–'}
+
+/* ---------- Tarjeta de pregunta (oral) ---------- */
+function meta(q){return `<span class="pill">${esc(SHORT[q.ti]||'')}</span><span class="pill ${q.oral?'or':''}">${q.oral?'Oral':'Escrito'}</span><span>${esc(q.src)}${q.prof?' · '+esc(q.prof):''}</span>`}
+const list=a=>a&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="small mute" style="margin:0">Nada para marcar.</p>';
+function resHTML(r){return `<div class="res"><div class="row"><span class="nota">${esc(r.nota)}/10</span><span>${esc(r.veredicto)}</span></div><h4>Bien</h4>${list(r.bien)}<h4>Faltó</h4>${list(r.falto)}${r.errores&&r.errores.length?`<h4>Errores</h4>${list(r.errores)}`:''}<h4>Respuesta modelo</h4><div style="white-space:pre-line">${esc(r.clave)}</div>${r.aliento?`<p class="aliento">${esc(r.aliento)}</p>`:''}</div>`}
+function oralCard(box,q,onDone,label){
+ let follow='',timer=null,left=180,first=null;
+ box.innerHTML=`<div class="card">${label?`<p class="small mute" style="margin:0 0 6px">${esc(label)}</p>`:''}<div class="meta">${meta(q)}</div><div class="qt"></div><div class="fl"></div>
+ <div class="row" style="margin-top:14px"><button class="btn sp">Escuchar</button><button class="btn tb">Arrancar 3 min</button><span class="timer">3:00</span></div>
+ <textarea class="ans" placeholder="Respondé en voz alta con el micrófono, o escribí acá."></textarea><div class="partial"></div>
+ <div class="row"><button class="btn mic">Responder hablando</button><button class="btn e ev">Corregir</button></div><div class="out"></div></div>`;
+ const c=box.firstElementChild,ta=c.querySelector('.ans'),T=c.querySelector('.timer');c.querySelector('.qt').textContent=q.t;
+ const draw=()=>{T.textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`;T.classList.toggle('out',left<=0)};
+ const startT=()=>{if(timer)return;c.querySelector('.tb').textContent='Pausar';timer=setInterval(()=>{left--;draw();if(left<=0){clearInterval(timer);timer=null;T.textContent='Tiempo'}},1000)};
+ c.querySelector('.tb').onclick=()=>{if(timer){clearInterval(timer);timer=null;c.querySelector('.tb').textContent='Seguir'}else startT()};
+ c.querySelector('.sp').onclick=()=>speak(follow||q.t);
+ mic(c.querySelector('.mic'),ta,c.querySelector('.partial'));
+ if($('#vAuto').checked)setTimeout(()=>speak(q.t),300);
+ c.querySelector('.ev').onclick=async e=>{const b=e.currentTarget;b.disabled=true;b.innerHTML='<span class="spin"></span> Corrigiendo…';clearInterval(timer);timer=null;
+  try{const r=await evaluate(q,ta.value.trim(),'oral',follow);if(first===null){first=+r.nota||0;record(q,first,'oral')}
+   const out=c.querySelector('.out');out.innerHTML=resHTML(r)+`<div class="row" style="margin-top:12px">${r.repregunta&&!follow?'<button class="btn p re">Responder la repregunta</button>':''}<button class="btn rd">Escuchar corrección</button><button class="btn nx">${onDone?'Siguiente':'Otra pregunta'}</button></div>`;
+   out.querySelector('.rd').onclick=()=>speak(`${r.nota} de 10. ${r.veredicto}. ${(r.falto||[]).length?'Te faltó: '+r.falto.join('. '):''}. ${r.aliento||''}`);
+   const re=out.querySelector('.re');if(re)re.onclick=()=>{follow=r.repregunta;c.querySelector('.fl').innerHTML=`<div class="follow"><b>Repregunta:</b> ${esc(follow)}</div>`;ta.value='';out.innerHTML='';left=120;draw();speak(follow)};
+   out.querySelector('.nx').onclick=()=>onDone?onDone(first):oralNew();
+  }catch(err){c.querySelector('.out').innerHTML=`<p class="warn">${esc(err.message)}</p>`}
+  b.disabled=false;b.textContent='Corregir'}}
+function oralNew(){const q=pick(pool($('#oTopic').value));if(q)oralCard($('#oBox'),q)}
+$('#oNext').onclick=oralNew;$('#oTopic').onchange=oralNew;
+
+/* ---------- Mesa completa ---------- */
+$('#mStart').onclick=()=>{const used=new Set(),qs=[];for(let i=0;i<60&&qs.length<3;i++){const q=pick(Q.filter(x=>x.oral));if(q&&!used.has(q.ti)){used.add(q.ti);qs.push(q)}}
+ const notas=[];const step=i=>{if(i>=qs.length){const p=notas.reduce((a,b)=>a+b,0)/notas.length;$('#mBox').innerHTML=`<div class="card today"><p class="small mute" style="margin:0">Nota de la mesa</p><p style="font:700 56px/1 Sora;margin:6px 0;color:var(--eos)">${p.toFixed(1)}</p><p>${p>=7?'¡Aprobada con nota para lucirse!':p>=4?'Aprobada. Repasá lo que faltó y volvé a intentar.':'Todavía no: mirá las respuestas modelo y hacé el tema en NotebookLM.'}</p></div>`;speak(`Nota de la mesa: ${p.toFixed(1)}`);return}
+  oralCard($('#mBox'),qs[i],n=>{notas.push(n||0);step(i+1)},`Pregunta ${i+1} de 3`)};step(0)};
+
+/* ---------- Escrito ---------- */
+let eqs=[],et=null,el=3600;
+const drawE=()=>{$('#eTimer').textContent=`${Math.floor(el/60)}:${String(el%60).padStart(2,'0')}`};
+$('#eStart').onclick=()=>{const used=new Set();eqs=[];for(let i=0;i<60&&eqs.length<4;i++){const q=pick(Q);if(q&&!used.has(q.ti)){used.add(q.ti);eqs.push(q)}}
+ $('#eList').innerHTML=eqs.map((q,i)=>`<div class="card"><div class="meta">${meta(q)}</div><div class="qt"><b>${i+1}.</b> ${esc(q.t)}</div><textarea class="ans" data-i="${i}"></textarea><div class="er" data-i="${i}"></div></div>`).join('');
+ $('#eSum').innerHTML='';$('#eSubmit').hidden=false;$('#eSubmit').disabled=false;clearInterval(et);el=3600;drawE();et=setInterval(()=>{el--;drawE();if(el<=0){clearInterval(et);$('#eTimer').textContent='Tiempo'}},1000)};
+$('#eSubmit').onclick=async e=>{clearInterval(et);const b=e.currentTarget;b.disabled=true;const ans=$$('#eList textarea').map(t=>t.value.trim());const notas=[];
+ for(let i=0;i<eqs.length;i++){const box=$(`.er[data-i="${i}"]`);box.innerHTML='<p class="small"><span class="spin"></span> Corrigiendo…</p>';
+  try{const r=await evaluate(eqs[i],ans[i],'escrito');notas.push(+r.nota||0);record(eqs[i],+r.nota||0,'escrito');box.innerHTML=resHTML(r)}catch(err){box.innerHTML=`<p class="warn">${esc(err.message)}</p>`}}
+ if(notas.length){const p=notas.reduce((a,b)=>a+b,0)/notas.length;$('#eSum').innerHTML=`<div class="card today"><p style="font:700 48px/1 Sora;margin:0;color:var(--eos)">${p.toFixed(1)}</p><p>promedio del escrito</p></div>`}};
+
+/* ---------- Hoy y plan ---------- */
+const MOTIV=['Cada pregunta que practicás hoy es una que no te sorprende el 16.','No hace falta saber todo: hace falta explicar bien lo que sabés.','Un tema por vez. Hoy solo importa el bloque de hoy.','Lo que hoy sale en rojo, mañana sale en verde.','Ya estudiaste toda la cursada: esta semana es para ordenar y ganar confianza.','Respirá, hablá despacio y empezá por la definición. Así se arranca un buen oral.','Vas muy bien. Una mesa más y a descansar.'];
+function topicProg(ti){const qs=Q.filter(q=>q.ti===ti),ok=qs.filter(q=>S.r[q.id]&&S.r[q.id].n>=7).length,seen=qs.filter(q=>S.r[q.id]).length;return {n:qs.length,ok,seen}}
+function renderHoy(){const t=today();const di=Math.max(0,Math.min(6,Math.round((t-new Date(2026,11,9))/864e5)));$('#motiv').textContent=MOTIV[di];
+ const p=PLAN.find(x=>t.getMonth()===11&&t.getDate()===x[0]);
+ $('#todayCard').innerHTML=p?`<div class="card today"><h3>${p[1].length?p[1].map(i=>esc(SHORT[i])).join(' · '):'Día de simulacro'}</h3>${p[2]?`<p class="mute small" style="margin:6px 0 0">${esc(p[2])}</p>`:''}
+ <ol style="margin:12px 0 0;padding-left:20px"><li>Escuchar el podcast del tema en NotebookLM (25 min).</li><li>Tarjetas del tema en NotebookLM (30 min).</li><li>Explicarle el tema a Angel en la pizarra, sin apuntes (20 min).</li><li>Tres preguntas en el examinador oral (15 min).</li></ol>
+ <div class="row" style="margin-top:12px"><a class="btn p" href="#oral" id="goOral">Ir al oral de hoy</a></div></div>`:'';
+ $('#plan').innerHTML=PLAN.map(x=>{const d=new Date(2026,11,x[0]);const isT=d.getTime()===t.getTime();return `<div class="card ${isT?'today':''}"><div class="row" style="justify-content:space-between"><b>${esc(d.toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'numeric'}))}</b>${isT?'<span class="pill or">Hoy</span>':''}</div>${x[1].map(ti=>{const g=topicProg(ti);return `<div class="tp"><div class="nm"><span>${esc(SHORT[ti])}</span><span class="mute">${g.ok}/${g.n}</span></div><div class="bar"><i style="width:${g.n?g.ok/g.n*100:0}%"></i></div></div>`}).join('')}${x[2]?`<p class="small mute" style="margin:8px 0 0">${esc(x[2])}</p>`:''}</div>`}).join('')}
+function ics(){const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Mesa BCM//ES','CALSCALE:GREGORIAN'];const pad=n=>String(n).padStart(2,'0');
+ PLAN.forEach(x=>{const d=`202612${pad(x[0])}`;const title=x[1].length?'Estudiar BCM: '+x[1].map(i=>SHORT[i]).join(', '):'BCM: simulacro de final';
+  [['T090000','T113000','Podcast + tarjetas en NotebookLM'],['T190000','T200000','Pizarra con Angel + 3 preguntas en Mesa BCM']].forEach(([a,b,desc],j)=>{L.push('BEGIN:VEVENT',`UID:bcm-${x[0]}-${j}@mesa`,`DTSTAMP:20261209T120000Z`,`DTSTART;TZID=America/Argentina/Buenos_Aires:${d}${a}`,`DTEND;TZID=America/Argentina/Buenos_Aires:${d}${b}`,`SUMMARY:${title}`,`DESCRIPTION:${desc}${x[2]?' — '+x[2]:''}`,'BEGIN:VALARM','TRIGGER:-PT15M','ACTION:DISPLAY',`DESCRIPTION:${title}`,'END:VALARM','END:VEVENT')})});
+ L.push('BEGIN:VEVENT','UID:bcm-final@mesa','DTSTAMP:20261209T120000Z','DTSTART;VALUE=DATE:20261216','DTEND;VALUE=DATE:20261217','SUMMARY:FINAL DE BCM — ¡Vamos!','END:VEVENT','END:VCALENDAR');
+ $('#icsBtn').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(L.join('\r\n'))}
+
+/* ---------- Progreso ---------- */
+function renderProg(){$('#prog').innerHTML=B.map((t,i)=>{const g=topicProg(i);const pct=g.n?g.ok/g.n*100:0;const col=g.seen===0?'':pct<15?'d0':pct<40?'d1':'d2';return `<div class="card" style="margin:0"><div class="nm row" style="justify-content:space-between"><span><span class="dot ${col}"></span>${esc(SHORT[i])}</span><span class="mute small">${g.ok}/${g.n}</span></div><div class="bar"><i style="width:${pct}%"></i></div></div>`}).join('');
+ $('#hist').innerHTML=S.log.slice(0,15).map(x=>{const q=Q.find(y=>y.id===x.id);return `<li><span class="dot ${x.n<4?'d0':x.n<7?'d1':'d2'}"></span><b>${x.n}/10</b> · ${esc(SHORT[x.ti])} · <span class="mute small">${esc(new Date(x.t).toLocaleDateString('es-AR'))}</span><div class="small">${esc((q?q.t:'').slice(0,140))}</div></li>`}).join('')||'<li class="mute">Todavía no hay respuestas.</li>'}
+
+/* ---------- Ajustes ---------- */
+$('#kKey').value=key();$('#kModel').value=model();$('#vAuto').checked=!!LS('mesa.auto');
+$('#vAuto').onchange=e=>LS('mesa.auto',e.target.checked);$('#vVoice').onchange=e=>LS('mesa.voice',e.target.value);
+$('#kModel').onchange=e=>LS('mesa.model',e.target.value.trim());
+$('#kSave').onclick=async()=>{LS('mesa.key',$('#kKey').value.trim());LS('mesa.model',$('#kModel').value.trim());$('#kStatus').textContent='Probando…';
+ try{const r=await gemini('Respondé en JSON.','Devolvé {"ok":true}');$('#kStatus').textContent=r.ok?'Funciona. ¡Listo para practicar!':'Respondió, pero raro: '+JSON.stringify(r)}catch(e){$('#kStatus').textContent='No funcionó: '+e.message}warn()};
+$('#reset').onclick=()=>{if(S.log.length&&!$('#reset').dataset.c){$('#reset').dataset.c=1;$('#reset').textContent='Tocá de nuevo para confirmar';return}S={r:{},log:[],days:[]};save();stats();renderProg();renderHoy();$('#reset').textContent='Empezar de cero';delete $('#reset').dataset.c};
+$('#bankFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());LS('mesa.bank',d);loadBank(d)}catch(err){$('#bankInfo').textContent='Ese archivo no es un banco válido.'}};
+function warn(){$('#setupWarn').innerHTML=!key()?`<p class="warn">Para que el examinador corrija, cargá la clave de Gemini en <a href="#ajustes">Ajustes</a>.</p>`:!Q.length?`<p class="warn">Falta el banco de preguntas: cargalo en <a href="#ajustes">Ajustes</a>.</p>`:''}
+
+/* ---------- Router y carga ---------- */
+const VIEWS=['hoy','oral','mesa','escrito','progreso','ajustes'];
+function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'hoy';$$('section.v').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));$$('nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v));
+ if(v==='progreso')renderProg();if(v==='hoy')renderHoy();if(v==='oral'&&!$('#oBox').innerHTML&&Q.length)oralNew()}
+addEventListener('hashchange',route);
+function loadBank(d){B=d;Q=[];d.forEach((t,ti)=>t.qs.forEach((q,qi)=>Q.push(Object.assign({},q,{id:ti+'-'+qi,ti}))));$('#bankInfo').textContent=`${Q.length} preguntas de finales en ${B.length} temas.`;topicOpts();warn();route()}
+Promise.all([fetch('guia.json').then(r=>r.json()).catch(()=>[]),fetch('bank.json').then(r=>r.ok?r.json():null).catch(()=>null)]).then(([g,b])=>{G=g;const d=b||LS('mesa.bank');if(d)loadBank(d);else{$('#bankInfo').textContent='Todavía no hay banco cargado.';warn();route()}});
+stats();ics();warn();route();
+}
+</script>
+</body>
+</html>
