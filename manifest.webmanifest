@@ -1,0 +1,16 @@
+{
+ "name": "Mesa BCM",
+ "short_name": "Mesa BCM",
+ "description": "Practicá el final de Biología Celular y Molecular: preguntas de finales con respuesta modelo, oral, mesa completa y escrito.",
+ "lang": "es",
+ "start_url": "./#hoy",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#3d2580",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}

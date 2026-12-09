@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mesa BCM</title>
 <meta name="theme-color" content="#3d2580">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mesa BCM">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -59,13 +64,36 @@ textarea.ans{width:100%;min-height:150px;margin-top:12px;line-height:1.5}
 .warn{background:color-mix(in srgb,var(--mid) 15%,var(--card));border:1.5px solid var(--mid);border-radius:12px;padding:12px 14px;margin-top:12px}
 .bl{list-style:none;padding:0;margin:12px 0 0}.bl li{border-bottom:1px solid var(--line);padding:10px 0}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--line);margin-right:6px}.d0{background:var(--bad)}.d1{background:var(--mid)}.d2{background:var(--ok)}
+.modelo{margin-top:14px;border-radius:14px;border:1.5px solid var(--ok);background:color-mix(in srgb,var(--ok) 8%,var(--card));padding:14px 16px}
+.modelo h4{margin:0 0 6px;font-family:Sora;font-size:15px;color:var(--ok)}
+.modelo .txt{white-space:pre-line;line-height:1.55}
+.self{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.self .btn[data-n="2"]{border-color:var(--bad);color:var(--bad)}.self .btn[data-n="5"]{border-color:var(--mid);color:var(--mid)}.self .btn[data-n="8"]{border-color:var(--ok);color:var(--ok)}
+.goal{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.ring{width:96px;height:96px}
+.ring circle{fill:none;stroke-width:10}.ring .bg{stroke:var(--hem2)}.ring .fg{stroke:var(--eos);stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;transition:stroke-dashoffset .6s}
+.ring text{font:700 22px Sora;fill:var(--ink)}
+.goal.done .fg{stroke:var(--ok)}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px;margin-top:10px}
+.badge{border:1.5px solid var(--line);border-radius:14px;padding:12px;text-align:center;background:var(--card);opacity:.45;filter:grayscale(1)}
+.badge.on{opacity:1;filter:none;border-color:var(--eos)}
+.badge .ic{font-size:30px;line-height:1}.badge b{display:block;font-family:Sora;font-size:14px;margin-top:6px}.badge span{font-size:12px;color:var(--mute)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--hem);color:#fff;padding:14px 20px;border-radius:14px;font-weight:700;z-index:20;box-shadow:0 8px 30px #0005;max-width:92vw;text-align:center}
+.flt{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.2fr);gap:10px}
+@media(max-width:600px){.flt{grid-template-columns:1fr}}
+details.qa{border-bottom:1px solid var(--line);padding:10px 0}
+details.qa summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary .t{white-space:pre-line}
+details.qa summary .ver{font-size:14px;font-weight:700;color:var(--eos);white-space:nowrap}
+details.qa[open] summary .ver::after{content:' ▲'}details.qa:not([open]) summary .ver::after{content:' ▼'}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
  <h1>Mesa BCM</h1>
- <p id="hello">Practicá el final como si estuvieras en la mesa.</p>
+ <p id="hello">¡Vamos, Anyela! Practicá el final como si estuvieras en la mesa.</p>
  <div class="stats">
   <div class="hot"><b id="sDays">–</b><span id="sDaysL">días para el final</span></div>
   <div><b id="sStreak">0</b><span>días seguidos</span></div>
@@ -74,7 +102,7 @@ textarea.ans{width:100%;min-height:150px;margin-top:12px;line-height:1.5}
  </div>
 </div></header>
 <nav><div class="wrap">
- <a href="#hoy">Hoy</a><a href="#oral">Oral</a><a href="#mesa">Mesa completa</a><a href="#escrito">Escrito</a><a href="#progreso">Progreso</a><a href="#ajustes">Ajustes</a>
+ <a href="#hoy">Hoy</a><a href="#oral">Oral</a><a href="#mesa">Mesa completa</a><a href="#escrito">Escrito</a><a href="#preguntas">Preguntas</a><a href="#progreso">Progreso</a><a href="#ajustes">Ajustes</a>
 </div></nav>
 <main class="wrap">
 <div id="setupWarn"></div>
@@ -82,7 +110,20 @@ textarea.ans{width:100%;min-height:150px;margin-top:12px;line-height:1.5}
 <section class="v" id="v-hoy">
  <h2>Hoy</h2>
  <div class="msg" id="motiv"></div>
+ <div class="card goal" id="goal"></div>
  <div id="todayCard"></div>
+ <div class="card">
+  <h3>Material</h3>
+  <p class="small mute" style="margin:6px 0 10px">Todo lo que necesitás para estudiar, a un toque.</p>
+  <div class="row"><a class="btn p" href="https://notebooklm.google.com/notebook/152070be-bee7-40a5-a808-2ffe4f3dc67f" target="_blank" rel="noopener">Abrir NotebookLM</a><a class="btn" href="https://drive.google.com/drive/folders/1Kb9fteYLvSiqRpMfN2LSB20GT-JgQt86" target="_blank" rel="noopener">Libros (Lodish 7.ª ed.)</a><a class="btn" href="#preguntas">Preguntas con respuesta</a></div>
+ </div>
+ <div class="card" id="installCard">
+  <h3>Tenerla en el teléfono</h3>
+  <p class="small mute" style="margin:6px 0 10px" id="installTxt">En Android (Chrome): menú ⋮ → "Instalar app" o "Agregar a la pantalla principal". En iPhone (Safari): botón Compartir → "Agregar a inicio". Queda como una app más y funciona sin conexión.</p>
+  <button class="btn p" id="installBtn" hidden>Instalar Mesa BCM</button>
+ </div>
+ <h3 style="margin-top:22px">Logros</h3>
+ <div class="badges" id="badges"></div>
  <h3 style="margin-top:22px">El plan</h3>
  <div id="plan"></div>
  <div class="row" style="margin-top:14px"><a class="btn" id="icsBtn" download="plan-final-bcm.ics">Descargar plan para el calendario</a></div>
@@ -108,6 +149,14 @@ textarea.ans{width:100%;min-height:150px;margin-top:12px;line-height:1.5}
  <p class="lead">Cuatro preguntas de temas distintos y una hora de reloj. Al entregar, corrección pregunta por pregunta.</p>
  <div class="row"><button class="btn p" id="eStart">Armar examen</button><span class="timer" id="eTimer">60:00</span><button class="btn e" id="eSubmit" hidden>Entregar</button></div>
  <div id="eList"></div><div id="eSum"></div>
+</section>
+
+<section class="v" id="v-preguntas">
+ <h2>Preguntas y respuestas</h2>
+ <p class="lead">Todas las preguntas de finales con su respuesta modelo según el Lodish. Leé la pregunta, respondela en voz alta y recién después tocá para ver la respuesta.</p>
+ <div class="flt"><input type="search" id="pQ" placeholder="Buscar: p53, clatrina, Ras, cohesinas…" aria-label="Buscar"><select id="pTopic" aria-label="Tema"></select></div>
+ <p class="small mute" id="pN"></p>
+ <div id="pList"></div>
 </section>
 
 <section class="v" id="v-progreso">
@@ -151,6 +200,9 @@ const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k))
 let S=Object.assign({r:{},log:[],days:[]},LS('mesa.v1')||{});
 const save=()=>LS('mesa.v1',S);
 const EXAM=new Date(2026,11,16);
+const NAME='Anyela',GOAL=10;
+const NB='https://notebooklm.google.com/notebook/152070be-bee7-40a5-a808-2ffe4f3dc67f';
+S.badges=S.badges||[];S.mesas=S.mesas||[];S.escritos=S.escritos||0;
 const SHORT=['Proteínas','Membranas y lípidos','Transporte','Compartimientos','Tráfico vesicular','Núcleo y genoma','Regulación génica','Señalización','Técnicas de ADN','Microscopía','Citoesqueleto','Replicación y reparación','Ciclo celular','Uniones y matriz','Apoptosis','Autofagia','Meiosis y fecundación','Diferenciación','Cáncer'];
 const PLAN=[[9,[0,1],'Armar rutina y arrancar'],[10,[2,3,4],''],[11,[5,6,8,9],''],[12,[7,10,13],''],[13,[11,12,16],'Ciclo celular es lo más preguntado'],[14,[14,15,17,18],''],[15,[],'Mesa completa a la mañana, escrito a la tarde, repaso de lo rojo y dormir temprano']];
 const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
@@ -169,10 +221,10 @@ async function gemini(system,user){
  const t=j.candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('')||'';
  const m=t.match(/\{[\s\S]*\}/);return JSON.parse(m?m[0]:t)}
 function guide(ti){const g=G[ti];return g?`GUÍA DEL TEMA "${g.tema}" (basada en Lodish 7.ª ed. y Alberts 5.ª ed.):\n- ${g.claves.join('\n- ')}\nErrores típicos: ${g.errores.join('; ')}`:''}
-const SYS=ti=>`Sos profesor examinador de la materia Biología Celular y Molecular de la Facultad de Farmacia y Bioquímica (UBA). La bibliografía obligatoria es Lodish, Biología Celular y Molecular, 7.ª ed., y Alberts, Biología Molecular de la Célula, 5.ª ed. Corregís con el criterio y la terminología de esos libros; usá la guía del tema como referencia principal y completá con el contenido estándar de esos libros. Sos exigente pero cálido: la alumna se está preparando para su final y necesita confianza. Español rioplatense.\n\n${guide(ti)}`;
-const FORMAT=`Devolvé SOLO JSON: {"nota": entero 0-10, "veredicto": "una frase", "bien": ["lo correcto"], "falto": ["conceptos clave ausentes"], "errores": ["afirmaciones incorrectas con su corrección"], "repregunta": "una repregunta breve como en el oral", "clave": "respuesta modelo en 4 a 8 líneas que empiezan con •", "aliento": "una frase breve de ánimo, concreta sobre lo que hizo bien"}`;
+const SYS=ti=>`Sos profesor examinador de la materia Biología Celular y Molecular de la Facultad de Farmacia y Bioquímica (UBA). La bibliografía es Lodish, Biología Celular y Molecular, 7.ª ed. (libro principal), complementado con Alberts, Biología Molecular de la Célula, 5.ª ed. Corregís siempre con el contenido, el criterio y la terminología del Lodish; usá la guía del tema y la respuesta modelo como referencia. No inventes contenido que no esté en el libro. Sos exigente pero cálido: la alumna, ${NAME}, se está preparando para su final y necesita confianza. Español rioplatense.\n\n${guide(ti)}`;
+const FORMAT=`Devolvé SOLO JSON: {"nota": entero 0-10, "veredicto": "una frase", "bien": ["lo correcto"], "falto": ["conceptos clave ausentes"], "errores": ["afirmaciones incorrectas con su corrección"], "repregunta": "una repregunta breve como en el oral", "clave": "respuesta modelo en 4 a 8 líneas que empiezan con •", "aliento": "una frase breve de ánimo, concreta sobre lo que hizo bien", "revision_modelo": "vacío si la respuesta modelo de referencia es correcta según el Lodish; si tiene un error u omisión importante, explicalo en una frase"}`;
 async function evaluate(q,ans,mode,follow){
- const u=`Final ${mode}. ${follow?`Pregunta original: "${q.t}". Repregunta: "${follow}".`:`Pregunta: "${q.t}"`}\nRespuesta de la alumna: """${ans||'(no respondió)'}"""\nSi está vacía o dice que no sabe, nota 0-2 y enseñale el tema en la clave.\n${FORMAT}`;
+ const u=`Final ${mode}. ${follow?`Pregunta original: "${q.t}". Repregunta: "${follow}".`:`Pregunta: "${q.t}"`}${q.a?`\nRespuesta modelo de referencia (basada en el Lodish): """${q.a}"""\nCompará la respuesta de la alumna con esta referencia y con el libro. Si la referencia tuviera un error, corregilo en "revision_modelo" y en "clave".`:''}\nRespuesta de la alumna: """${ans||'(no respondió)'}"""\nSi está vacía o dice que no sabe, nota 0-2 y enseñale el tema en la clave.\n${FORMAT}`;
  return gemini(SYS(q.ti),u)}
 
 /* ---------- Voz ---------- */
@@ -194,10 +246,38 @@ function weight(q){let x=1+q.oral*.5+q.rep*.8;const r=S.r[q.id];if(r!==undefined
 function pick(list,avoid){const l=list.filter(q=>q!==avoid);if(!l.length)return null;let tot=l.reduce((a,q)=>a+weight(q),0),r=Math.random()*tot;for(const q of l){r-=weight(q);if(r<=0)return q}return l[l.length-1]}
 function todayTopics(){const t=today();const p=PLAN.find(x=>t.getMonth()===11&&t.getDate()===x[0]);return p&&p[1].length?p[1]:null}
 function pool(v){if(v==='hoy'){const tt=todayTopics();return tt?Q.filter(q=>tt.includes(q.ti)):Q}if(v==='all')return Q;if(v==='red')return Q.filter(q=>S.r[q.id]&&S.r[q.id].n<7);return Q.filter(q=>q.ti===+v)}
-function topicOpts(){$('#oTopic').innerHTML='<option value="hoy">Temas de hoy</option><option value="all">Todos los temas</option><option value="red">Lo que me salió mal</option>'+B.map((t,i)=>`<option value="${i}">${esc(SHORT[i]||t.name)}</option>`).join('')}
+function topicOpts(){const ts=B.map((t,i)=>`<option value="${i}">${esc(SHORT[i]||t.name)} (${t.qs.length})</option>`).join('');$('#oTopic').innerHTML='<option value="hoy">Temas de hoy</option><option value="all">Todos los temas</option><option value="red">Lo que me salió mal</option>'+ts;$('#pTopic').innerHTML='<option value="all">Todos los temas</option>'+ts}
 
 /* ---------- Registro ---------- */
-function record(q,nota,mode){S.r[q.id]={n:nota,t:Date.now()};S.log.unshift({id:q.id,ti:q.ti,n:nota,m:mode,t:Date.now()});S.log=S.log.slice(0,300);const k=dkey(today());if(!S.days.includes(k))S.days.push(k);save();stats()}
+function record(q,nota,mode){const before=todayCount();S.r[q.id]={n:nota,t:Date.now()};S.log.unshift({id:q.id,ti:q.ti,n:nota,m:mode,t:Date.now()});S.log=S.log.slice(0,3000);const k=dkey(today());if(!S.days.includes(k))S.days.push(k);save();stats();
+ if(before<GOAL&&todayCount()>=GOAL)toast(`🎯 ¡Meta del día cumplida, ${NAME}! ${GOAL} preguntas hoy.`);checkBadges()}
+function todayCount(d){const k=dkey(d||today());return S.log.filter(x=>dkey(new Date(x.t))===k).length}
+function copy(text){try{navigator.clipboard.writeText(text)}catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(_){}t.remove()}}
+let toastT=null;
+function toast(msg){let el=$('.toast');if(!el){el=document.createElement('div');el.className='toast';el.setAttribute('role','status');document.body.appendChild(el)}el.textContent=msg;el.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>el.hidden=true,4500)}
+const nbPrompt=q=>`Actuá como mi profesor examinador de BCM y basate solo en las fuentes de este notebook, sobre todo el Lodish 7.ª ed. Pregunta de final (${q.src}): "${q.t}"\n\nExplicame la respuesta paso a paso, citando la fuente, y después haceme una repregunta como en el oral.`;
+function openNB(q,btn){copy(nbPrompt(q));window.open(NB,'_blank','noopener');if(btn){const o=btn.textContent;btn.textContent='Pregunta copiada: pegala en el chat';setTimeout(()=>btn.textContent=o,3000)}}
+
+/* ---------- Logros ---------- */
+const BADGES=[
+ ['primera','🌱','Primer paso','Primera pregunta practicada',()=>S.log.length>=1],
+ ['meta','🎯','Meta del día',`${GOAL} preguntas en un día`,()=>S.days.some(k=>S.log.filter(x=>dkey(new Date(x.t))===k).length>=GOAL)],
+ ['racha3','🔥','Racha de 3','3 días seguidos estudiando',()=>streak()>=3],
+ ['racha5','⚡','Racha de 5','5 días seguidos estudiando',()=>streak()>=5],
+ ['p50','📚','50 preguntas','50 preguntas practicadas',()=>S.log.length>=50],
+ ['p100','💯','100 preguntas','100 preguntas practicadas',()=>S.log.length>=100],
+ ['nueve','🧬','Respuesta de 9','Una respuesta con 9 o más',()=>S.log.some(x=>x.n>=9)],
+ ['tema','🏅','Tema dominado','5 preguntas de un tema con 7 o más',()=>B.some((t,i)=>topicProg(i).ok>=5)],
+ ['explora','🗺️','Exploradora','Practicó los 19 temas',()=>B.length&&B.every((t,i)=>topicProg(i).seen>0)],
+ ['mesa','🎓','Mesa aprobada','Mesa completa con 4 o más',()=>S.mesas.some(n=>n>=4)],
+ ['escrito','✍️','Escrito entregado','Un simulacro escrito completo',()=>S.escritos>=1],
+ ['ciclo','🔄','Reina del ciclo','10 preguntas de ciclo celular con 7 o más',()=>topicProg(12).ok>=10]];
+function checkBadges(){if(!Q.length)return;BADGES.forEach(([id,ic,name])=>{if(!S.badges.includes(id)&&BADGES.find(b=>b[0]===id)[4]()){S.badges.push(id);save();setTimeout(()=>toast(`${ic} ¡Logro desbloqueado: ${name}!`),900)}});renderBadges()}
+function renderBadges(){$('#badges').innerHTML=BADGES.map(([id,ic,name,desc])=>`<div class="badge ${S.badges.includes(id)?'on':''}"><div class="ic" aria-hidden="true">${ic}</div><b>${esc(name)}</b><span>${esc(desc)}</span></div>`).join('')}
+function renderGoal(){const n=todayCount(),p=Math.min(1,n/GOAL),C=2*Math.PI*40;const done=n>=GOAL;
+ const msg=done?`¡Meta cumplida, ${NAME}! Todo lo que sumes ahora es extra.`:n===0?`Hoy la meta es ${GOAL} preguntas. Arrancá con una, la más fácil.`:p<.5?`Vas ${n} de ${GOAL}. ¡Buen arranque!`:`¡Ya pasaste la mitad! Te faltan ${GOAL-n}.`;
+ $('#goal').classList.toggle('done',done);
+ $('#goal').innerHTML=`<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="40"/><circle class="fg" cx="50" cy="50" r="40" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-p)}"/><text x="50" y="58" text-anchor="middle">${n}/${GOAL}</text></svg><div><h3>Meta de hoy</h3><p style="margin:6px 0 10px">${esc(msg)}</p><a class="btn p" href="#oral">Practicar ahora</a></div>`}
 function streak(){let s=0,d=today();if(!S.days.includes(dkey(d)))d=new Date(d.getTime()-864e5);while(S.days.includes(dkey(d))){s++;d=new Date(d.getTime()-864e5)}return s}
 function stats(){const d=Math.round((EXAM-today())/864e5);$('#sDays').textContent=d>0?d:d===0?'Hoy':'✓';$('#sDaysL').textContent=d>1?'días para el final':d===1?'día para el final':d===0?'¡es hoy, a romperla!':'final rendido';
  $('#sStreak').textContent=streak();$('#sDone').textContent=S.log.length;const ns=S.log.slice(0,30).map(x=>x.n);$('#sAvg').textContent=ns.length?(ns.reduce((a,b)=>a+b,0)/ns.length).toFixed(1):'–'}
@@ -205,13 +285,13 @@ function stats(){const d=Math.round((EXAM-today())/864e5);$('#sDays').textConten
 /* ---------- Tarjeta de pregunta (oral) ---------- */
 function meta(q){return `<span class="pill">${esc(SHORT[q.ti]||'')}</span><span class="pill ${q.oral?'or':''}">${q.oral?'Oral':'Escrito'}</span><span>${esc(q.src)}${q.prof?' · '+esc(q.prof):''}</span>`}
 const list=a=>a&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="small mute" style="margin:0">Nada para marcar.</p>';
-function resHTML(r){return `<div class="res"><div class="row"><span class="nota">${esc(r.nota)}/10</span><span>${esc(r.veredicto)}</span></div><h4>Bien</h4>${list(r.bien)}<h4>Faltó</h4>${list(r.falto)}${r.errores&&r.errores.length?`<h4>Errores</h4>${list(r.errores)}`:''}<h4>Respuesta modelo</h4><div style="white-space:pre-line">${esc(r.clave)}</div>${r.aliento?`<p class="aliento">${esc(r.aliento)}</p>`:''}</div>`}
+function resHTML(r){return `<div class="res"><div class="row"><span class="nota">${esc(r.nota)}/10</span><span>${esc(r.veredicto)}</span></div><h4>Bien</h4>${list(r.bien)}<h4>Faltó</h4>${list(r.falto)}${r.errores&&r.errores.length?`<h4>Errores</h4>${list(r.errores)}`:''}<h4>Respuesta modelo</h4><div style="white-space:pre-line">${esc(r.clave)}</div>${r.revision_modelo?`<p class="small" style="margin:10px 0 0"><b>Nota sobre la respuesta modelo:</b> ${esc(r.revision_modelo)}</p>`:''}${r.aliento?`<p class="aliento">${esc(r.aliento)}</p>`:''}</div>`}
 function oralCard(box,q,onDone,label){
  let follow='',timer=null,left=180,first=null;
  box.innerHTML=`<div class="card">${label?`<p class="small mute" style="margin:0 0 6px">${esc(label)}</p>`:''}<div class="meta">${meta(q)}</div><div class="qt"></div><div class="fl"></div>
  <div class="row" style="margin-top:14px"><button class="btn sp">Escuchar</button><button class="btn tb">Arrancar 3 min</button><span class="timer">3:00</span></div>
  <textarea class="ans" placeholder="Respondé en voz alta con el micrófono, o escribí acá."></textarea><div class="partial"></div>
- <div class="row"><button class="btn mic">Responder hablando</button><button class="btn e ev">Corregir</button></div><div class="out"></div></div>`;
+ <div class="row"><button class="btn mic">Responder hablando</button><button class="btn p va">Ver respuesta</button>${key()?'<button class="btn e ev">Corregir con IA</button>':''}<button class="btn nb">Preguntar en NotebookLM</button></div><div class="mod"></div><div class="out"></div></div>`;
  const c=box.firstElementChild,ta=c.querySelector('.ans'),T=c.querySelector('.timer');c.querySelector('.qt').textContent=q.t;
  const draw=()=>{T.textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')}`;T.classList.toggle('out',left<=0)};
  const startT=()=>{if(timer)return;c.querySelector('.tb').textContent='Pausar';timer=setInterval(()=>{left--;draw();if(left<=0){clearInterval(timer);timer=null;T.textContent='Tiempo'}},1000)};
@@ -219,20 +299,28 @@ function oralCard(box,q,onDone,label){
  c.querySelector('.sp').onclick=()=>speak(follow||q.t);
  mic(c.querySelector('.mic'),ta,c.querySelector('.partial'));
  if($('#vAuto').checked)setTimeout(()=>speak(q.t),300);
- c.querySelector('.ev').onclick=async e=>{const b=e.currentTarget;b.disabled=true;b.innerHTML='<span class="spin"></span> Corrigiendo…';clearInterval(timer);timer=null;
+ c.querySelector('.nb').onclick=e=>openNB(q,e.currentTarget);
+ c.querySelector('.va').onclick=e=>{const mod=c.querySelector('.mod');if(mod.innerHTML){mod.innerHTML='';e.currentTarget.textContent='Ver respuesta';return}
+  e.currentTarget.textContent='Ocultar respuesta';clearInterval(timer);timer=null;
+  mod.innerHTML=modeloHTML(q)+(first===null?`<div class="self row"><span>¿Cómo te salió comparado con la respuesta?</span><button class="btn" data-n="2">Mal</button><button class="btn" data-n="5">Más o menos</button><button class="btn" data-n="8">Bien</button></div>`:'');
+  const self=mod.querySelector('.self');if(self)self.onclick=ev=>{const n=ev.target.dataset.n;if(n===undefined)return;first=+n;record(q,first,'autoevaluación');
+   self.innerHTML=`<span class="aliento" style="margin:0">${esc(+n>=8?`¡Excelente, ${NAME}! Sumaste una más.`:+n>=5?'¡Bien! Repasá lo que faltó y la próxima sale redonda.':'Tranqui: ahora ya la leíste, la próxima te sale mejor.')}</span><button class="btn nx">${onDone?'Siguiente':'Otra pregunta'}</button>`;
+   self.querySelector('.nx').onclick=()=>onDone?onDone(first):oralNew()}};
+ const evb=c.querySelector('.ev');if(evb)evb.onclick=async e=>{const b=e.currentTarget;b.disabled=true;b.innerHTML='<span class="spin"></span> Corrigiendo…';clearInterval(timer);timer=null;
   try{const r=await evaluate(q,ta.value.trim(),'oral',follow);if(first===null){first=+r.nota||0;record(q,first,'oral')}
    const out=c.querySelector('.out');out.innerHTML=resHTML(r)+`<div class="row" style="margin-top:12px">${r.repregunta&&!follow?'<button class="btn p re">Responder la repregunta</button>':''}<button class="btn rd">Escuchar corrección</button><button class="btn nx">${onDone?'Siguiente':'Otra pregunta'}</button></div>`;
    out.querySelector('.rd').onclick=()=>speak(`${r.nota} de 10. ${r.veredicto}. ${(r.falto||[]).length?'Te faltó: '+r.falto.join('. '):''}. ${r.aliento||''}`);
    const re=out.querySelector('.re');if(re)re.onclick=()=>{follow=r.repregunta;c.querySelector('.fl').innerHTML=`<div class="follow"><b>Repregunta:</b> ${esc(follow)}</div>`;ta.value='';out.innerHTML='';left=120;draw();speak(follow)};
    out.querySelector('.nx').onclick=()=>onDone?onDone(first):oralNew();
   }catch(err){c.querySelector('.out').innerHTML=`<p class="warn">${esc(err.message)}</p>`}
-  b.disabled=false;b.textContent='Corregir'}}
+  b.disabled=false;b.textContent='Corregir con IA'}}
+function modeloHTML(q){return q.a?`<div class="modelo"><h4>Respuesta modelo</h4><div class="txt">${esc(q.a)}</div></div>`:`<div class="modelo"><h4>Respuesta modelo</h4><p style="margin:0">Esta pregunta todavía no tiene respuesta cargada. Usá "Preguntar en NotebookLM".</p></div>`}
 function oralNew(){const q=pick(pool($('#oTopic').value));if(q)oralCard($('#oBox'),q)}
 $('#oNext').onclick=oralNew;$('#oTopic').onchange=oralNew;
 
 /* ---------- Mesa completa ---------- */
 $('#mStart').onclick=()=>{const used=new Set(),qs=[];for(let i=0;i<60&&qs.length<3;i++){const q=pick(Q.filter(x=>x.oral));if(q&&!used.has(q.ti)){used.add(q.ti);qs.push(q)}}
- const notas=[];const step=i=>{if(i>=qs.length){const p=notas.reduce((a,b)=>a+b,0)/notas.length;$('#mBox').innerHTML=`<div class="card today"><p class="small mute" style="margin:0">Nota de la mesa</p><p style="font:700 56px/1 Sora;margin:6px 0;color:var(--eos)">${p.toFixed(1)}</p><p>${p>=7?'¡Aprobada con nota para lucirse!':p>=4?'Aprobada. Repasá lo que faltó y volvé a intentar.':'Todavía no: mirá las respuestas modelo y hacé el tema en NotebookLM.'}</p></div>`;speak(`Nota de la mesa: ${p.toFixed(1)}`);return}
+ const notas=[];const step=i=>{if(i>=qs.length){const p=notas.reduce((a,b)=>a+b,0)/notas.length;S.mesas.push(+p.toFixed(1));save();checkBadges();$('#mBox').innerHTML=`<div class="card today"><p class="small mute" style="margin:0">Nota de la mesa</p><p style="font:700 56px/1 Sora;margin:6px 0;color:var(--eos)">${p.toFixed(1)}</p><p>${p>=7?'¡Aprobada con nota para lucirse!':p>=4?'Aprobada. Repasá lo que faltó y volvé a intentar.':'Todavía no: mirá las respuestas modelo y hacé el tema en NotebookLM.'}</p></div>`;speak(`Nota de la mesa: ${p.toFixed(1)}`);return}
   oralCard($('#mBox'),qs[i],n=>{notas.push(n||0);step(i+1)},`Pregunta ${i+1} de 3`)};step(0)};
 
 /* ---------- Escrito ---------- */
@@ -242,22 +330,28 @@ $('#eStart').onclick=()=>{const used=new Set();eqs=[];for(let i=0;i<60&&eqs.leng
  $('#eList').innerHTML=eqs.map((q,i)=>`<div class="card"><div class="meta">${meta(q)}</div><div class="qt"><b>${i+1}.</b> ${esc(q.t)}</div><textarea class="ans" data-i="${i}"></textarea><div class="er" data-i="${i}"></div></div>`).join('');
  $('#eSum').innerHTML='';$('#eSubmit').hidden=false;$('#eSubmit').disabled=false;clearInterval(et);el=3600;drawE();et=setInterval(()=>{el--;drawE();if(el<=0){clearInterval(et);$('#eTimer').textContent='Tiempo'}},1000)};
 $('#eSubmit').onclick=async e=>{clearInterval(et);const b=e.currentTarget;b.disabled=true;const ans=$$('#eList textarea').map(t=>t.value.trim());const notas=[];
+ S.escritos++;save();
+ if(!key()){eqs.forEach((q,i)=>{const box=$(`.er[data-i="${i}"]`);box.innerHTML=modeloHTML(q)+`<div class="self row"><span>Comparala con tu respuesta:</span><button class="btn" data-n="2">Mal</button><button class="btn" data-n="5">Más o menos</button><button class="btn" data-n="8">Bien</button></div>`;
+   const self=box.querySelector('.self');self.onclick=ev=>{const n=ev.target.dataset.n;if(n===undefined)return;record(q,+n,'escrito');notas[i]=+n;self.innerHTML=`<span class="aliento" style="margin:0">Anotado.</span>`;
+    const done=notas.filter(x=>x!==undefined);if(done.length===eqs.length){const p=done.reduce((a,b)=>a+b,0)/done.length;$('#eSum').innerHTML=`<div class="card today"><p style="font:700 48px/1 Sora;margin:0;color:var(--eos)">${p.toFixed(1)}</p><p>promedio del escrito (autoevaluado). ¡Bien ahí por completar un simulacro entero, ${esc(NAME)}!</p></div>`}}});checkBadges();return}
  for(let i=0;i<eqs.length;i++){const box=$(`.er[data-i="${i}"]`);box.innerHTML='<p class="small"><span class="spin"></span> Corrigiendo…</p>';
-  try{const r=await evaluate(eqs[i],ans[i],'escrito');notas.push(+r.nota||0);record(eqs[i],+r.nota||0,'escrito');box.innerHTML=resHTML(r)}catch(err){box.innerHTML=`<p class="warn">${esc(err.message)}</p>`}}
+  try{const r=await evaluate(eqs[i],ans[i],'escrito');notas.push(+r.nota||0);record(eqs[i],+r.nota||0,'escrito');box.innerHTML=resHTML(r)+modeloHTML(eqs[i])}catch(err){box.innerHTML=`<p class="warn">${esc(err.message)}</p>`+modeloHTML(eqs[i])}}
+ checkBadges();
  if(notas.length){const p=notas.reduce((a,b)=>a+b,0)/notas.length;$('#eSum').innerHTML=`<div class="card today"><p style="font:700 48px/1 Sora;margin:0;color:var(--eos)">${p.toFixed(1)}</p><p>promedio del escrito</p></div>`}};
 
 /* ---------- Hoy y plan ---------- */
 const MOTIV=['Cada pregunta que practicás hoy es una que no te sorprende el 16.','No hace falta saber todo: hace falta explicar bien lo que sabés.','Un tema por vez. Hoy solo importa el bloque de hoy.','Lo que hoy sale en rojo, mañana sale en verde.','Ya estudiaste toda la cursada: esta semana es para ordenar y ganar confianza.','Respirá, hablá despacio y empezá por la definición. Así se arranca un buen oral.','Vas muy bien. Una mesa más y a descansar.'];
 function topicProg(ti){const qs=Q.filter(q=>q.ti===ti),ok=qs.filter(q=>S.r[q.id]&&S.r[q.id].n>=7).length,seen=qs.filter(q=>S.r[q.id]).length;return {n:qs.length,ok,seen}}
-function renderHoy(){const t=today();const di=Math.max(0,Math.min(6,Math.round((t-new Date(2026,11,9))/864e5)));$('#motiv').textContent=MOTIV[di];
+function renderHoy(){const t=today();const di=Math.max(0,Math.min(6,Math.round((t-new Date(2026,11,9))/864e5)));$('#motiv').textContent=`${NAME}: ${MOTIV[di]}`;renderGoal();renderBadges();
  const p=PLAN.find(x=>t.getMonth()===11&&t.getDate()===x[0]);
  $('#todayCard').innerHTML=p?`<div class="card today"><h3>${p[1].length?p[1].map(i=>esc(SHORT[i])).join(' · '):'Día de simulacro'}</h3>${p[2]?`<p class="mute small" style="margin:6px 0 0">${esc(p[2])}</p>`:''}
- <ol style="margin:12px 0 0;padding-left:20px"><li>Escuchar el podcast del tema en NotebookLM (25 min).</li><li>Tarjetas del tema en NotebookLM (30 min).</li><li>Explicarle el tema a Angel en la pizarra, sin apuntes (20 min).</li><li>Tres preguntas en el examinador oral (15 min).</li></ol>
+ <ol style="margin:12px 0 0;padding-left:20px"><li>Escuchar el podcast del tema en NotebookLM (25 min).</li><li>Tarjetas del tema en NotebookLM (30 min).</li><li>Explicarle el tema a Angel en la pizarra, sin apuntes (20 min).</li><li>${GOAL} preguntas en el examinador oral: respondé en voz alta, mirá la respuesta y calificate (30 min).</li></ol>
  <div class="row" style="margin-top:12px"><a class="btn p" href="#oral" id="goOral">Ir al oral de hoy</a></div></div>`:'';
  $('#plan').innerHTML=PLAN.map(x=>{const d=new Date(2026,11,x[0]);const isT=d.getTime()===t.getTime();return `<div class="card ${isT?'today':''}"><div class="row" style="justify-content:space-between"><b>${esc(d.toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'numeric'}))}</b>${isT?'<span class="pill or">Hoy</span>':''}</div>${x[1].map(ti=>{const g=topicProg(ti);return `<div class="tp"><div class="nm"><span>${esc(SHORT[ti])}</span><span class="mute">${g.ok}/${g.n}</span></div><div class="bar"><i style="width:${g.n?g.ok/g.n*100:0}%"></i></div></div>`}).join('')}${x[2]?`<p class="small mute" style="margin:8px 0 0">${esc(x[2])}</p>`:''}</div>`}).join('')}
 function ics(){const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Mesa BCM//ES','CALSCALE:GREGORIAN'];const pad=n=>String(n).padStart(2,'0');
  PLAN.forEach(x=>{const d=`202612${pad(x[0])}`;const title=x[1].length?'Estudiar BCM: '+x[1].map(i=>SHORT[i]).join(', '):'BCM: simulacro de final';
-  [['T090000','T113000','Podcast + tarjetas en NotebookLM'],['T190000','T200000','Pizarra con Angel + 3 preguntas en Mesa BCM']].forEach(([a,b,desc],j)=>{L.push('BEGIN:VEVENT',`UID:bcm-${x[0]}-${j}@mesa`,`DTSTAMP:20261209T120000Z`,`DTSTART;TZID=America/Argentina/Buenos_Aires:${d}${a}`,`DTEND;TZID=America/Argentina/Buenos_Aires:${d}${b}`,`SUMMARY:${title}`,`DESCRIPTION:${desc}${x[2]?' — '+x[2]:''}`,'BEGIN:VALARM','TRIGGER:-PT15M','ACTION:DISPLAY',`DESCRIPTION:${title}`,'END:VALARM','END:VEVENT')})});
+  const ie=s=>s.replace(/\\/g,'\\\\').replace(/[,;]/g,m=>'\\'+m).replace(/\n/g,'\\n');const APP=location.href.split('#')[0];
+  [['T090000','T113000',`Podcast y tarjetas del tema en NotebookLM: ${NB}`,NB],['T190000','T200000',`Pizarra con Angel y ${GOAL} preguntas en Mesa BCM (ver respuesta y calificarse): ${APP}#oral`,APP+'#oral']].forEach(([a,b,desc,url],j)=>{L.push('BEGIN:VEVENT',`UID:bcm-${x[0]}-${j}@mesa`,`DTSTAMP:20261209T120000Z`,`DTSTART;TZID=America/Argentina/Buenos_Aires:${d}${a}`,`DTEND;TZID=America/Argentina/Buenos_Aires:${d}${b}`,`SUMMARY:${ie(title)}`,`DESCRIPTION:${ie(desc+(x[2]?'\n'+x[2]:''))}`,`URL:${url}`,'BEGIN:VALARM','TRIGGER:-PT15M','ACTION:DISPLAY',`DESCRIPTION:${title}`,'END:VALARM','END:VEVENT')})});
  L.push('BEGIN:VEVENT','UID:bcm-final@mesa','DTSTAMP:20261209T120000Z','DTSTART;VALUE=DATE:20261216','DTEND;VALUE=DATE:20261217','SUMMARY:FINAL DE BCM — ¡Vamos!','END:VEVENT','END:VCALENDAR');
  $('#icsBtn').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(L.join('\r\n'))}
 
@@ -273,16 +367,35 @@ $('#kSave').onclick=async()=>{LS('mesa.key',$('#kKey').value.trim());LS('mesa.mo
  try{const r=await gemini('Respondé en JSON.','Devolvé {"ok":true}');$('#kStatus').textContent=r.ok?'Funciona. ¡Listo para practicar!':'Respondió, pero raro: '+JSON.stringify(r)}catch(e){$('#kStatus').textContent='No funcionó: '+e.message}warn()};
 $('#reset').onclick=()=>{if(S.log.length&&!$('#reset').dataset.c){$('#reset').dataset.c=1;$('#reset').textContent='Tocá de nuevo para confirmar';return}S={r:{},log:[],days:[]};save();stats();renderProg();renderHoy();$('#reset').textContent='Empezar de cero';delete $('#reset').dataset.c};
 $('#bankFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());LS('mesa.bank',d);loadBank(d)}catch(err){$('#bankInfo').textContent='Ese archivo no es un banco válido.'}};
-function warn(){$('#setupWarn').innerHTML=!key()?`<p class="warn">Para que el examinador corrija, cargá la clave de Gemini en <a href="#ajustes">Ajustes</a>.</p>`:!Q.length?`<p class="warn">Falta el banco de preguntas: cargalo en <a href="#ajustes">Ajustes</a>.</p>`:''}
+/* ---------- Preguntas y respuestas ---------- */
+let pT=null;
+function renderPreg(){if(!Q.length)return;const s=$('#pQ').value.trim().toLowerCase(),t=$('#pTopic').value;
+ let l=t==='all'?Q:Q.filter(q=>q.ti===+t);if(s)l=l.filter(q=>(q.t+' '+(q.a||'')).toLowerCase().includes(s));
+ $('#pN').textContent=`${l.length} preguntas${l.length>150?' · mostrando 150, afiná la búsqueda':''}`;
+ $('#pList').innerHTML=l.slice(0,150).map(q=>{const r=S.r[q.id];return `<details class="qa"><summary><div><div class="meta" style="margin-bottom:4px"><span class="dot ${r?r.n<4?'d0':r.n<7?'d1':'d2':''}"></span>${meta(q)}</div><div class="t">${esc(q.t)}</div></div><span class="ver">Respuesta</span></summary>${modeloHTML(q)}<div class="row" style="margin-top:10px"><button class="btn" data-id="${q.id}">Practicarla en el oral</button><button class="btn" data-nb="${q.id}">Preguntar en NotebookLM</button></div></details>`}).join('')}
+$('#pQ').oninput=()=>{clearTimeout(pT);pT=setTimeout(renderPreg,150)};$('#pTopic').onchange=renderPreg;
+$('#pList').addEventListener('click',e=>{const id=e.target.dataset.id,nb=e.target.dataset.nb;
+ if(nb){openNB(Q.find(x=>x.id===nb),e.target);return}
+ if(id){const q=Q.find(x=>x.id===id);location.hash='oral';setTimeout(()=>oralCard($('#oBox'),q),0)}});
+
+function warn(){$('#setupWarn').innerHTML=!key()&&location.hash==='#ajustes'?`<p class="warn">Sin clave de Gemini igual podés practicar: tocá "Ver respuesta" y calificate. Con la clave, además te corrige la IA.</p>`:!Q.length?`<p class="warn">Falta el banco de preguntas: cargalo en <a href="#ajustes">Ajustes</a>.</p>`:''}
 
 /* ---------- Router y carga ---------- */
-const VIEWS=['hoy','oral','mesa','escrito','progreso','ajustes'];
+const VIEWS=['hoy','oral','mesa','escrito','preguntas','progreso','ajustes'];
 function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'hoy';$$('section.v').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));$$('nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v));
- if(v==='progreso')renderProg();if(v==='hoy')renderHoy();if(v==='oral'&&!$('#oBox').innerHTML&&Q.length)oralNew()}
+ if(v==='progreso')renderProg();if(v==='hoy')renderHoy();if(v==='preguntas')renderPreg();if(v==='oral'&&!$('#oBox').innerHTML&&Q.length)oralNew();warn()}
 addEventListener('hashchange',route);
-function loadBank(d){B=d;Q=[];d.forEach((t,ti)=>t.qs.forEach((q,qi)=>Q.push(Object.assign({},q,{id:ti+'-'+qi,ti}))));$('#bankInfo').textContent=`${Q.length} preguntas de finales en ${B.length} temas.`;topicOpts();warn();route()}
+function loadBank(d){B=d;Q=[];d.forEach((t,ti)=>t.qs.forEach((q,qi)=>Q.push(Object.assign({},q,{id:ti+'-'+qi,ti}))));$('#bankInfo').textContent=`${Q.length} preguntas de finales en ${B.length} temas.`;topicOpts();BADGES.forEach(b=>{if(!S.badges.includes(b[0])&&b[4]())S.badges.push(b[0])});save();warn();route()}
 Promise.all([fetch('guia.json').then(r=>r.json()).catch(()=>[]),fetch('bank.json').then(r=>r.ok?r.json():null).catch(()=>null)]).then(([g,b])=>{G=g;const d=b||LS('mesa.bank');if(d)loadBank(d);else{$('#bankInfo').textContent='Todavía no hay banco cargado.';warn();route()}});
 stats();ics();warn();route();
+
+/* ---------- App instalable ---------- */
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+let installEv=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEv=e;$('#installBtn').hidden=false});
+$('#installBtn').onclick=async()=>{if(!installEv)return;installEv.prompt();await installEv.userChoice.catch(()=>{});installEv=null;$('#installBtn').hidden=true};
+addEventListener('appinstalled',()=>{$('#installCard').hidden=true;toast(`📱 ¡Listo, ${NAME}! Mesa BCM ya está en tu teléfono.`)});
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('#installCard').hidden=true;
 }
 </script>
 </body>
