@@ -87,7 +87,46 @@ details.qa summary::-webkit-details-marker{display:none}
 details.qa summary .t{white-space:pre-line}
 details.qa summary .ver{font-size:14px;font-weight:700;color:var(--eos);white-space:nowrap}
 details.qa[open] summary .ver::after{content:' ▲'}details.qa:not([open]) summary .ver::after{content:' ▼'}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+/* respuesta formateada */
+.ans-part{font-family:Sora;font-weight:700;font-size:15px;margin:12px 0 4px;color:var(--ink)}
+.ans-part:first-child{margin-top:0}
+.ans-ul{list-style:none;margin:0;padding:0}
+.ans-ul li{position:relative;padding:3px 0 3px 22px;line-height:1.5}
+.ans-ul li::before{content:'';position:absolute;left:4px;top:.75em;width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.ans-ul li.hid{display:none}
+.ans-ul li.new{animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ans-src{margin:10px 0 0;font-size:13px;color:var(--mute);font-style:italic}
+.steps-row{margin-top:10px}
+/* tarjetas */
+.fc-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.fc-bar{flex:1;min-width:140px;height:8px;border-radius:9px;background:var(--hem2);overflow:hidden}.fc-bar i{display:block;height:100%;background:var(--eos);transition:width .4s}
+.fc{perspective:1400px;margin-top:14px;touch-action:pan-y}
+.fc-in{position:relative;transition:transform .55s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d;display:grid}
+.fc.flip .fc-in{transform:rotateY(180deg)}
+.fc-face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;padding:22px;min-height:300px;border:1.5px solid var(--line);background:var(--card);box-shadow:0 10px 30px #3d258022}
+.fc-front{background:linear-gradient(160deg,var(--hem),#5b3bb0);color:#fff;border:0;display:flex;flex-direction:column;cursor:pointer}
+.fc-front .meta{color:#d6c9f2}.fc-front .pill{background:#ffffff26;color:#fff}.fc-front .pill.or{background:var(--eos)}
+.fc-front .qt{flex:1}
+.fc-front .tap{margin-top:16px;font-weight:700;color:#ffd1de;font-size:15px}
+.fc-back{transform:rotateY(180deg);overflow:auto;max-height:70vh}
+.fc.sw-l .fc-in{transform:translateX(-40px) rotate(-3deg) rotateY(180deg);opacity:.4}
+.fc.sw-r .fc-in{transform:translateX(40px) rotate(3deg) rotateY(180deg);opacity:.4}
+.fc-rate{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.fc-rate .btn{min-height:56px;font-size:16px}
+.fc-rate .btn[data-n="2"]{border-color:var(--bad);color:var(--bad)}.fc-rate .btn[data-n="5"]{border-color:var(--mid);color:var(--mid)}.fc-rate .btn[data-n="8"]{border-color:var(--ok);color:var(--ok)}
+.kbd{font-size:12px;color:var(--mute)}
+/* diálogo NotebookLM */
+dialog.nb{border:0;border-radius:18px;padding:0;max-width:min(560px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 20px 60px #0007}
+dialog.nb::backdrop{background:#130d1fb3}
+dialog.nb .in{padding:20px}
+dialog.nb ol{margin:10px 0;padding-left:20px}dialog.nb li{margin:4px 0}
+dialog.nb textarea{width:100%;min-height:150px;font-size:14px;line-height:1.45;margin-top:6px}
+/* confeti */
+.conf{position:fixed;top:-12px;width:9px;height:14px;border-radius:2px;z-index:30;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+.btn{transition:transform .08s}.btn:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.conf{display:none}}
 </style>
 </head>
 <body>
@@ -102,7 +141,7 @@ details.qa[open] summary .ver::after{content:' ▲'}details.qa:not([open]) summa
  </div>
 </div></header>
 <nav><div class="wrap">
- <a href="#hoy">Hoy</a><a href="#oral">Oral</a><a href="#mesa">Mesa completa</a><a href="#escrito">Escrito</a><a href="#preguntas">Preguntas</a><a href="#progreso">Progreso</a><a href="#ajustes">Ajustes</a>
+ <a href="#hoy">Hoy</a><a href="#tarjetas">Tarjetas</a><a href="#oral">Oral</a><a href="#mesa">Mesa completa</a><a href="#escrito">Escrito</a><a href="#preguntas">Preguntas</a><a href="#progreso">Progreso</a><a href="#ajustes">Ajustes</a>
 </div></nav>
 <main class="wrap">
 <div id="setupWarn"></div>
@@ -150,6 +189,29 @@ details.qa[open] summary .ver::after{content:' ▲'}details.qa:not([open]) summa
  <div class="row"><button class="btn p" id="eStart">Armar examen</button><span class="timer" id="eTimer">60:00</span><button class="btn e" id="eSubmit" hidden>Entregar</button></div>
  <div id="eList"></div><div id="eSum"></div>
 </section>
+
+<section class="v" id="v-tarjetas">
+ <h2>Tarjetas</h2>
+ <p class="lead">Leé la pregunta y respondela en voz alta. Después tocá la tarjeta para darla vuelta y calificate. Las que te salen mal vuelven más seguido.</p>
+ <div class="row"><select id="fTopic" aria-label="Tema"></select></div>
+ <div class="fc-top"><div class="fc-bar" aria-hidden="true"><i id="fBar"></i></div><span class="small mute" id="fInfo"></span></div>
+ <div id="fBox"></div>
+ <p class="kbd" style="margin-top:10px">En la compu: espacio da vuelta la tarjeta; 1, 2 y 3 califican. En el teléfono: deslizá a la izquierda (mal) o a la derecha (bien).</p>
+</section>
+
+<dialog class="nb" id="nbDlg" aria-labelledby="nbH">
+ <div class="in">
+  <h3 id="nbH">Preguntarle a NotebookLM</h3>
+  <ol class="small">
+   <li>Tocá <b>Copiar y abrir</b>: el pedido queda copiado y se abre tu notebook.</li>
+   <li>En el chat del notebook, mantené presionado (o Ctrl+V) y elegí <b>Pegar</b>.</li>
+   <li>Enviá: te explica con el Lodish y te repregunta.</li>
+  </ol>
+  <label class="small mute" for="nbTxt">Esto es lo que se va a copiar (lo podés editar):</label>
+  <textarea id="nbTxt"></textarea>
+  <div class="row" style="margin-top:12px;justify-content:flex-end"><button class="btn" id="nbClose">Cerrar</button><button class="btn p" id="nbGo">Copiar y abrir NotebookLM</button></div>
+ </div>
+</dialog>
 
 <section class="v" id="v-preguntas">
  <h2>Preguntas y respuestas</h2>
@@ -246,17 +308,21 @@ function weight(q){let x=1+q.oral*.5+q.rep*.8;const r=S.r[q.id];if(r!==undefined
 function pick(list,avoid){const l=list.filter(q=>q!==avoid);if(!l.length)return null;let tot=l.reduce((a,q)=>a+weight(q),0),r=Math.random()*tot;for(const q of l){r-=weight(q);if(r<=0)return q}return l[l.length-1]}
 function todayTopics(){const t=today();const p=PLAN.find(x=>t.getMonth()===11&&t.getDate()===x[0]);return p&&p[1].length?p[1]:null}
 function pool(v){if(v==='hoy'){const tt=todayTopics();return tt?Q.filter(q=>tt.includes(q.ti)):Q}if(v==='all')return Q;if(v==='red')return Q.filter(q=>S.r[q.id]&&S.r[q.id].n<7);return Q.filter(q=>q.ti===+v)}
-function topicOpts(){const ts=B.map((t,i)=>`<option value="${i}">${esc(SHORT[i]||t.name)} (${t.qs.length})</option>`).join('');$('#oTopic').innerHTML='<option value="hoy">Temas de hoy</option><option value="all">Todos los temas</option><option value="red">Lo que me salió mal</option>'+ts;$('#pTopic').innerHTML='<option value="all">Todos los temas</option>'+ts}
+function topicOpts(){const ts=B.map((t,i)=>`<option value="${i}">${esc(SHORT[i]||t.name)} (${t.qs.length})</option>`).join('');$('#oTopic').innerHTML='<option value="hoy">Temas de hoy</option><option value="all">Todos los temas</option><option value="red">Lo que me salió mal</option>'+ts;$('#pTopic').innerHTML='<option value="all">Todos los temas</option>'+ts;$('#fTopic').innerHTML=$('#oTopic').innerHTML}
 
 /* ---------- Registro ---------- */
 function record(q,nota,mode){const before=todayCount();S.r[q.id]={n:nota,t:Date.now()};S.log.unshift({id:q.id,ti:q.ti,n:nota,m:mode,t:Date.now()});S.log=S.log.slice(0,3000);const k=dkey(today());if(!S.days.includes(k))S.days.push(k);save();stats();
- if(before<GOAL&&todayCount()>=GOAL)toast(`🎯 ¡Meta del día cumplida, ${NAME}! ${GOAL} preguntas hoy.`);checkBadges()}
+ if(before<GOAL&&todayCount()>=GOAL){confetti(120);}if(before<GOAL&&todayCount()>=GOAL)toast(`🎯 ¡Meta del día cumplida, ${NAME}! ${GOAL} preguntas hoy.`);checkBadges()}
 function todayCount(d){const k=dkey(d||today());return S.log.filter(x=>dkey(new Date(x.t))===k).length}
 function copy(text){try{navigator.clipboard.writeText(text)}catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(_){}t.remove()}}
 let toastT=null;
 function toast(msg){let el=$('.toast');if(!el){el=document.createElement('div');el.className='toast';el.setAttribute('role','status');document.body.appendChild(el)}el.textContent=msg;el.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>el.hidden=true,4500)}
-const nbPrompt=q=>`Actuá como mi profesor examinador de BCM y basate solo en las fuentes de este notebook, sobre todo el Lodish 7.ª ed. Pregunta de final (${q.src}): "${q.t}"\n\nExplicame la respuesta paso a paso, citando la fuente, y después haceme una repregunta como en el oral.`;
-function openNB(q,btn){copy(nbPrompt(q));window.open(NB,'_blank','noopener');if(btn){const o=btn.textContent;btn.textContent='Pregunta copiada: pegala en el chat';setTimeout(()=>btn.textContent=o,3000)}}
+const nbPrompt=q=>`Sos mi profesor de Biología Celular y Molecular (UBA). Basate solo en las fuentes de este notebook, sobre todo el Lodish 7.ª ed.\n\nPregunta de final (${q.src}):\n${q.t}\n\n1) Dame la respuesta que sacaría un 10, parte por parte, citando el capítulo del libro.\n2) Explicame con una analogía simple lo más difícil.\n3) Después tomame examen: haceme una repregunta como en el oral y esperá mi respuesta.`;
+function openNB(q){$('#nbTxt').value=nbPrompt(q);const d=$('#nbDlg');if(d.showModal)d.showModal();else d.setAttribute('open','')}
+$('#nbClose').onclick=()=>$('#nbDlg').close();
+$('#nbGo').onclick=()=>{copy($('#nbTxt').value);window.open(NB,'_blank','noopener');$('#nbDlg').close();toast('📋 Pedido copiado. En el chat del notebook: mantené presionado → Pegar.')};
+function confetti(n=70){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const cols=['#d9456f','#ff9bb8','#8f74e0','#5fd3a0','#f2b84b','#ffffff'];
+ for(let i=0;i<n;i++){const c=document.createElement('i');c.className='conf';c.style.left=Math.random()*100+'vw';c.style.background=cols[i%cols.length];c.style.animationDuration=(1.6+Math.random()*1.8)+'s';c.style.animationDelay=(Math.random()*.4)+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),4200)}}
 
 /* ---------- Logros ---------- */
 const BADGES=[
@@ -272,12 +338,12 @@ const BADGES=[
  ['mesa','🎓','Mesa aprobada','Mesa completa con 4 o más',()=>S.mesas.some(n=>n>=4)],
  ['escrito','✍️','Escrito entregado','Un simulacro escrito completo',()=>S.escritos>=1],
  ['ciclo','🔄','Reina del ciclo','10 preguntas de ciclo celular con 7 o más',()=>topicProg(12).ok>=10]];
-function checkBadges(){if(!Q.length)return;BADGES.forEach(([id,ic,name])=>{if(!S.badges.includes(id)&&BADGES.find(b=>b[0]===id)[4]()){S.badges.push(id);save();setTimeout(()=>toast(`${ic} ¡Logro desbloqueado: ${name}!`),900)}});renderBadges()}
+function checkBadges(){if(!Q.length)return;BADGES.forEach(([id,ic,name])=>{if(!S.badges.includes(id)&&BADGES.find(b=>b[0]===id)[4]()){S.badges.push(id);save();setTimeout(()=>{toast(`${ic} ¡Logro desbloqueado: ${name}!`);confetti(60)},900)}});renderBadges()}
 function renderBadges(){$('#badges').innerHTML=BADGES.map(([id,ic,name,desc])=>`<div class="badge ${S.badges.includes(id)?'on':''}"><div class="ic" aria-hidden="true">${ic}</div><b>${esc(name)}</b><span>${esc(desc)}</span></div>`).join('')}
 function renderGoal(){const n=todayCount(),p=Math.min(1,n/GOAL),C=2*Math.PI*40;const done=n>=GOAL;
  const msg=done?`¡Meta cumplida, ${NAME}! Todo lo que sumes ahora es extra.`:n===0?`Hoy la meta es ${GOAL} preguntas. Arrancá con una, la más fácil.`:p<.5?`Vas ${n} de ${GOAL}. ¡Buen arranque!`:`¡Ya pasaste la mitad! Te faltan ${GOAL-n}.`;
  $('#goal').classList.toggle('done',done);
- $('#goal').innerHTML=`<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="40"/><circle class="fg" cx="50" cy="50" r="40" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-p)}"/><text x="50" y="58" text-anchor="middle">${n}/${GOAL}</text></svg><div><h3>Meta de hoy</h3><p style="margin:6px 0 10px">${esc(msg)}</p><a class="btn p" href="#oral">Practicar ahora</a></div>`}
+ $('#goal').innerHTML=`<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="40"/><circle class="fg" cx="50" cy="50" r="40" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-p)}"/><text x="50" y="58" text-anchor="middle">${n}/${GOAL}</text></svg><div><h3>Meta de hoy</h3><p style="margin:6px 0 10px">${esc(msg)}</p><a class="btn p" href="#tarjetas">Practicar ahora</a></div>`}
 function streak(){let s=0,d=today();if(!S.days.includes(dkey(d)))d=new Date(d.getTime()-864e5);while(S.days.includes(dkey(d))){s++;d=new Date(d.getTime()-864e5)}return s}
 function stats(){const d=Math.round((EXAM-today())/864e5);$('#sDays').textContent=d>0?d:d===0?'Hoy':'✓';$('#sDaysL').textContent=d>1?'días para el final':d===1?'día para el final':d===0?'¡es hoy, a romperla!':'final rendido';
  $('#sStreak').textContent=streak();$('#sDone').textContent=S.log.length;const ns=S.log.slice(0,30).map(x=>x.n);$('#sAvg').textContent=ns.length?(ns.reduce((a,b)=>a+b,0)/ns.length).toFixed(1):'–'}
@@ -302,7 +368,7 @@ function oralCard(box,q,onDone,label){
  c.querySelector('.nb').onclick=e=>openNB(q,e.currentTarget);
  c.querySelector('.va').onclick=e=>{const mod=c.querySelector('.mod');if(mod.innerHTML){mod.innerHTML='';e.currentTarget.textContent='Ver respuesta';return}
   e.currentTarget.textContent='Ocultar respuesta';clearInterval(timer);timer=null;
-  mod.innerHTML=modeloHTML(q)+(first===null?`<div class="self row"><span>¿Cómo te salió comparado con la respuesta?</span><button class="btn" data-n="2">Mal</button><button class="btn" data-n="5">Más o menos</button><button class="btn" data-n="8">Bien</button></div>`:'');
+  mod.innerHTML=modeloHTML(q,true)+(first===null?`<div class="self row"><span>¿Cómo te salió comparado con la respuesta?</span><button class="btn" data-n="2">Mal</button><button class="btn" data-n="5">Más o menos</button><button class="btn" data-n="8">Bien</button></div>`:'');
   const self=mod.querySelector('.self');if(self)self.onclick=ev=>{const n=ev.target.dataset.n;if(n===undefined)return;first=+n;record(q,first,'autoevaluación');
    self.innerHTML=`<span class="aliento" style="margin:0">${esc(+n>=8?`¡Excelente, ${NAME}! Sumaste una más.`:+n>=5?'¡Bien! Repasá lo que faltó y la próxima sale redonda.':'Tranqui: ahora ya la leíste, la próxima te sale mejor.')}</span><button class="btn nx">${onDone?'Siguiente':'Otra pregunta'}</button>`;
    self.querySelector('.nx').onclick=()=>onDone?onDone(first):oralNew()}};
@@ -314,7 +380,19 @@ function oralCard(box,q,onDone,label){
    out.querySelector('.nx').onclick=()=>onDone?onDone(first):oralNew();
   }catch(err){c.querySelector('.out').innerHTML=`<p class="warn">${esc(err.message)}</p>`}
   b.disabled=false;b.textContent='Corregir con IA'}}
-function modeloHTML(q){return q.a?`<div class="modelo"><h4>Respuesta modelo</h4><div class="txt">${esc(q.a)}</div></div>`:`<div class="modelo"><h4>Respuesta modelo</h4><p style="margin:0">Esta pregunta todavía no tiene respuesta cargada. Usá "Preguntar en NotebookLM".</p></div>`}
+function fmtAns(a,steps){let h='',open=false,k=0;const close=()=>{if(open){h+='</ul>';open=false}};
+ a.split('\n').map(s=>s.trim()).filter(Boolean).forEach(l=>{
+  if(/^Fuente:/i.test(l)){close();h+=`<p class="ans-src">${esc(l)}</p>`;return}
+  if(/^[•\-·]\s*/.test(l)){if(!open){h+='<ul class="ans-ul">';open=true}h+=`<li class="${steps&&k++>0?'hid':''}">${esc(l.replace(/^[•\-·]\s*/,''))}</li>`;return}
+  close();h+=`<p class="ans-part">${esc(l)}</p>`});close();return h}
+function modeloHTML(q,steps){if(!q.a)return `<div class="modelo"><h4>Respuesta modelo</h4><p style="margin:0">Esta pregunta todavía no tiene respuesta cargada. Usá "Preguntar en NotebookLM".</p></div>`;
+ const n=(q.a.match(/^\s*[•\-·]/gm)||[]).length;
+ return `<div class="modelo"><h4>Respuesta modelo</h4>${fmtAns(q.a,steps&&n>1)}${steps&&n>1?`<div class="row steps-row"><button class="btn p stepNext">Siguiente punto (1/${n})</button><button class="btn stepAll">Ver todo</button></div>`:''}</div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('.stepNext,.stepAll');if(!b)return;const m=b.closest('.modelo');const hid=[...m.querySelectorAll('li.hid')];
+ const show=li=>{li.classList.remove('hid');li.classList.add('new')};
+ if(b.classList.contains('stepAll'))hid.forEach(show);else if(hid[0])show(hid[0]);
+ const left=m.querySelectorAll('li.hid').length,tot=m.querySelectorAll('.ans-ul li').length;
+ if(!left)b.closest('.steps-row').remove();else m.querySelector('.stepNext').textContent=`Siguiente punto (${tot-left}/${tot})`});
 function oralNew(){const q=pick(pool($('#oTopic').value));if(q)oralCard($('#oBox'),q)}
 $('#oNext').onclick=oralNew;$('#oTopic').onchange=oralNew;
 
@@ -378,15 +456,41 @@ $('#pList').addEventListener('click',e=>{const id=e.target.dataset.id,nb=e.targe
  if(nb){openNB(Q.find(x=>x.id===nb),e.target);return}
  if(id){const q=Q.find(x=>x.id===id);location.hash='oral';setTimeout(()=>oralCard($('#oBox'),q),0)}});
 
+/* ---------- Tarjetas ---------- */
+let fq=null,fDone=0;
+function fInfo(){const n=todayCount();$('#fBar').style.width=Math.min(100,n/GOAL*100)+'%';$('#fInfo').textContent=n>=GOAL?`🎯 Meta cumplida: ${n} hoy. ¡Todo lo que sumes es extra!`:`Hoy: ${n} de ${GOAL} · esta sesión: ${fDone}`}
+function fNext(){fq=pick(pool($('#fTopic').value),fq);if(!fq)return;const q=fq;
+ $('#fBox').innerHTML=`<div class="fc" id="fc"><div class="fc-in">
+  <div class="fc-face fc-front" role="button" tabindex="0" aria-label="Dar vuelta la tarjeta"><div class="meta">${meta(q)}</div><div class="qt">${esc(q.t)}</div><div class="tap">Tocá para ver la respuesta ↻</div></div>
+  <div class="fc-face fc-back" aria-live="polite">${modeloHTML(q)}<div class="row" style="margin-top:10px"><button class="btn sm" data-a="speak">Escuchar pregunta</button><button class="btn sm" data-a="nb">Preguntar en NotebookLM</button><button class="btn sm" data-a="back">Ver la pregunta</button></div></div>
+ </div></div>
+ <div class="fc-rate" id="fRate" hidden><button class="btn" data-n="2">😕 Mal</button><button class="btn" data-n="5">🤔 Más o menos</button><button class="btn" data-n="8">😎 Bien</button></div>`;
+ const fc=$('#fc'),front=fc.querySelector('.fc-front');
+ const flip=()=>{fc.classList.toggle('flip');$('#fRate').hidden=!fc.classList.contains('flip');if(fc.classList.contains('flip'))fc.querySelector('.fc-back').scrollTop=0};
+ front.onclick=flip;front.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();flip()}};
+ fc.querySelector('.fc-back').onclick=e=>{const a=e.target.dataset.a;if(a==='speak')speak(q.t);if(a==='nb')openNB(q);if(a==='back')flip()};
+ let x0=null;fc.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+ fc.addEventListener('touchend',e=>{if(x0===null||!fc.classList.contains('flip'))return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>80)fRate(dx>0?8:2)});
+ fInfo()}
+function fRate(n){if(!fq)return;const fc=$('#fc');record(fq,n,'tarjeta');fDone++;
+ if(fc){fc.classList.add(n>=5?'sw-r':'sw-l')}
+ if(fDone%5===0&&todayCount()<GOAL)toast(`💪 ¡${fDone} tarjetas seguidas, ${NAME}! Seguí así.`);
+ setTimeout(fNext,matchMedia('(prefers-reduced-motion: reduce)').matches?0:260)}
+$('#fBox').addEventListener('click',e=>{const b=e.target.closest('#fRate .btn');if(b)fRate(+b.dataset.n)});
+$('#fTopic').onchange=()=>{fq=null;fNext()};
+addEventListener('keydown',e=>{if(location.hash!=='#tarjetas'||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)||$('#nbDlg').open)return;const fc=$('#fc');if(!fc)return;
+ if(e.key===' '){e.preventDefault();fc.querySelector('.fc-front').click()}
+ else if(fc.classList.contains('flip')&&['1','2','3'].includes(e.key))fRate({1:2,2:5,3:8}[e.key])});
+
 function warn(){$('#setupWarn').innerHTML=!key()&&location.hash==='#ajustes'?`<p class="warn">Sin clave de Gemini igual podés practicar: tocá "Ver respuesta" y calificate. Con la clave, además te corrige la IA.</p>`:!Q.length?`<p class="warn">Falta el banco de preguntas: cargalo en <a href="#ajustes">Ajustes</a>.</p>`:''}
 
 /* ---------- Router y carga ---------- */
-const VIEWS=['hoy','oral','mesa','escrito','preguntas','progreso','ajustes'];
+const VIEWS=['hoy','tarjetas','oral','mesa','escrito','preguntas','progreso','ajustes'];
 function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'hoy';$$('section.v').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));$$('nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v));
- if(v==='progreso')renderProg();if(v==='hoy')renderHoy();if(v==='preguntas')renderPreg();if(v==='oral'&&!$('#oBox').innerHTML&&Q.length)oralNew();warn()}
+ if(v==='progreso')renderProg();if(v==='hoy')renderHoy();if(v==='preguntas')renderPreg();if(v==='tarjetas'&&!fq&&Q.length)fNext();if(v==='oral'&&!$('#oBox').innerHTML&&Q.length)oralNew();warn()}
 addEventListener('hashchange',route);
 function loadBank(d){B=d;Q=[];d.forEach((t,ti)=>t.qs.forEach((q,qi)=>Q.push(Object.assign({},q,{id:ti+'-'+qi,ti}))));$('#bankInfo').textContent=`${Q.length} preguntas de finales en ${B.length} temas.`;topicOpts();BADGES.forEach(b=>{if(!S.badges.includes(b[0])&&b[4]())S.badges.push(b[0])});save();warn();route()}
-Promise.all([fetch('guia.json').then(r=>r.json()).catch(()=>[]),fetch('bank.json').then(r=>r.ok?r.json():null).catch(()=>null)]).then(([g,b])=>{G=g;const d=b||LS('mesa.bank');if(d)loadBank(d);else{$('#bankInfo').textContent='Todavía no hay banco cargado.';warn();route()}});
+Promise.all([fetch('guia.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[]),fetch('bank.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([g,b])=>{G=g;const d=b||LS('mesa.bank');if(d)loadBank(d);else{$('#bankInfo').textContent='Todavía no hay banco cargado.';warn();route()}});
 stats();ics();warn();route();
 
 /* ---------- App instalable ---------- */
