@@ -674,10 +674,19 @@ $('#focusOpen').onclick=focusOpen;
 $('#fDur').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;fDurSel=+b.dataset.m;$$('#fDur .chip').forEach(c=>c.setAttribute('aria-pressed',c===b))};
 $('#fWhere').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;fWhereSel=b.dataset.w;$$('#fWhere .chip').forEach(c=>c.setAttribute('aria-pressed',c===b));$('#fWhereTxt').textContent=WHERE[fWhereSel]};
 $('#fCancel').onclick=()=>{$('#fov').hidden=true};
+// Aviso sonoro al terminar el foco: el AudioContext se crea con el clic de Empezar (los navegadores lo exigen).
+let actx=null;
+function chimeUnlock(){try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume()}catch(e){actx=null}}
+function chime(){try{navigator.vibrate&&navigator.vibrate([300,150,300,150,600])}catch(e){}
+ if(!actx)return;const go=()=>{const t0=actx.currentTime+.05;
+  for(let r=0;r<3;r++)[523.25,659.25,783.99,1046.5].forEach((f,i)=>{const t=t0+r*1.6+i*.18,o=actx.createOscillator(),g=actx.createGain();
+   o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.35,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+1.1);
+   o.connect(g).connect(actx.destination);o.start(t);o.stop(t+1.2)})};
+ actx.state==='suspended'?actx.resume().then(go).catch(()=>{}):go()}
 $('#fStart').onclick=async()=>{
  const wantPip=$('#fFull').checked;          // el checkbox ahora es "cronómetro flotante"
  F={mode:fWhereSel,dur:fDurSel*60,left:fDurSel*60,sec:0,out:0,idle:0,leaves:0,state:'in',paused:false,t:Date.now(),awaySince:null};
- lastAct=Date.now();
+ lastAct=Date.now();chimeUnlock();
  if(wantPip)openPip();                        // necesita el gesto del clic: va primero
  if('Notification' in window&&Notification.permission==='default')Notification.requestPermission().catch(()=>{});
  startIdleDetector();
@@ -715,7 +724,7 @@ function fEnd(complete){if(!F)return;clearInterval(fTimer);const f=F;F=null;
  $('#fsMin').textContent=Math.round(f.sec/60);$('#fsPct').textContent=pct+'%';$('#fsOut').textContent=f.leaves;
  $('#fEndH').textContent=complete?(pct>=85?`¡Impecable, ${NAME}! 🌟`:`¡Sesión completa, ${NAME}!`):'Sesión guardada';
  $('#fEndMsg').textContent=pct>=85?'Te concentraste casi todo el tiempo. Así se prepara un final.':pct>=60?'Buen trabajo. La próxima, probá dejar el celular en otra habitación.':'Hubo bastantes interrupciones. Una sesión corta de 15 min también suma.';
- if(complete){confetti(100);if('Notification' in window&&Notification.permission==='granted'){try{new Notification('Mesa BCM',{body:`¡Terminaste! ${Math.round(f.sec/60)} min de foco. Tomate un descanso.`,icon:'icon-192.png'})}catch(e){}}}
+ if(complete){chime();confetti(100);if('Notification' in window&&Notification.permission==='granted'){try{new Notification('Mesa BCM',{body:`¡Terminaste! ${Math.round(f.sec/60)} min de foco. Tomate un descanso.`,icon:'icon-192.png'})}catch(e){}}}
  checkBadges();focusStats();if(location.hash==='#hoy'||!location.hash)renderHoy()}
 $('#fAgain').onclick=()=>{$('#fovEnd').hidden=true;focusOpen()};
 $('#fClose').onclick=()=>{$('#fov').hidden=true;clearInterval(brk)};
