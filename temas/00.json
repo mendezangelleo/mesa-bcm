@@ -1,0 +1,49 @@
+{
+"id":0,
+"tema":"Proteínas",
+"fuente":"Preguntas de finales (el PPT del teórico 3 no se pudo leer) · Lodish cap. 3",
+"alcance":["Qué es una proteína: polímero de aminoácidos unidos por enlaces peptídicos; propiedades de las cadenas laterales","Niveles de estructura: primaria, secundaria (hélice α, lámina β), terciaria y cuaternaria","Conformación nativa e interacciones que la estabilizan: puentes de hidrógeno, iónicas, Van der Waals, efecto hidrofóbico, puentes disulfuro","Desnaturalización: agentes (calor, pH, urea, detergentes, reductores) y renaturalización (experimento de Anfinsen)","Dominios y motivos; familias de proteínas","Plegamiento asistido por chaperonas; causas de mal plegamiento y destino de las proteínas mal plegadas","Regulación de la actividad: fosforilación, unión de nucleótidos, alosterismo","Proteínas G: interruptores moleculares; triméricas vs monoméricas (Ras); GEF y GAP"],
+"podcast":[
+"Repaso de Estructura y función de proteínas. El PPT del teórico 3 está en imágenes y no pude leerlo, así que este repaso sigue las preguntas de finales y los libros. Las preguntas típicas son: qué es una proteína, qué es la conformación nativa y qué la estabiliza, cómo se desnaturaliza, qué es un dominio, qué son las proteínas G y qué tipo de proteína es Ras.",
+"Una proteína es un polímero lineal de aminoácidos unidos por enlaces peptídicos, que se pliega en una forma tridimensional específica de la que depende su función. Cada aminoácido tiene un carbono alfa con un grupo amino, un grupo carboxilo y una cadena lateral. Las cadenas laterales pueden ser no polares, polares sin carga, ácidas o básicas, y son las que determinan cómo se pliega la proteína y con qué interactúa.",
+"Se describen cuatro niveles de estructura. La primaria es la secuencia de aminoácidos. La secundaria son los plegamientos locales estabilizados por puentes de hidrógeno entre átomos del esqueleto: la hélice alfa y la lámina beta. La terciaria es el plegamiento tridimensional completo de una cadena. Y la cuaternaria es la asociación de varias subunidades, como la hemoglobina con sus cuatro cadenas.",
+"La conformación nativa es la forma tridimensional funcional de la proteína, que en general es la de menor energía libre. La estabilizan muchas interacciones débiles no covalentes: puentes de hidrógeno, interacciones iónicas, fuerzas de Van der Waals, y sobre todo el efecto hidrofóbico, que lleva a las cadenas laterales no polares a esconderse en el interior, lejos del agua. A eso se suman enlaces covalentes, los puentes disulfuro entre cisteínas, frecuentes en proteínas secretadas, que se forman en el retículo endoplasmático.",
+"La desnaturalización es la pérdida de la conformación nativa sin romper los enlaces peptídicos, y con ella se pierde la función. Experimentalmente se logra con calor, cambios extremos de pH, agentes caotrópicos como la urea, detergentes como el SDS, o agentes reductores como el beta mercaptoetanol, que rompen los puentes disulfuro. El experimento de Anfinsen con la ribonucleasa mostró que, al quitar la urea y el reductor, la proteína recupera su forma y su actividad: la información para plegarse está en la secuencia de aminoácidos.",
+"Un dominio es una región de la proteína, de unas 40 a 350 aminoácidos, que se pliega de manera independiente en una estructura compacta y estable y suele tener una función propia, como unir ATP, unir ADN o reconocer fosfotirosinas, como los dominios SH2. Muchas proteínas están formadas por combinaciones de dominios. Un motivo, en cambio, es una combinación pequeña de elementos de estructura secundaria que se repite en muchas proteínas, como hélice-giro-hélice o el dedo de zinc.",
+"En la célula el plegamiento no es siempre espontáneo. Las chaperonas, como Hsp70, que actúa durante la traducción, y las chaperoninas Hsp60, que forman una cámara aislada, evitan interacciones indebidas de las regiones hidrofóbicas expuestas. Las causas de mal plegamiento incluyen mutaciones, estrés por calor, estrés oxidativo, falta de chaperonas o un exceso de síntesis. Las proteínas mal plegadas se intentan replegar; si no se puede, se marcan con ubiquitina y se degradan en el proteasoma. Si se acumulan en el retículo, se activa la respuesta a proteínas mal plegadas.",
+"La actividad de muchas proteínas se regula. Una forma es la fosforilación por quinasas y la desfosforilación por fosfatasas. Otra es la regulación alostérica, cuando la unión de un ligando en un sitio cambia la forma de otro sitio. Y otra es la unión de nucleótidos, como en las proteínas G.",
+"Las proteínas G son interruptores moleculares que unen GTP. Están encendidas cuando unen GTP y apagadas cuando lo hidrolizan a GDP, gracias a su actividad GTPasa intrínseca. El encendido lo promueven los GEF, factores intercambiadores de nucleótidos de guanina, que cambian GDP por GTP; el apagado lo aceleran las GAP, proteínas activadoras de la GTPasa. Se clasifican en dos grupos por su estructura. Las triméricas, con subunidades alfa, beta y gamma, se acoplan a receptores de siete pasos transmembrana; el receptor activado actúa como GEF. Y las monoméricas, o pequeñas, como Ras, Rab, Ran, Arf, Sar1 y Rho.",
+"Ras es entonces una GTPasa monomérica anclada a la cara interna de la membrana. Se activa cuando un receptor tirosina quinasa recluta a Grb2 y a Sos, que es su GEF; Ras unido a GTP activa a Raf y la cascada MAPK. Se apaga cuando una GAP acelera la hidrólisis. Las mutaciones que impiden la hidrólisis dejan a Ras siempre activo y son oncogénicas.",
+"Resumen para la mesa: definí proteína y sus cuatro niveles de estructura; explicá la conformación nativa y las interacciones que la estabilizan; los agentes desnaturalizantes y el experimento de Anfinsen; qué es un dominio con ejemplo; el rol de las chaperonas y el destino de las proteínas mal plegadas; y las proteínas G, con GEF, GAP, la diferencia entre triméricas y monoméricas, y Ras como ejemplo."
+],
+"tarjetas":[
+["¿Qué es una proteína?","Polímero lineal de aminoácidos unidos por enlaces peptídicos, plegado en una forma 3D que determina su función."],
+["Estructura primaria","Secuencia de aminoácidos."],
+["Estructura secundaria","Plegamientos locales estabilizados por puentes H del esqueleto: hélice α y lámina β."],
+["Estructura terciaria y cuaternaria","Terciaria: plegamiento 3D de una cadena. Cuaternaria: asociación de subunidades."],
+["¿Qué es la conformación nativa?","La forma 3D funcional, en general la de menor energía libre."],
+["Interacciones que estabilizan la conformación nativa","Puentes H, iónicas, Van der Waals, efecto hidrofóbico y puentes disulfuro."],
+["¿Qué es la desnaturalización?","Pérdida de la conformación nativa (y la función) sin romper enlaces peptídicos."],
+["Agentes desnaturalizantes","Calor, pH extremo, urea, detergentes (SDS), reductores (β-mercaptoetanol)."],
+["Experimento de Anfinsen","La ribonucleasa desnaturalizada recupera forma y actividad: la secuencia determina el plegamiento."],
+["¿Qué es un dominio?","Región que se pliega de forma independiente y estable, con función propia (ej.: SH2, unión a ATP)."],
+["Dominio vs motivo","Motivo: combinación pequeña de estructuras secundarias que se repite (hélice-giro-hélice, dedo de zinc)."],
+["Función de las chaperonas","Evitan interacciones indebidas y ayudan al plegamiento (Hsp70 cotraduccional, Hsp60 postraduccional)."],
+["Causas de mal plegamiento","Mutaciones, calor, estrés oxidativo, falta de chaperonas, exceso de síntesis."],
+["Destino de una proteína mal plegada","Replegado; si no, ubiquitinación y proteasoma; en el RE, respuesta UPR."],
+["¿Qué son las proteínas G?","Interruptores moleculares: activas con GTP, inactivas con GDP."],
+["GEF y GAP","GEF: cambia GDP por GTP (enciende). GAP: acelera la hidrólisis de GTP (apaga)."],
+["Proteínas G triméricas vs monoméricas","Triméricas: α, β, γ, acopladas a GPCR. Monoméricas: Ras, Rab, Ran, Arf, Sar1, Rho."],
+["¿Qué tipo de proteína es Ras?","GTPasa monomérica anclada a la membrana; su GEF es Sos; activa Raf y la cascada MAPK."]
+],
+"quiz":[
+["La estructura secundaria se estabiliza principalmente por:",["Puentes disulfuro","Puentes de hidrógeno entre átomos del esqueleto","Enlaces peptídicos","Interacciones con chaperonas"],1,"Así se forman la hélice α y la lámina β."],
+["La principal fuerza que lleva los residuos no polares al interior es:",["Enlace iónico","Efecto hidrofóbico","Puente disulfuro","Enlace peptídico"],1,"Los residuos no polares se alejan del agua."],
+["El β-mercaptoetanol desnaturaliza porque:",["Hidroliza enlaces peptídicos","Reduce los puentes disulfuro","Agrega fosfatos","Une GTP"],1,"La urea, en cambio, rompe interacciones no covalentes."],
+["El experimento de Anfinsen demostró que:",["Las chaperonas son imprescindibles","La secuencia de aminoácidos determina el plegamiento","Las proteínas no pueden renaturalizarse","El plegamiento requiere ATP"],1,"La ribonucleasa recuperó su actividad al quitar los desnaturalizantes."],
+["Un dominio proteico es:",["Un aminoácido modificado","Una región que se pliega independientemente con función propia","La secuencia completa","Un enlace disulfuro"],1,"Ejemplo: el dominio SH2 une fosfotirosinas."],
+["Una proteína G está activa cuando:",["Une GDP","Une GTP","Está fosforilada en tirosina","Está unida a GAP"],1,"La GAP acelera la hidrólisis y la apaga."],
+["Sos actúa sobre Ras como:",["GAP","GEF","Quinasa","Fosfatasa"],1,"Intercambia GDP por GTP."],
+["Ras pertenece a las proteínas G:",["Triméricas","Monoméricas","Receptoras","Motoras"],1,"Las triméricas se acoplan a receptores de siete pasos."]
+]
+}
