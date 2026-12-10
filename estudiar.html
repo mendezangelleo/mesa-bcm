@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estudiar · Mesa BCM</title><meta name="theme-color" content="#3d2580">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#130d1f);--ink:light-dark(#1d1430,#f1ebf8);--mute:light-dark(#62577a,#b3a8c7);--hem:#3d2580;--hem2:light-dark(#efe8fa,#1f1633);--line:light-dark(#ddd2ee,#3a2e52);--eos:light-dark(#d9456f,#ff7ba0);--card:light-dark(#fff,#1a1229);--ok:light-dark(#1f7a55,#5fd3a0);--mid:light-dark(#b0700a,#f2b84b);--bad:light-dark(#c02a4f,#ff7b98)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+button,select,input,textarea{font:inherit;color:inherit}
+.btn{min-height:46px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
+.btn.p{background:var(--hem);border-color:var(--hem);color:#fff}.btn.e{background:var(--eos);border-color:var(--eos);color:#fff}
+.btn:disabled{opacity:.5}
+.btn:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--eos);outline-offset:2px}
+select,input,textarea{min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);padding:8px 12px;font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mute{color:var(--mute)}.small{font-size:14px}
+header{background:var(--hem);color:#fff}
+header .wrap{padding-block:22px 18px}
+header h1{font-size:clamp(26px,5vw,38px)}
+header p{margin:6px 0 0;color:#e2d8f7}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.stats b{display:block;font:700 clamp(22px,6vw,30px)/1 Sora;color:#fff}.stats span{font-size:12px;color:#d6c9f2;line-height:1.2;display:block;margin-top:4px}
+.stats .hot b{color:#ff9bb8}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:14px 12px 11px;text-decoration:none;color:var(--mute);font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--eos)}
+main{padding:22px 0 60px}
+section.v{display:none}section.v.on{display:block}
+.v h2{font-size:26px;margin-bottom:6px}
+.lead{color:var(--mute);margin:0 0 16px}
+.card{border:1.5px solid var(--line);border-radius:16px;background:var(--card);padding:18px;margin-top:14px}
+.today{border-color:var(--eos);box-shadow:0 0 0 3px color-mix(in srgb,var(--eos) 20%,transparent)}
+.msg{background:var(--hem2);border-radius:14px;padding:14px 16px;margin-top:14px;font-size:18px}
+.bar{height:8px;border-radius:9px;background:var(--hem2);overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;background:var(--ok)}
+.tp{margin-top:10px}.tp .nm{display:flex;justify-content:space-between;gap:8px;font-size:15px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:14px;color:var(--mute);margin-bottom:10px}
+.pill{border-radius:99px;padding:1px 10px;font-weight:700;font-size:13px;background:var(--hem2);color:var(--ink)}.pill.or{background:var(--eos);color:#fff}
+.qt{white-space:pre-line;font-size:20px;line-height:1.5}
+.follow{border-left:4px solid var(--eos);padding:6px 0 6px 12px;margin-top:12px}
+textarea.ans{width:100%;min-height:150px;margin-top:12px;line-height:1.5}
+.partial{font-style:italic;color:var(--mute);min-height:1.4em;font-size:15px}
+.timer{font:700 22px/1 Sora;font-variant-numeric:tabular-nums}.timer.out{color:var(--bad)}
+.res{margin-top:14px;border-radius:14px;background:var(--hem2);padding:16px}
+.res .nota{font:700 42px/1 Sora}
+.res h4{margin:12px 0 4px;font-family:Sora;font-size:15px}.res ul{margin:0;padding-left:20px}
+.aliento{margin-top:12px;font-weight:600;color:var(--eos)}
+.rec{background:var(--eos)!important;border-color:var(--eos)!important;color:#fff}
+.spin{display:inline-block;width:16px;height:16px;border:2.5px solid currentColor;border-right-color:transparent;border-radius:50%;animation:sp .8s linear infinite;vertical-align:-3px}
+@keyframes sp{to{transform:rotate(1turn)}}
+.prog{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.warn{background:color-mix(in srgb,var(--mid) 15%,var(--card));border:1.5px solid var(--mid);border-radius:12px;padding:12px 14px;margin-top:12px}
+.bl{list-style:none;padding:0;margin:12px 0 0}.bl li{border-bottom:1px solid var(--line);padding:10px 0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--line);margin-right:6px}.d0{background:var(--bad)}.d1{background:var(--mid)}.d2{background:var(--ok)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.tabs2{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}.tabs2 button[aria-pressed=true]{background:var(--hem);border-color:var(--hem);color:#fff}
+.para{padding:10px 12px;border-radius:10px;margin:4px 0;cursor:pointer}.para.on{background:var(--hem2);outline:2px solid var(--eos)}
+.flip{min-height:200px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:20px;cursor:pointer;background:var(--hem);color:#fff;border-radius:18px;padding:24px;margin-top:14px}
+.flip.back{background:var(--card);color:var(--ink);border:2px solid var(--hem)}
+.opt{display:block;width:100%;text-align:left;margin-top:8px}.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--card))}
+.scope li{margin:3px 0}
+</style></head><body>
+<header><div class="wrap"><h1>Estudiar</h1><p>Podcast, tarjetas y cuestionario por tema, según los teóricos de la cátedra.</p></div></header>
+<nav><div class="wrap"><a href="index.html">← Volver a Mesa BCM</a></div></nav>
+<main class="wrap">
+ <div class="row"><select id="sTopic" aria-label="Tema"></select><label class="small row">Voz <select id="vVoice" aria-label="Voz"></select></label></div>
+ <div id="sBox"></div>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+const SHORT=['Proteínas','Membranas y lípidos','Transporte','Compartimientos','Tráfico vesicular','Núcleo y genoma','Regulación génica','Señalización','Técnicas de ADN','Microscopía','Citoesqueleto','Replicación y reparación','Ciclo celular','Uniones y matriz','Apoptosis','Autofagia','Meiosis y fecundación','Diferenciación','Cáncer'];
+let voices=[];
+function loadVoices(){voices=(speechSynthesis.getVoices()||[]).filter(v=>/^es/i.test(v.lang));const sel=$('#vVoice');const cur=LS('mesa.voice');sel.innerHTML=voices.length?voices.map(v=>`<option ${v.name===cur?'selected':''}>${esc(v.name)}</option>`).join(''):'<option>Voz del sistema</option>'}
+if('speechSynthesis' in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+
+
+const TEMAS={};let sMode='podcast',reading=false,pIdx=0;
+const AVAIL=[4,5,6,7,8,9,10,11,12,13,16];
+function sOpts(){$('#sTopic').innerHTML=SHORT.map((n,i)=>`<option value="${i}" ${AVAIL.includes(i)?'':'disabled'}>${String(i).padStart(2,'0')} · ${esc(n)}${AVAIL.includes(i)?'':' (próximamente)'}</option>`).join('');$("#sTopic").value=AVAIL[0]}
+async function loadTema(i){if(TEMAS[i])return TEMAS[i];const r=await fetch(`temas/${String(i).padStart(2,'0')}.json`);if(!r.ok)throw new Error('Tema no disponible todavía');return TEMAS[i]=await r.json()}
+async function renderEst(){speechSynthesis&&speechSynthesis.cancel();reading=false;const i=+$('#sTopic').value;let t;try{t=await loadTema(i)}catch(e){$('#sBox').innerHTML=`<p class="warn">${esc(e.message)}</p>`;return}
+ $('#sBox').innerHTML=`<div class="card"><p class="small mute" style="margin:0">${esc(t.fuente)}</p><details style="margin-top:8px"><summary><b>Qué entra según el teórico</b></summary><ul class="scope">${t.alcance.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></details>
+ <div class="tabs2">${[['podcast','Podcast'],['tarjetas','Tarjetas'],['quiz','Cuestionario']].map(([k,l])=>`<button class="btn" data-m="${k}" aria-pressed="${sMode===k}">${l}</button>`).join('')}</div><div id="sIn"></div></div>`;
+ $$('#sBox .tabs2 button').forEach(b=>b.onclick=()=>{sMode=b.dataset.m;renderEst()});
+ if(sMode==='podcast')podcast(t);else if(sMode==='tarjetas')cards(t,i);else quiz(t,i)}
+function podcast(t){pIdx=0;const box=$('#sIn');box.innerHTML=`<div class="row" style="margin-top:12px"><button class="btn p" id="pPlay">▶ Escuchar</button><button class="btn" id="pPrev">Anterior</button><button class="btn" id="pNext">Siguiente</button><label class="small row">Velocidad <select id="pRate"><option>0.9</option><option selected>1</option><option>1.15</option><option>1.3</option></select></label></div><p class="small mute">Unos ${Math.round(t.podcast.join(' ').split(' ').length/150)} minutos. Tocá un párrafo para empezar desde ahí.</p>${t.podcast.map((p,k)=>`<div class="para" data-k="${k}">${esc(p)}</div>`).join('')}`;
+ const hl=()=>$$('#sIn .para').forEach(d=>d.classList.toggle('on',+d.dataset.k===pIdx&&reading));
+ const say=()=>{if(!reading)return;hl();const el=$(`#sIn .para[data-k="${pIdx}"]`);el&&el.scrollIntoView({block:'center',behavior:'smooth'});const u=new SpeechSynthesisUtterance(t.podcast[pIdx]);const v=voices.find(x=>x.name===$('#vVoice').value)||voices.find(x=>/es-AR/i.test(x.lang))||voices[0];if(v){u.voice=v;u.lang=v.lang}else u.lang='es-AR';u.rate=+$('#pRate').value;u.onend=()=>{if(!reading)return;if(pIdx<t.podcast.length-1){pIdx++;say()}else{reading=false;hl();$('#pPlay').textContent='▶ Escuchar'}};speechSynthesis.speak(u)};
+ const go=k=>{pIdx=Math.max(0,Math.min(t.podcast.length-1,k));speechSynthesis.cancel();if(reading)setTimeout(say,150);else hl()};
+ $('#pPlay').onclick=()=>{if(reading){reading=false;speechSynthesis.cancel();$('#pPlay').textContent='▶ Escuchar';hl()}else{reading=true;$('#pPlay').textContent='⏸ Pausar';speechSynthesis.cancel();setTimeout(say,150)}};
+ $('#pPrev').onclick=()=>go(pIdx-1);$('#pNext').onclick=()=>go(pIdx+1);
+ $$('#sIn .para').forEach(d=>d.onclick=()=>{pIdx=+d.dataset.k;if(!reading){reading=true;$('#pPlay').textContent='⏸ Pausar'}speechSynthesis.cancel();setTimeout(say,150)})}
+function cards(t,ti){const key='mesa.cards.'+ti;let st=LS(key)||{};let order=t.tarjetas.map((_,k)=>k).filter(k=>st[k]!==2);if(!order.length)order=t.tarjetas.map((_,k)=>k);let pos=0,back=false;
+ const box=$('#sIn');const draw=()=>{const k=order[pos];const done=t.tarjetas.filter((_,j)=>st[j]===2).length;box.innerHTML=`<p class="small mute" style="margin-top:12px">Sabidas: ${done}/${t.tarjetas.length} · tarjeta ${pos+1} de ${order.length}</p><div class="flip ${back?'back':''}" id="fc">${esc(t.tarjetas[k][back?1:0])}</div><p class="small mute" style="text-align:center">Tocá la tarjeta para darla vuelta</p><div class="row" style="justify-content:center">${back?'<button class="btn" data-r="0">No la sabía</button><button class="btn" data-r="1">Más o menos</button><button class="btn p" data-r="2">La sabía</button>':'<button class="btn" id="fv">Ver respuesta</button>'}<button class="btn" id="fr">Reiniciar</button></div>`;
+  $('#fc').onclick=()=>{back=!back;draw()};const fv=$('#fv');if(fv)fv.onclick=()=>{back=true;draw()};
+  $('#fr').onclick=()=>{st={};LS(key,st);order=t.tarjetas.map((_,j)=>j);pos=0;back=false;draw()};
+  $$('#sIn [data-r]').forEach(b=>b.onclick=()=>{const r=+b.dataset.r;st[k]=r;LS(key,st);if(r<2)order.push(k);pos++;back=false;if(pos>=order.length){box.innerHTML=`<div class="msg">¡Terminaste la ronda! Sabidas ${t.tarjetas.filter((_,j)=>st[j]===2).length} de ${t.tarjetas.length}.</div><button class="btn p" id="fa">Otra ronda con las que faltan</button>`;$('#fa').onclick=()=>cards(t,ti);return}draw()})};draw()}
+function quiz(t,ti){const qs=t.quiz.map((q,k)=>k).sort(()=>Math.random()-.5);let pos=0,ok=0;const box=$('#sIn');
+ const draw=()=>{if(pos>=qs.length){const n=Math.round(ok/qs.length*10);box.innerHTML=`<div class="card today"><p style="font:700 48px/1 Sora;margin:0;color:var(--eos)">${ok}/${qs.length}</p><p>${n>=7?'¡Muy bien! Este tema está firme.':n>=4?'Bien encaminada: repasá las que fallaste.':'Volvé al podcast y a las tarjetas, y probá de nuevo.'}</p><button class="btn p" id="qa">Hacerlo de nuevo</button></div>`;$('#qa').onclick=()=>quiz(t,ti);return}
+  const q=t.quiz[qs[pos]];box.innerHTML=`<p class="small mute" style="margin-top:12px">Pregunta ${pos+1} de ${qs.length} · correctas ${ok}</p><div class="qt">${esc(q[0])}</div>${q[1].map((o,j)=>`<button class="btn opt" data-j="${j}">${esc(o)}</button>`).join('')}<div id="qx"></div>`;
+  $$('#sIn .opt').forEach(b=>b.onclick=()=>{if(box.dataset.done==='1')return;box.dataset.done='1';const j=+b.dataset.j;const right=j===q[2];if(right)ok++;$$('#sIn .opt').forEach(x=>{const xj=+x.dataset.j;if(xj===q[2])x.classList.add('ok');else if(xj===j)x.classList.add('no')});
+   $('#qx').innerHTML=`<div class="res"><b style="color:${right?'var(--ok)':'var(--bad)'}">${right?'¡Correcto!':'Incorrecto.'}</b> ${esc(q[3])}</div><button class="btn p" id="qn" style="margin-top:10px">Siguiente</button>`;$('#qn').onclick=()=>{pos++;box.dataset.done='';draw()}})};draw()}
+$('#sTopic').onchange=renderEst;
+
+
+$('#vVoice').onchange=e=>LS('mesa.voice',e.target.value);
+sOpts();renderEst();
+}
+</script></body></html>

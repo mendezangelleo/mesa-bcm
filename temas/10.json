@@ -1,0 +1,281 @@
+{
+  "id": 10,
+  "tema": "Citoesqueleto",
+  "fuente": "Teóricos 22 y 23 (Dra. Albertoni Borghese) · Lodish caps. 17 y 18",
+  "alcance": [
+    "Funciones del citoesqueleto: forma, organización interna, polaridad, migración, endocitosis, división",
+    "Actina: actina G y F, polaridad, polimerización dependiente de ATP, concentración crítica, recambio rotatorio",
+    "Proteínas de unión a actina: profilina, timosina β4, cofilina, encasquetamiento (CapZ, tropomodulina, gelsolina), nucleadoras (forminas, Arp2/3 con NPF), entrecruzadoras",
+    "Toxinas: citocalasina D, latrunculina, jasplakinolida, faloidina",
+    "Unión a la membrana (espectrina, distrofina y Duchenne); miosinas y contracción muscular (troponina, tropomiosina, Ca2+, rigor mortis)",
+    "Migración: filopodios, lamelipodios, fibras de tensión; GTPasas Rho, Rac y Cdc42",
+    "Microtúbulos: tubulina α/β-GTP, 13 protofilamentos, MTOC y γ-TuRC, centrosoma, inestabilidad dinámica (casquete de GTP, catástrofe y rescate)",
+    "MAP (MAP2, Tau), +TIP (EB1), estatmina; fármacos: colchicina, taxol, vincristina/vinblastina",
+    "Motores: cinesinas (+) y dineínas (−), dinactina; modificaciones de la tubulina",
+    "Cilios y flagelos: axonema 9+2, dineína axonemal, nexina",
+    "Huso mitótico: tipos de microtúbulos, cinesinas 5, 13 y CENP-E, dineína; anillo contráctil",
+    "Filamentos intermedios: estructura, clases tejido-específicas, queratinas y epidermólisis bullosa"
+  ],
+  "podcast": [
+    "Repaso de Citoesqueleto, teóricos 22 y 23. Son tres sistemas de filamentos: microfilamentos de actina, microtúbulos y filamentos intermedios. Juntos dan forma a la célula, organizan su interior, establecen polaridad y participan en la migración, la endocitosis, la fagocitosis y la división.",
+    "Actina. La actina monomérica, o actina G, une ATP y magnesio. Al polimerizar forma la actina F: dos hebras helicoidales enrolladas. Como todas las subunidades se orientan igual, el filamento tiene polaridad estructural, con un extremo más y un extremo menos. La polimerización empieza con la nucleación, que es el paso limitante, sigue con la elongación y llega a un estado estacionario donde lo que se agrega se equilibra con lo que se disocia.",
+    "La concentración crítica es la concentración de actina G por encima de la cual polimeriza. El extremo más tiene una concentración crítica menor que el menos, así que crece más rápido. Si la concentración de actina libre está entre las dos concentraciones críticas, el filamento gana subunidades por el extremo más y las pierde por el menos a la misma velocidad: es el recambio rotatorio, o treadmilling, impulsado por la hidrólisis del ATP de la actina después de incorporarse.",
+    "Ahora una pregunta interesante de la clase: la concentración crítica es de unos 0,2 micromolar, pero en la célula hay entre 50 y 200 micromolar de actina sin polimerizar. ¿Por qué no polimeriza todo? Porque la timosina beta 4 secuestra monómeros de actina ATP. La profilina, en cambio, favorece la polimerización: une monómeros, promueve el intercambio de ADP por ATP y los entrega al extremo más. La cofilina se une a la actina ADP de los filamentos viejos, cambia el giro del filamento y lo fragmenta, acelerando el desensamblado. Profilina y cofilina juntas aceleran el recambio rotatorio en la célula.",
+    "Otras proteínas de unión a actina. Las de encasquetamiento bloquean extremos: CapZ en el extremo más, regulada por PIP2; tropomodulina en el extremo menos, en células con filamentos estables como el músculo y los glóbulos rojos; y gelsolina, que depende de calcio, corta y encasqueta. Las nucleadoras superan el paso limitante: las forminas generan filamentos largos no ramificados, como en los filopodios, y están reguladas por Rho; el complejo Arp2/3, de siete subunidades, necesita activarse por factores promotores de nucleación y unirse al costado de un filamento preexistente, y genera redes ramificadas, como en los lamelipodios. Las proteínas entrecruzadoras, con dos sitios de unión a actina, arman haces o redes.",
+    "Las toxinas se usan como herramientas. La citocalasina D se une al extremo más y despolimeriza; la latrunculina secuestra monómeros. La jasplakinolida estabiliza dímeros y favorece la polimerización. La faloidina se une a la actina F, impide su despolimerización y, unida a un fluoróforo, se usa para marcar actina en el microscopio.",
+    "La actina se une a la membrana plasmática. En el glóbulo rojo, una red de espectrina se ancla a la banda 3. En el músculo, la distrofina une la actina al complejo de distroglicano; su falta causa la distrofia muscular de Duchenne. Las miosinas son los motores de la actina: tienen cabeza, cuello y cola, hidrolizan ATP y se mueven hacia el extremo más, salvo la miosina VI. En la contracción muscular, la miosina II tira de los filamentos de actina. En reposo, tropomiosina y troponina tapan los sitios de unión; el calcio se une a la troponina, la tropomiosina se corre y la miosina se une. Sin ATP la miosina no se suelta de la actina: eso explica el rigor mortis.",
+    "Migración celular. La célula forma filopodios, prolongaciones finas con haces de actina; lamelipodios, láminas con redes ramificadas en el borde de avance; y fibras de tensión, haces contráctiles con miosina II anclados en adhesiones focales. Lo coordinan las GTPasas de la familia Rho: Cdc42 induce filopodios, Rac induce lamelipodios, y Rho induce fibras de tensión, en parte a través de la quinasa ROCK. Pueden activarse desde receptores acoplados a proteínas G, como G12 y 13, a través de sus GEF.",
+    "Microtúbulos. Su unidad es el heterodímero de tubulina alfa y beta, cada una unida a GTP; el GTP de la alfa nunca se hidroliza, el de la beta sí. Los dímeros forman protofilamentos, y 13 protofilamentos arman un tubo hueco de unos 25 nanómetros, con polaridad: la tubulina beta expuesta en el extremo más. La nucleación ocurre en el centro organizador de microtúbulos, que en la célula animal es el centrosoma: un par de centríolos de nueve tripletes y material pericentriolar con complejos en anillo de tubulina gamma, donde se anclan los extremos menos.",
+    "La propiedad clave es la inestabilidad dinámica. Mientras el extremo más tiene un casquete de tubulina GTP, crece. Si la hidrólisis alcanza al extremo y se pierde el casquete, el microtúbulo se despolimeriza rápido: es la catástrofe. Si recupera un casquete, por ejemplo por islas de tubulina GTP a lo largo del microtúbulo, vuelve a crecer: es el rescate. Un microtúbulo se estabiliza si su extremo es capturado por una estructura, como un cinetocoro o la corteza celular.",
+    "Proteínas asociadas a microtúbulos. Las MAP como MAP2 y Tau se unen lateralmente, los estabilizan y actúan como espaciadoras; se regulan por fosforilación. Las proteínas más TIP, como EB1, viajan en el extremo más en crecimiento y lo conectan con otras estructuras. La estatmina desestabiliza microtúbulos; se inactiva por fosforilación y está sobreexpresada en algunos cánceres. Los fármacos son muy preguntados: la colchicina se une a los dímeros e impide polimerizar, y se usa en la gota; la vincristina y la vinblastina también despolimerizan; el taxol, al revés, estabiliza los microtúbulos. Los tres sirven como antitumorales porque bloquean el huso mitótico.",
+    "Los motores de los microtúbulos son las cinesinas, que en general van hacia el extremo más, es decir, hacia la periferia, y las dineínas, que van hacia el extremo menos, hacia el centrosoma. La dineína citoplasmática necesita al complejo dinactina para unir su carga. Así se transportan vesículas y orgánulos. La tubulina también recibe modificaciones postraduccionales, como acetilación y destirosinación, asociadas a microtúbulos más estables.",
+    "Cilios y flagelos son prolongaciones de membrana con un axonema de nueve dobletes periféricos y un par central de microtúbulos, que nace de un cuerpo basal. Las dineínas axonemales de un doblete caminan sobre el vecino; como la nexina y las espigas radiales los mantienen unidos, ese deslizamiento se convierte en curvatura. Si se elimina la nexina con proteasas, los dobletes se deslizan y se separan en lugar de curvarse.",
+    "Durante la mitosis el centrosoma se duplica y forma el huso, con tres tipos de microtúbulos: astrales, cinetocóricos e interpolares. La cinesina 5 empuja los polos para separarlos, la cinesina CENP-E ayuda a capturar cromosomas, la cinesina 13 despolimeriza los extremos en la anafase A para acercar los cromosomas a los polos, y la dineína anclada a la corteza tira de los polos en la anafase B. La citocinesis la hace el anillo contráctil de actina y miosina II, cuya posición define el huso.",
+    "Filamentos intermedios. Miden unos 10 nanómetros y son los menos dinámicos y más heterogéneos: más de 70 genes. No tienen polaridad, no unen nucleótidos y no tienen motores. Su unidad tiene un bastón central en hélice alfa con extremos amino y carboxilo variables; dos se enrollan en un dímero, dos dímeros antiparalelos forman un tetrámero escalonado, y por eso el filamento no tiene polaridad. Dan resistencia mecánica. Son tejido específicos: queratinas en epitelios, vimentina en células mesenquimáticas, neurofilamentos en neuronas, desmina en músculo y laminas en el núcleo. Mutaciones en queratinas causan epidermólisis bullosa simple: la piel se ampolla ante un roce.",
+    "Resumen para la mesa: explicá concentración crítica y recambio rotatorio, cómo regulan la actina profilina, timosina, cofilina, forminas y Arp2/3, qué hacen Rho, Rac y Cdc42, la inestabilidad dinámica con el casquete de GTP, cómo actúan colchicina y taxol, la dirección de cinesinas y dineínas, el axonema 9 más 2, y por qué los filamentos intermedios no tienen polaridad."
+  ],
+  "tarjetas": [
+    [
+      "Tres sistemas del citoesqueleto",
+      "Microfilamentos de actina (~7 nm), microtúbulos (~25 nm) y filamentos intermedios (~10 nm)."
+    ],
+    [
+      "¿Qué es la concentración crítica?",
+      "Concentración de monómero por encima de la cual hay polimerización neta."
+    ],
+    [
+      "¿Qué es el recambio rotatorio (treadmilling)?",
+      "Con actina libre entre las Cc de ambos extremos, el (+) gana subunidades y el (−) las pierde a igual velocidad; lo impulsa la hidrólisis de ATP."
+    ],
+    [
+      "¿Por qué no polimeriza toda la actina celular?",
+      "La timosina β4 secuestra monómeros de actina-ATP."
+    ],
+    [
+      "Función de la profilina",
+      "Une monómeros, favorece el intercambio ADP→ATP y los entrega al extremo (+): promueve la polimerización."
+    ],
+    [
+      "Función de la cofilina",
+      "Se une a actina-ADP, cambia el giro del filamento y lo fragmenta: acelera el desensamblado."
+    ],
+    [
+      "Forminas vs Arp2/3",
+      "Forminas: filamentos largos no ramificados (filopodios), reguladas por Rho. Arp2/3: redes ramificadas (lamelipodios), necesita NPF y un filamento preexistente."
+    ],
+    [
+      "Proteínas de encasquetamiento",
+      "CapZ (+, regulada por PIP2), tropomodulina (−, músculo y glóbulo rojo), gelsolina (corta y encasqueta, requiere Ca2+)."
+    ],
+    [
+      "Toxinas de la actina",
+      "Citocalasina D y latrunculina despolimerizan; jasplakinolida y faloidina estabilizan (faloidina marca actina F)."
+    ],
+    [
+      "¿Qué causa la distrofia de Duchenne?",
+      "La falta de distrofina, que une la actina al complejo de distroglicano en el músculo."
+    ],
+    [
+      "Regulación de la contracción muscular",
+      "El Ca2+ se une a la troponina, la tropomiosina se desplaza y la miosina II se une a la actina."
+    ],
+    [
+      "¿Por qué ocurre el rigor mortis?",
+      "Sin ATP, la miosina no puede soltarse de la actina."
+    ],
+    [
+      "Cdc42, Rac y Rho",
+      "Cdc42: filopodios. Rac: lamelipodios. Rho (vía ROCK): fibras de tensión."
+    ],
+    [
+      "Estructura del microtúbulo",
+      "Heterodímeros α/β-tubulina con GTP; 13 protofilamentos; polaridad con β expuesta en el (+). El GTP de α no se hidroliza."
+    ],
+    [
+      "¿Qué es el MTOC?",
+      "Centro organizador de microtúbulos (centrosoma): centríolos y material pericentriolar con γ-TuRC, donde nuclean y se anclan los extremos (−)."
+    ],
+    [
+      "Inestabilidad dinámica",
+      "Con casquete de GTP el extremo (+) crece; si se pierde, catástrofe (despolimerización rápida); si se recupera, rescate."
+    ],
+    [
+      "MAP2 y Tau",
+      "MAP que se unen lateralmente, estabilizan y espacian microtúbulos; se regulan por fosforilación."
+    ],
+    [
+      "Proteínas +TIP",
+      "Viajan en el extremo (+) en crecimiento (ej.: EB1) y lo conectan con otras estructuras."
+    ],
+    [
+      "Colchicina, vinblastina y taxol",
+      "Colchicina y vinca alcaloides impiden la polimerización; el taxol estabiliza. Todos bloquean el huso."
+    ],
+    [
+      "Cinesinas vs dineínas",
+      "Cinesinas: en general hacia el (+), la periferia. Dineínas: hacia el (−), el centrosoma; la citoplasmática usa dinactina."
+    ],
+    [
+      "Estructura del axonema",
+      "Nueve dobletes periféricos + par central (9+2), con dineína axonemal, nexina y espigas radiales; nace del cuerpo basal."
+    ],
+    [
+      "¿Cómo se curva un flagelo?",
+      "La dineína desliza un doblete sobre otro; como la nexina los mantiene unidos, el deslizamiento se convierte en curvatura."
+    ],
+    [
+      "Motores en la mitosis",
+      "Cinesina 5 separa polos, CENP-E captura cromosomas, cinesina 13 despolimeriza en anafase A, dineína cortical tira de los polos en anafase B."
+    ],
+    [
+      "Características de los filamentos intermedios",
+      "10 nm, sin polaridad, sin nucleótidos ni motores, muy heterogéneos; dan resistencia mecánica."
+    ],
+    [
+      "¿Por qué los filamentos intermedios no tienen polaridad?",
+      "Porque los dímeros se asocian en tetrámeros antiparalelos y escalonados."
+    ],
+    [
+      "Clases de filamentos intermedios",
+      "Queratinas (epitelios), vimentina (mesénquima), desmina (músculo), neurofilamentos (neuronas), laminas (núcleo)."
+    ],
+    [
+      "Epidermólisis bullosa simple",
+      "Mutación de queratinas: la piel se ampolla ante mínimos roces."
+    ]
+  ],
+  "quiz": [
+    [
+      "Si la concentración de actina libre está entre la Cc(+) y la Cc(−):",
+      [
+        "El filamento crece por ambos extremos",
+        "Ocurre recambio rotatorio",
+        "El filamento se despolimeriza por ambos extremos",
+        "No pasa nada"
+      ],
+      1,
+      "Gana por el (+) y pierde por el (−) a igual velocidad."
+    ],
+    [
+      "¿Qué proteína secuestra monómeros de actina?",
+      [
+        "Profilina",
+        "Timosina β4",
+        "Formina",
+        "Arp2/3"
+      ],
+      1,
+      "Mantiene una gran reserva de actina sin polimerizar."
+    ],
+    [
+      "Los lamelipodios dependen principalmente de:",
+      [
+        "Forminas",
+        "El complejo Arp2/3",
+        "Filamentos intermedios",
+        "Dineína"
+      ],
+      1,
+      "Arp2/3 genera la red ramificada del borde de avance; las forminas, haces no ramificados."
+    ],
+    [
+      "La faloidina:",
+      [
+        "Despolimeriza la actina",
+        "Se une a la actina F y la estabiliza; sirve para marcarla",
+        "Se une a la tubulina",
+        "Bloquea la miosina"
+      ],
+      1,
+      "Con un fluoróforo es el marcador clásico de actina F."
+    ],
+    [
+      "En el músculo, el calcio se une a:",
+      [
+        "La miosina",
+        "La troponina",
+        "La actina",
+        "La tropomodulina"
+      ],
+      1,
+      "Eso desplaza a la tropomiosina y expone los sitios de unión de la miosina."
+    ],
+    [
+      "La catástrofe de un microtúbulo ocurre cuando:",
+      [
+        "Se agrega un casquete de GTP",
+        "Se pierde el casquete de tubulina-GTP del extremo (+)",
+        "Se une Tau",
+        "Se fosforila la estatmina"
+      ],
+      1,
+      "Sin el casquete, la tubulina-GDP se despolimeriza rápidamente."
+    ],
+    [
+      "El taxol actúa:",
+      [
+        "Despolimerizando microtúbulos",
+        "Estabilizando microtúbulos",
+        "Uniéndose a la actina",
+        "Inhibiendo la dineína"
+      ],
+      1,
+      "Al estabilizarlos impide la dinámica del huso; se usa como antitumoral."
+    ],
+    [
+      "¿Qué motor transporta cargas hacia el centrosoma?",
+      [
+        "Cinesina 1",
+        "Dineína citoplasmática",
+        "Miosina II",
+        "Cinesina 5"
+      ],
+      1,
+      "Las dineínas se mueven hacia el extremo (−)."
+    ],
+    [
+      "La estructura del axonema es:",
+      [
+        "9 tripletes + 0",
+        "9 dobletes + 2 centrales",
+        "13 protofilamentos",
+        "9+1"
+      ],
+      1,
+      "Los centríolos y cuerpos basales tienen 9 tripletes sin par central."
+    ],
+    [
+      "Si se elimina la nexina de un axonema y se agrega ATP:",
+      [
+        "Se curva más",
+        "Los dobletes se deslizan y se separan",
+        "No hay movimiento",
+        "Se despolimeriza"
+      ],
+      1,
+      "La nexina es la que convierte el deslizamiento en curvatura."
+    ],
+    [
+      "¿Qué cinesina separa los polos del huso empujando microtúbulos interpolares?",
+      [
+        "Cinesina 13",
+        "Cinesina 5",
+        "CENP-E",
+        "Cinesina 1"
+      ],
+      1,
+      "La cinesina 13 despolimeriza extremos; CENP-E está en el cinetocoro."
+    ],
+    [
+      "Los filamentos intermedios:",
+      [
+        "Tienen polaridad y motores",
+        "Unen GTP",
+        "No tienen polaridad ni motores y dan resistencia mecánica",
+        "Son iguales en todos los tejidos"
+      ],
+      2,
+      "Son tejido específicos y sus tetrámeros son antiparalelos."
+    ]
+  ]
+}

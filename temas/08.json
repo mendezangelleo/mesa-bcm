@@ -1,0 +1,274 @@
+{
+  "id": 8,
+  "tema": "Técnicas de ADN",
+  "fuente": "Teóricos 19 y 20 (Dra. Albertoni Borghese) · Lodish cap. 6",
+  "alcance": [
+    "Operaciones básicas con ADN: desnaturalizar, renaturalizar, cortar, ligar, separar, hibridar, secuenciar y clonar",
+    "Enzimas de restricción: secuencias palindrómicas, extremos romos y cohesivos; ADN ligasa; ADN recombinante",
+    "Electroforesis en agarosa y poliacrilamida; detección",
+    "Hibridación y sondas; Southern (ADN) y Northern (ARN); FISH",
+    "Secuenciación de Sanger (didesoxinucleótidos) y automática por electroforesis capilar",
+    "PCR: pasos, temperaturas, polimerasa termoestable",
+    "Clonación con vectores: origen de replicación, gen de selección, poliligador; transformación y selección; eficiencia",
+    "Vectores de expresión y lanzadera; transfección transitoria y estable; bibliotecas de ADNc",
+    "Producción de proteínas recombinantes y genes reporteros (GFP, luciferasa)",
+    "Organismos genéticamente modificados y transgénicos; knockout, dominante negativo, siARN; CRISPR-Cas9"
+  ],
+  "podcast": [
+    "Repaso de Técnicas de estudio de ácidos nucleicos y ADN recombinante, teóricos 19 y 20. El ADN es una molécula difícil de estudiar: es muy larga y su información está en la secuencia. Por eso la clase organiza todo en ocho operaciones: desnaturalizar, renaturalizar, cortar, pegar, separar, hibridar, secuenciar y clonar.",
+    "Desnaturalizar y renaturalizar ya lo vimos en ácidos nucleicos: separar las dos hebras con calor, baja fuerza iónica o pH extremos, y dejar que se vuelvan a aparear por complementariedad. Sobre esa propiedad se basan la hibridación y la PCR.",
+    "Cortar: lo hacen las enzimas de restricción, de origen bacteriano, que reconocen secuencias cortas palindrómicas, es decir, que se leen igual en las dos hebras en sentido 5' a 3'. Algunas cortan en el centro y dejan extremos romos; otras cortan desplazado y dejan extremos cohesivos, de simple cadena, que se aparean con cualquier fragmento cortado por la misma enzima. Pegar: lo hace la ADN ligasa, por ejemplo la del fago T4, que forma el enlace fosfodiéster. Una molécula armada con secuencias de distintos orígenes se llama ADN recombinante.",
+    "Separar: la electroforesis en gel separa fragmentos por tamaño, porque el ADN tiene carga negativa y migra hacia el polo positivo, y los fragmentos chicos avanzan más. La agarosa sirve para fragmentos de cientos a miles de nucleótidos; la poliacrilamida, para fragmentos chicos, con resolución de un nucleótido. Para ver las bandas se usan intercalantes fluorescentes, plata o autorradiografía si la muestra está marcada.",
+    "Hibridar: es la unión de dos cadenas simples complementarias. Una sonda es un fragmento de ADN o ARN de simple cadena, marcado, que reconoce una secuencia de interés. En el Southern blot se separa ADN por electroforesis, se transfiere a una membrana y se busca una secuencia con la sonda. En el Northern blot se hace lo mismo con ARN, y sirve para ver si un gen se expresa y en qué cantidad. El Western, en cambio, detecta proteínas con anticuerpos. Si la sonda es fluorescente y se aplica sobre cromosomas o células, la técnica se llama FISH.",
+    "Secuenciar: el método de Sanger, o de terminación de cadena, usa una ADN polimerasa, un cebador, los cuatro desoxinucleótidos y una pequeña proporción de didesoxinucleótidos. Estos no tienen el oxhidrilo en 3', así que, cuando se incorporan, la cadena se detiene. Se obtiene una mezcla de fragmentos que terminan en cada posición. En la versión automática cada didesoxinucleótido tiene un fluoróforo distinto, los fragmentos se separan por electroforesis capilar y un detector lee la secuencia por color.",
+    "La PCR, reacción en cadena de la polimerasa, amplifica una secuencia in vitro. Cada ciclo tiene tres pasos: desnaturalización a unos 94 grados, hibridación de los cebadores a unos 55 a 60 grados, y extensión a 72 grados por una polimerasa termoestable, la Taq, aislada de Thermus aquaticus. Como cada ciclo duplica la cantidad, en 30 ciclos se obtienen millones de copias. Se necesitan el molde, dos cebadores que flanquean la región, desoxinucleótidos, magnesio y la polimerasa.",
+    "Clonar es obtener muchas copias idénticas de un fragmento. Se puede hacer por PCR o insertando el fragmento en un vector. Un vector es un elemento autorreplicativo: plásmidos, virus, cósmidos o cromosomas artificiales. Un plásmido de clonación tiene tres secuencias fundamentales: un origen de replicación, un gen de selección, como el de resistencia a ampicilina, y un poliligador con sitios para varias enzimas de restricción.",
+    "El procedimiento: se cortan vector y fragmento con la misma enzima, se ligan, y el plásmido recombinante se introduce en bacterias competentes, lo que se llama transformación. No todas las bacterias lo incorporan, así que se siembran en medio con antibiótico: solo crecen las transformadas y cada colonia es un clon. Para saber si el vector lleva el inserto se puede usar el gen lacZ: si el inserto interrumpe lacZ, la colonia sale blanca en vez de azul. La eficiencia depende de la ligación y de la transformación.",
+    "Para producir proteínas se usan vectores de expresión, que además tienen un promotor, una secuencia de inicio de la traducción y, para eucariontes, una señal de poliadenilación. Un detalle clave: si querés expresar una proteína humana en una bacteria, tenés que usar ADN copia, el ADNc, obtenido a partir del ARN mensajero con transcriptasa inversa, porque las bacterias no pueden quitar intrones. Una biblioteca de ADNc contiene los genes que se expresan en ese tejido. Así se producen insulina, hormona de crecimiento y muchas enzimas industriales.",
+    "Para células animales se usan vectores lanzadera, que tienen secuencias para replicarse en bacterias y para expresarse en eucariontes. Se introducen por transfección: transitoria, si el ADN no se integra al genoma, o estable, si se integra. Los genes reporteros codifican algo fácil de detectar. Si se fusiona el ADNc de una proteína, por ejemplo actina, con el de la proteína verde fluorescente GFP, se obtiene una proteína quimérica que se puede seguir en células vivas. La luciferasa, puesta detrás de un promotor, sirve para medir si ese promotor se activa con un factor de transcripción.",
+    "Organismos genéticamente modificados: aquellos cuyo material genético se alteró de una forma que no ocurre naturalmente. Un organismo transgénico incorporó de forma estable genes de otro organismo y los transmite a su descendencia, como las vacas que producen proteínas humanas en la leche, la soja resistente a glifosato, el trigo tolerante a sequía con el gen HB4 o el salmón de crecimiento rápido.",
+    "Para inactivar un gen hay tres estrategias. El knockout reemplaza el gen normal por recombinación homóloga en células madre embrionarias, con selección positiva y negativa, y luego se cruzan los animales hasta obtener homocigotas. El dominante negativo introduce un alelo cuyo producto inhibe a la proteína normal. Y el siARN degrada el ARN mensajero del gen, sin tocar el ADN.",
+    "Finalmente, CRISPR-Cas9. Surgió como un sistema de defensa bacteriano: las bacterias guardan fragmentos de ADN viral en un locus CRISPR, lo transcriben y esos ARN guían a la nucleasa Cas para cortar el virus si vuelve a infectar. En el laboratorio se usa un ARN guía diseñado para una secuencia blanco y la Cas9, que corta las dos hebras ahí. La célula repara el corte y se puede inactivar el gen o corregir una mutación, con aplicaciones en terapia génica.",
+    "Resumen para la mesa: definí ADN recombinante, explicá cómo actúan enzimas de restricción y ligasa, los tres pasos de la PCR, las partes de un vector y cómo se seleccionan las bacterias transformadas, por qué se usa ADNc para expresar en bacterias, qué es una proteína de fusión con GFP, y las estrategias para inactivar un gen, incluyendo CRISPR."
+  ],
+  "tarjetas": [
+    [
+      "¿Qué es el ADN recombinante?",
+      "Molécula de ADN formada por secuencias que provienen de fuentes distintas."
+    ],
+    [
+      "¿Qué reconocen las enzimas de restricción?",
+      "Secuencias cortas palindrómicas; cortan dejando extremos romos o cohesivos."
+    ],
+    [
+      "¿Por qué sirven los extremos cohesivos?",
+      "Son de simple cadena y se aparean con cualquier fragmento cortado por la misma enzima, lo que facilita la ligación."
+    ],
+    [
+      "¿Qué hace la ADN ligasa?",
+      "Forma el enlace fosfodiéster entre fragmentos de ADN (ej.: ligasa T4)."
+    ],
+    [
+      "Agarosa vs poliacrilamida",
+      "Agarosa: fragmentos de cientos a miles de nucleótidos. Poliacrilamida: fragmentos chicos, resuelve de a un nucleótido."
+    ],
+    [
+      "¿Hacia dónde migra el ADN en una electroforesis y por qué?",
+      "Hacia el polo positivo, por los fosfatos con carga negativa; los fragmentos más chicos migran más."
+    ],
+    [
+      "¿Qué es una sonda?",
+      "Fragmento de ADN o ARN de simple cadena, marcado, complementario a una secuencia de interés."
+    ],
+    [
+      "Southern vs Northern vs Western",
+      "Southern: ADN con sonda. Northern: ARN con sonda (expresión de un gen). Western: proteínas con anticuerpos."
+    ],
+    [
+      "¿Qué es FISH?",
+      "Hibridación in situ con sondas fluorescentes sobre cromosomas o células."
+    ],
+    [
+      "Fundamento del método de Sanger",
+      "Los didesoxinucleótidos no tienen 3'-OH: al incorporarse detienen la síntesis; se obtienen fragmentos que terminan en cada base."
+    ],
+    [
+      "Secuenciación automática",
+      "Didesoxinucleótidos con fluoróforos de colores, separación por electroforesis capilar y lectura con detector."
+    ],
+    [
+      "Pasos y temperaturas de la PCR",
+      "Desnaturalización ~94 °C, hibridación de cebadores ~55–60 °C, extensión 72 °C con polimerasa termoestable (Taq)."
+    ],
+    [
+      "Componentes de la PCR",
+      "Molde, dos cebadores, dNTP, Mg2+ y ADN polimerasa termoestable."
+    ],
+    [
+      "Secuencias fundamentales de un vector de clonación",
+      "Origen de replicación, gen de selección (resistencia a antibiótico) y poliligador."
+    ],
+    [
+      "¿Qué es la transformación?",
+      "Incorporación de ADN exógeno en bacterias competentes."
+    ],
+    [
+      "¿Cómo se seleccionan las bacterias transformadas?",
+      "Se siembran en medio con el antibiótico: solo crecen las que tienen el plásmido."
+    ],
+    [
+      "¿Para qué sirve lacZ en el vector?",
+      "Si el inserto interrumpe lacZ, la colonia sale blanca en vez de azul: indica que el plásmido tiene inserto."
+    ],
+    [
+      "¿Qué agrega un vector de expresión?",
+      "Promotor, secuencia de inicio de traducción y, para eucariontes, señal de poliadenilación."
+    ],
+    [
+      "¿Por qué se usa ADNc para expresar en bacterias?",
+      "Porque las bacterias no eliminan intrones; el ADNc se obtiene del ARNm maduro con transcriptasa inversa."
+    ],
+    [
+      "Transfección transitoria vs estable",
+      "Transitoria: el ADN no se integra al genoma. Estable: se integra y se mantiene."
+    ],
+    [
+      "¿Qué es un vector lanzadera?",
+      "Tiene secuencias para replicarse en bacterias y para expresarse en células eucariotas."
+    ],
+    [
+      "¿Qué es un gen reportero?",
+      "Gen cuyo producto se detecta fácilmente (GFP, luciferasa): indica expresión, localización o actividad de un promotor."
+    ],
+    [
+      "¿Qué es un organismo transgénico?",
+      "Incorporó de forma estable genes de otro organismo y los transmite a su descendencia."
+    ],
+    [
+      "Estrategias para inactivar un gen",
+      "Knockout por recombinación homóloga, dominante negativo y siARN contra su ARNm."
+    ],
+    [
+      "Origen de CRISPR-Cas",
+      "Sistema de defensa bacteriano: fragmentos de ADN viral guardados en el locus CRISPR guían a Cas para cortar el virus."
+    ],
+    [
+      "¿Cómo se usa CRISPR-Cas9 para editar?",
+      "Un ARN guía dirige a Cas9 a la secuencia blanco, donde corta las dos hebras; la reparación inactiva o corrige el gen."
+    ]
+  ],
+  "quiz": [
+    [
+      "Querés expresar insulina humana en E. coli. ¿Qué clonás?",
+      [
+        "El gen genómico completo",
+        "El ADNc obtenido del ARNm",
+        "Solo el promotor",
+        "El ARNm directamente"
+      ],
+      1,
+      "Las bacterias no pueden eliminar intrones; el ADNc no los tiene."
+    ],
+    [
+      "¿Qué paso de la PCR ocurre a unos 72 °C?",
+      [
+        "Desnaturalización",
+        "Hibridación de cebadores",
+        "Extensión por la polimerasa",
+        "Ligación"
+      ],
+      2,
+      "94 °C desnaturaliza, ~55–60 °C hibrida y 72 °C extiende."
+    ],
+    [
+      "¿Por qué se usa una polimerasa termoestable en la PCR?",
+      [
+        "Es más fiel",
+        "Resiste los ciclos de 94 °C sin desnaturalizarse",
+        "No necesita cebadores",
+        "Usa ribonucleótidos"
+      ],
+      1,
+      "La Taq de Thermus aquaticus soporta el calentamiento repetido."
+    ],
+    [
+      "Para estudiar si un gen se expresa en el hígado usarías:",
+      [
+        "Southern blot",
+        "Northern blot",
+        "Western blot con sonda de ADN",
+        "Secuenciación de Sanger del genoma"
+      ],
+      1,
+      "El Northern detecta ARN; muestra expresión y cantidad."
+    ],
+    [
+      "¿Qué tiene de especial un didesoxinucleótido?",
+      [
+        "Tiene ribosa",
+        "No tiene el 3'-OH y frena la síntesis",
+        "No tiene base",
+        "Tiene dos fosfatos"
+      ],
+      1,
+      "Es la base del método de terminación de cadena de Sanger."
+    ],
+    [
+      "Tras la transformación, sembrás en medio con ampicilina para:",
+      [
+        "Matar el plásmido",
+        "Seleccionar las bacterias que incorporaron el plásmido",
+        "Inducir la expresión",
+        "Aumentar la eficiencia de ligación"
+      ],
+      1,
+      "Solo sobreviven las bacterias con el gen de resistencia del vector."
+    ],
+    [
+      "¿Cuál NO es una secuencia fundamental de un vector de clonación?",
+      [
+        "Origen de replicación",
+        "Gen de selección",
+        "Poliligador",
+        "Secuencia de GFP"
+      ],
+      3,
+      "GFP es un gen reportero opcional, no imprescindible."
+    ],
+    [
+      "Una transfección estable implica que el ADN:",
+      [
+        "Se pierde a los pocos días",
+        "Se integra al genoma de la célula",
+        "Solo se expresa en bacterias",
+        "Es ARN"
+      ],
+      1,
+      "En la transitoria no se integra."
+    ],
+    [
+      "Para seguir la localización de actina en células vivas:",
+      [
+        "Southern blot",
+        "Proteína de fusión actina-GFP",
+        "PCR",
+        "Enzima de restricción"
+      ],
+      1,
+      "La GFP fusionada emite fluorescencia verde y permite ver la proteína."
+    ],
+    [
+      "CRISPR-Cas9 reconoce la secuencia blanco gracias a:",
+      [
+        "Una proteína de unión al ADN",
+        "Un ARN guía complementario",
+        "Un anticuerpo",
+        "Un cebador de PCR"
+      ],
+      1,
+      "El ARN guía se aparea con el ADN blanco y Cas9 corta las dos hebras."
+    ],
+    [
+      "La estrategia que degrada el ARNm sin modificar el gen es:",
+      [
+        "Knockout",
+        "Dominante negativo",
+        "siARN",
+        "Transgénesis"
+      ],
+      2,
+      "El siARN guía al RISC para degradar el ARNm."
+    ],
+    [
+      "Las enzimas de restricción reconocen secuencias:",
+      [
+        "Al azar",
+        "Palindrómicas",
+        "Solo de ARN",
+        "Ricas en A-T exclusivamente"
+      ],
+      1,
+      "Se leen igual en ambas hebras en sentido 5'→3'."
+    ]
+  ]
+}

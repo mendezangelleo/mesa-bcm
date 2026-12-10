@@ -1,0 +1,243 @@
+{
+  "id": 9,
+  "tema": "Microscopía",
+  "fuente": "Teórico de Microscopía I (Prof. Favale) y Microscopía II · Lodish cap. 4",
+  "alcance": [
+    "Microscopio óptico: partes (fuente, condensador, diafragmas, objetivo, ocular) e inscripciones del objetivo",
+    "Los tres parámetros: magnificación, resolución y contraste",
+    "Magnificación total = objetivo × ocular",
+    "Resolución y límite de resolución: criterio de Rayleigh, disco de Airy, d = 0,61 λ / AN",
+    "Apertura numérica = n · sen α; objetivos de inmersión en aceite; aporte del condensador",
+    "Resolución vs magnificación (aumento vacío) y resolución vs detección",
+    "Contraste: diafragma del condensador, colorantes, contraste de fase, campo oscuro, DIC",
+    "Fluorescencia y epiiluminación; superresolución (Nobel 2014)",
+    "Microscopía electrónica de transmisión y de barrido; preparación de muestras; crio-microscopía electrónica"
+  ],
+  "podcast": [
+    "Repaso de Microscopía. En el final suele preguntarse de forma directa: cuáles son los tres parámetros de un microscopio, de qué depende el límite de resolución y qué es la epiiluminación. Vamos por partes.",
+    "Un microscopio óptico es un sistema de lentes que usa luz para obtener una imagen ampliada. Sus partes: la fuente de luz, el condensador, que concentra la luz sobre la muestra y tiene el diafragma de apertura, la platina donde se apoya el preparado, el objetivo, que es la pieza más importante, y el ocular. También existe el microscopio invertido, con el objetivo debajo de la muestra, muy usado para células en cultivo.",
+    "Los tres parámetros básicos son magnificación, resolución y contraste. La magnificación indica cuántas veces más grande es la imagen que el objeto. La total es el producto del aumento del objetivo por el del ocular: un objetivo de 60 con un ocular de 10 da 600 aumentos.",
+    "La resolución es la capacidad de un sistema óptico de distinguir dos puntos muy cercanos como puntos separados. Por la difracción, cada punto de luz no se ve como un punto sino como un disco, el disco de Airy, rodeado de anillos. Según el criterio de Rayleigh, dos puntos se distinguen cuando el máximo de uno coincide con el primer mínimo del otro. La distancia mínima a la que eso ocurre es el límite de resolución, y el poder de resolución es su inversa.",
+    "La fórmula es: el límite de resolución es igual a 0,61 por la longitud de onda, dividido la apertura numérica. Entonces depende de dos cosas. Primero, la longitud de onda: cuanto más corta, mejor resolución. Segundo, la apertura numérica, que es el índice de refracción del medio entre la muestra y el objetivo multiplicado por el seno del semiángulo del cono de luz que capta el objetivo. Cuanta más luz capta el objetivo, más alta la apertura numérica y mejor la resolución. En luz transmitida también aporta la apertura del condensador, así que una mala iluminación puede reducir la resolución a la mitad.",
+    "Ejemplo para entender el medio de inmersión. Con luz de 500 nanómetros y un objetivo seco de apertura 0,9, el límite es de unos 340 nanómetros. Si usamos aceite de inmersión, con índice de refracción 1,515, parecido al del vidrio, la apertura sube a alrededor de 1,36 y el límite baja a unos 224 nanómetros. El aceite evita que la luz se desvíe al pasar del vidrio al aire y deja que el objetivo capte más rayos. El límite práctico del microscopio óptico es de unos 0,2 micrómetros, el llamado límite de Abbe.",
+    "Dos aclaraciones que se toman. Primero, aumento no es sinónimo de resolución: si agrandás la imagen sin mejorar la resolución, solo ves más grande lo mismo, borroso. Eso se llama aumento vacío. Segundo, resolución no es sinónimo de detección: con fluorescencia podés detectar un objeto de 20 nanómetros como un punto de luz, aunque no puedas resolver su forma ni separarlo de otro igual muy cercano.",
+    "El tercer parámetro es el contraste: la diferencia de intensidad entre un punto de la imagen y su fondo. El ojo detecta diferencias de un 2 a 5 por ciento. Las células son casi transparentes, así que hay que generar contraste. Cerrar el diafragma del condensador aumenta el contraste, pero baja la apertura numérica y se pierde resolución; por eso no se usa para regular la intensidad de la luz. En tejidos fijados se usan colorantes, que absorben ciertas longitudes de onda. En células vivas sin marcar se usan contraste de fases y contraste interferencial diferencial, o DIC de Nomarski, que convierten diferencias de índice de refracción en diferencias de brillo, y también campo oscuro.",
+    "Fluorescencia. Un fluoróforo absorbe luz de una longitud de onda y emite a una longitud de onda mayor, de menor energía. En un microscopio de fluorescencia se ilumina con la luz de excitación y se recoge solo la luz emitida, usando filtros y un espejo dicroico. La epiiluminación significa que la luz de excitación llega a la muestra a través del mismo objetivo que después recoge la emisión, desde arriba, en lugar de atravesar la muestra desde abajo. Así se pueden ver proteínas marcadas con anticuerpos fluorescentes o fusionadas a GFP, incluso en células vivas. El microscopio confocal agrega un diafragma que elimina la luz fuera de foco y permite obtener cortes ópticos y reconstrucciones en tres dimensiones. Y las técnicas de superresolución, premiadas con el Nobel de Química en 2014, lograron superar el límite de 0,2 micrómetros usando fluorescencia.",
+    "Microscopía electrónica. La fórmula del límite de resolución vale para cualquier onda. Los electrones tienen una longitud de onda muchísimo menor que la luz visible, así que en teoría se podrían resolver centésimas de nanómetro; en la práctica se llega a unos 0,1 nanómetros, contra 200 del óptico. Por eso permite ver la ultraestructura, como las crestas mitocondriales o los poros nucleares. Usa lentes electromagnéticas y trabaja en vacío, por lo que no se pueden observar células vivas.",
+    "Hay dos tipos. El microscopio electrónico de transmisión, o MET, hace pasar los electrones a través de cortes muy finos, de 50 a 100 nanómetros. La muestra se fija con glutaraldehído y tetróxido de osmio, se deshidrata, se incluye, se corta y se contrasta con metales pesados como osmio, plomo y uranio, que son electrodensos. El microscopio electrónico de barrido, o MEB, recorre la superficie de la muestra con el haz y da imágenes tridimensionales de la superficie, con algo menos de resolución. Una variante moderna es la crio-microscopía electrónica: la muestra se congela tan rápido que el agua queda vitrificada, sin cristales, y se pueden reconstruir estructuras de proteínas como el proteasoma. Fue premiada con el Nobel en 2017.",
+    "Resumen para la mesa: nombrá los tres parámetros; escribí la fórmula del límite de resolución y explicá que depende de la longitud de onda y de la apertura numérica; explicá por qué el aceite de inmersión mejora la resolución; diferenciá aumento de resolución y resolución de detección; definí epiiluminación; y compará el microscopio óptico con el electrónico de transmisión y de barrido."
+  ],
+  "tarjetas": [
+    [
+      "Los tres parámetros de un microscopio",
+      "Magnificación, resolución y contraste."
+    ],
+    [
+      "¿Cómo se calcula la magnificación total?",
+      "Aumento del objetivo × aumento del ocular (ej.: 60× · 10× = 600×)."
+    ],
+    [
+      "Definición de resolución",
+      "Capacidad de distinguir dos puntos muy cercanos como separados."
+    ],
+    [
+      "Fórmula del límite de resolución",
+      "d = 0,61 · λ / AN."
+    ],
+    [
+      "¿De qué depende el límite de resolución?",
+      "De la longitud de onda (más corta, mejor) y de la apertura numérica (más alta, mejor)."
+    ],
+    [
+      "¿Qué es la apertura numérica?",
+      "AN = n · sen α: capacidad del objetivo de captar luz (n: índice de refracción del medio; α: semiángulo del cono)."
+    ],
+    [
+      "Criterio de Rayleigh",
+      "Dos puntos se distinguen cuando el máximo del disco de Airy de uno coincide con el primer mínimo del otro."
+    ],
+    [
+      "¿Por qué el aceite de inmersión mejora la resolución?",
+      "Su índice (~1,515) es similar al del vidrio: la luz no se desvía y el objetivo capta más rayos, sube la AN y baja d."
+    ],
+    [
+      "Límite práctico del microscopio óptico",
+      "Unos 0,2 µm (200 nm), el límite de Abbe."
+    ],
+    [
+      "¿Qué es el aumento vacío?",
+      "Ampliar la imagen sin mejorar la resolución: se ve más grande pero sin más detalle."
+    ],
+    [
+      "Resolución vs detección",
+      "Se puede detectar un objeto menor al límite (ej.: punto fluorescente de 20 nm) sin resolver su forma."
+    ],
+    [
+      "¿Qué es el contraste?",
+      "Diferencia de intensidad entre un punto de la imagen y su fondo; el ojo detecta 2–5 %."
+    ],
+    [
+      "Efecto de cerrar el diafragma del condensador",
+      "Aumenta el contraste pero baja la AN y se pierde resolución; no se usa para regular la intensidad."
+    ],
+    [
+      "Técnicas para células vivas sin marcar",
+      "Contraste de fases, DIC (Nomarski) y campo oscuro."
+    ],
+    [
+      "Fundamento de la fluorescencia",
+      "El fluoróforo absorbe a una λ y emite a una λ mayor (menor energía)."
+    ],
+    [
+      "¿Qué es la epiiluminación?",
+      "La luz de excitación llega a la muestra a través del mismo objetivo que recoge la emisión (con espejo dicroico y filtros)."
+    ],
+    [
+      "¿Qué agrega el microscopio confocal?",
+      "Un diafragma que elimina la luz fuera de foco: permite cortes ópticos y reconstrucción 3D."
+    ],
+    [
+      "¿Por qué el microscopio electrónico resuelve más?",
+      "Los electrones tienen una longitud de onda mucho menor que la luz visible (~0,1 nm de resolución real)."
+    ],
+    [
+      "MET vs MEB",
+      "MET: electrones que atraviesan cortes ultrafinos (ultraestructura). MEB: barre la superficie (imagen 3D de la superficie)."
+    ],
+    [
+      "Preparación de muestras para MET",
+      "Fijar (glutaraldehído, OsO4), deshidratar, incluir, cortar a 50–100 nm y contrastar con metales pesados (Os, Pb, U)."
+    ],
+    [
+      "¿Por qué no se observan células vivas en el microscopio electrónico?",
+      "Trabaja en vacío y requiere fijación y deshidratación."
+    ],
+    [
+      "¿Qué es la crio-microscopía electrónica?",
+      "Muestras congeladas ultrarrápido (agua vitrificada) para reconstruir estructuras de proteínas; Nobel 2017."
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Cuál NO es uno de los tres parámetros básicos de un microscopio?",
+      [
+        "Magnificación",
+        "Resolución",
+        "Contraste",
+        "Distancia de trabajo"
+      ],
+      3,
+      "La distancia de trabajo es una característica del objetivo, no uno de los tres parámetros."
+    ],
+    [
+      "Para mejorar el límite de resolución conviene:",
+      [
+        "Aumentar la longitud de onda",
+        "Aumentar la apertura numérica",
+        "Aumentar el ocular",
+        "Cerrar el diafragma del condensador"
+      ],
+      1,
+      "d = 0,61 λ / AN: más AN o menor λ dan mejor resolución."
+    ],
+    [
+      "Un objetivo de 40× con un ocular de 10× da:",
+      [
+        "50×",
+        "400×",
+        "4×",
+        "40×"
+      ],
+      1,
+      "La magnificación total es el producto de ambas."
+    ],
+    [
+      "El aceite de inmersión mejora la resolución porque:",
+      [
+        "Aumenta la longitud de onda",
+        "Aumenta el índice de refracción del medio y la apertura numérica",
+        "Agranda la imagen",
+        "Mejora el contraste por absorción"
+      ],
+      1,
+      "Al tener un índice similar al vidrio, el objetivo capta más rayos."
+    ],
+    [
+      "Si duplicás la magnificación sin cambiar el objetivo ni la luz:",
+      [
+        "Duplicás la resolución",
+        "Ves más grande pero con el mismo detalle (aumento vacío)",
+        "Mejora el contraste",
+        "Baja el límite de resolución a la mitad"
+      ],
+      1,
+      "Aumento no es sinónimo de resolución."
+    ],
+    [
+      "Cerrar el diafragma del condensador:",
+      [
+        "Mejora resolución y contraste",
+        "Aumenta el contraste pero empeora la resolución",
+        "No tiene efecto",
+        "Solo regula la intensidad"
+      ],
+      1,
+      "Disminuye la apertura numérica del condensador."
+    ],
+    [
+      "La epiiluminación consiste en que:",
+      [
+        "La luz atraviesa la muestra desde abajo",
+        "La luz de excitación llega por el mismo objetivo que recoge la emisión",
+        "Se usan electrones",
+        "Se ilumina con luz blanca sin filtros"
+      ],
+      1,
+      "Es la configuración típica del microscopio de fluorescencia."
+    ],
+    [
+      "Un fluoróforo emite luz de longitud de onda:",
+      [
+        "Menor que la de excitación",
+        "Mayor que la de excitación",
+        "Igual",
+        "No emite"
+      ],
+      1,
+      "La emisión tiene menor energía, por lo tanto mayor longitud de onda."
+    ],
+    [
+      "Para observar células vivas sin teñir usarías:",
+      [
+        "Microscopio electrónico de transmisión",
+        "Contraste de fases o DIC",
+        "Campo claro con hematoxilina",
+        "MEB"
+      ],
+      1,
+      "Transforman diferencias de índice de refracción en contraste."
+    ],
+    [
+      "El microscopio electrónico de barrido brinda:",
+      [
+        "Cortes ultrafinos internos",
+        "Imágenes de la superficie con aspecto tridimensional",
+        "Imágenes de células vivas",
+        "Fluorescencia"
+      ],
+      1,
+      "El MET es el que da la ultraestructura interna en cortes."
+    ],
+    [
+      "¿Qué microscopio elimina la luz fuera de foco con un diafragma?",
+      [
+        "Campo claro",
+        "Confocal",
+        "Contraste de fases",
+        "Invertido"
+      ],
+      1,
+      "Permite cortes ópticos y reconstrucciones 3D."
+    ]
+  ]
+}

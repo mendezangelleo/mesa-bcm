@@ -1,0 +1,276 @@
+{
+  "id": 5,
+  "tema": "Núcleo y genoma",
+  "fuente": "Teóricos 11 y 12 (Prof. Calabrese) · Lodish caps. 5 y 6",
+  "alcance": [
+    "Estructura de ADN y ARN: nucleótido, polaridad 5'→3', apareamiento complementario, surcos, interacciones que estabilizan la doble hélice",
+    "Desnaturalización: Tm, contenido de G-C, absorbancia a 260 nm, fuerza iónica y pH",
+    "Definición molecular de gen; exones, intrones y regiones de control",
+    "Cromosoma procarionte y eucarionte; centrómero, telómeros y orígenes de replicación",
+    "Empaquetamiento: histonas, octámero, nucleosoma (10 nm), fibra de 30 nm, bucles; cohesinas y condensinas",
+    "Modificaciones postraduccionales de histonas (acetilación, metilación), código de histonas, eucromatina y heterocromatina, epigenética",
+    "Variantes de histonas: CENP-A en el centrómero",
+    "Subcompartimientos nucleares: nucléolo y speckles",
+    "Transcripción: ARN polimerasas I, II y III; factores generales TFII (TBP/TFIID, TFIIB, TFIIF, TFIIE, TFIIH); fosforilación del CTD",
+    "Procesamiento: caperuza 5', cola poli-A, splicing por espliceosoma (snRNA U1–U6), splicing alternativo",
+    "Traducción: código genético, ARNt y aminoacil-ARNt sintetasa (edición), ribosoma (sitios E, P, A), peptidil transferasa, iniciación con Met, factores de elongación y terminación"
+  ],
+  "podcast": [
+    "Repaso de Núcleo y organización del genoma, teóricos 11 y 12. El recorrido es el de la clase: estructura de los ácidos nucleicos, genes y cromosomas, empaquetamiento y epigenética, y después transcripción y traducción.",
+    "Los ácidos nucleicos son polímeros lineales de nucleótidos. Cada nucleótido tiene una pentosa, un fosfato y una base. En el ADN la pentosa es desoxirribosa; en el ARN, ribosa. Las bases son purinas, adenina y guanina, y pirimidinas, citosina, timina en el ADN y uracilo en el ARN. La cadena tiene polaridad química: un extremo 5' con el fosfato y un extremo 3' con el oxhidrilo libre.",
+    "El ADN es una doble hélice de dos hebras antiparalelas. Las bases se aparean de forma complementaria: guanina con citosina, por tres puentes de hidrógeno, y adenina con timina, por dos. La estructura se estabiliza por esos puentes de hidrógeno y por el apilamiento de las bases, con interacciones hidrofóbicas y de van der Waals. En el espacio forma un surco mayor y uno menor, que es donde las proteínas leen la secuencia. Además es flexible: puede plegarse al unirse proteínas, como la TBP en la caja TATA.",
+    "Un tema que se pregunta en problemas: la desnaturalización. Al calentar, las hebras se separan y la absorbancia a 260 nanómetros aumenta, porque el ADN de simple cadena absorbe más. La temperatura a la que la mitad está desnaturalizada se llama Tm. Cuanto mayor es el contenido de G-C, mayor es la Tm, porque hay más puentes de hidrógeno y mejor apilamiento. También se puede desnaturalizar bajando la fuerza iónica o con pH extremos. Esta propiedad es la base de la PCR.",
+    "¿Qué es un gen? Desde el punto de vista molecular, es toda la secuencia de ADN necesaria para sintetizar un producto funcional, sea un ARN o una proteína. Incluye los exones, que son codificantes, los intrones, y las regiones de control como el promotor y las secuencias reguladoras. Una trampa típica: decir que la secuencia reguladora no forma parte del gen. Sí forma parte.",
+    "El cromosoma procarionte es una molécula de ADN circular, organizada en operones y asociada a proteínas no histónicas. El cromosoma eucarionte es una molécula de ADN lineal, con secuencias codificantes y no codificantes, unida a histonas y a proteínas no histónicas. Tiene tres elementos funcionales: el centrómero, donde se arma el cinetocoro que se une al huso; los telómeros, secuencias repetidas en tándem en los extremos; y múltiples orígenes de replicación.",
+    "Empaquetamiento. Las histonas son proteínas básicas, ricas en lisina y arginina. H3 y H4 forman un tetrámero, y se le suman dos dímeros de H2A y H2B: así se arma el octámero. Alrededor de él se enrollan unos 147 pares de bases y se forma el nucleosoma, la unidad estructural de la cromatina, de 10 nanómetros. La unión se estabiliza por puentes de hidrógeno, interacciones iónicas entre las cargas positivas de las histonas y los fosfatos, e interacciones hidrofóbicas. La histona H1 ayuda a compactar los nucleosomas en la fibra de 30 nanómetros, que a su vez forma bucles. Cohesinas y condensinas, que no son histonas, mantienen la estructura de los cromosomas.",
+    "El empaquetamiento es dinámico: cambia según la actividad transcripcional, para silenciar genes y durante la replicación. La clave está en las colas amino terminales de las histonas, que reciben modificaciones postraduccionales: acetilación, metilación, fosforilación y ubiquitinación. Las histona acetiltransferasas agregan acetilos a las lisinas, neutralizan su carga positiva y aflojan la cromatina: se favorece la transcripción. Las desacetilasas hacen lo contrario. Metilasas y desmetilasas también modifican la cromatina, y todos estos cambios son reversibles.",
+    "La combinación de marcas se conoce como código de histonas. Proteínas lectoras lo interpretan y reclutan complejos que activan o silencian genes. Ciertas metilaciones llevan a la heterocromatización: cromatina condensada y silenciada. Así surge la diferencia entre eucromatina, laxa y activa, y heterocromatina, compacta e inactiva. Como estas marcas se transmiten sin cambiar la secuencia del ADN, hablamos de herencia epigenética, en contraste con la herencia genética, que depende de la secuencia.",
+    "Dos detalles más del núcleo. Existen variantes de histonas, como CENP-A, que reemplaza a H3 en el centrómero y permite armar el cinetocoro. Y el núcleo tiene subcompartimientos: el nucléolo, donde se transcribe y se ensambla el ARN ribosomal, y los speckles, que concentran factores de transcripción y de procesamiento del ARN mensajero.",
+    "Transcripción. La ARN polimerasa sintetiza ARN en sentido 5' a 3', usando una hebra de ADN como molde y ribonucleótidos trifosfato. No necesita cebador, copia de una sola vez y puede cometer más errores que la ADN polimerasa. En eucariontes hay tres: la ARN polimerasa I transcribe los ARN ribosomales grandes; la II, los ARN mensajeros y varios ARN no codificantes; la III, los ARN de transferencia y el ribosomal 5S.",
+    "La polimerasa II necesita factores generales de transcripción. TFIID, mediante su subunidad TBP, reconoce la caja TATA del promotor. Luego se suman TFIIB, TFIIF, que estabiliza el complejo, y TFIIE. TFIIH tiene dos actividades clave: helicasa, que abre la doble hélice usando ATP, y quinasa, que fosforila la serina 5 del dominio carboxilo terminal, el CTD, de la polimerasa. Esa fosforilación libera a la enzima del promotor y permite la elongación. Si en un examen te preguntan qué pasa si se inhibe la quinasa de TFIIH, la respuesta es que la polimerasa queda retenida en el promotor y no empieza a elongar.",
+    "El CTD fosforilado funciona como plataforma: recluta las enzimas de la caperuza en 5', los factores de splicing y las proteínas de poliadenilación en 3'. Así el transcripto se procesa mientras se sintetiza. El splicing lo hace el espliceosoma, formado por ARN nucleares pequeños, U1, U2, U4, U5 y U6, junto con proteínas, y consume ATP. Con splicing alternativo, un mismo gen da varias isoformas, como la fibronectina del fibroblasto y la hepática. Solo el ARN mensajero ya procesado sale al citosol.",
+    "Traducción. Empieza en el citosol. El código genético es redundante: varios codones codifican el mismo aminoácido. El ARN de transferencia es el adaptador: tiene un anticodón que reconoce el codón y un extremo 3' donde se une el aminoácido. Ese aminoácido lo carga la aminoacil ARNt sintetasa, con gasto de ATP. La enzima tiene un dominio de edición que hidroliza el aminoácido si es incorrecto, y así se descarta el error.",
+    "El ribosoma está formado por ARN ribosomal y proteínas, ensamblados en el nucléolo. Tiene una subunidad menor, que une el ARN mensajero, y una mayor con los sitios E, P y A. La unión peptídica la cataliza la peptidil transferasa, que es una actividad de ribozima del ARN ribosomal de la subunidad mayor. La traducción se inicia con un ARNt iniciador de metionina, distinto del que lleva metionina en el interior de la proteína, con ayuda de factores de iniciación y GTP. La elongación requiere factores de elongación: si en un sistema in vitro te olvidás de agregarlos, no se alarga la cadena. Al llegar un codón stop al sitio A entra el factor de liberación, que agrega agua y libera el péptido.",
+    "Resumen para la mesa: definí gen incluyendo las regiones de control, explicá cómo se arma el nucleosoma y cómo la acetilación cambia la cromatina, diferenciá herencia genética de epigenética, nombrá los factores generales y la función de TFIIH, y recorré la traducción desde la aminoacil ARNt sintetasa hasta el factor de liberación."
+  ],
+  "tarjetas": [
+    [
+      "¿Qué interacciones estabilizan la doble hélice?",
+      "Puentes de hidrógeno entre bases complementarias (G≡C tres, A=T dos) y apilamiento de bases (hidrofóbicas y van der Waals)."
+    ],
+    [
+      "¿Qué es la Tm y de qué depende?",
+      "Temperatura a la que la mitad del ADN está desnaturalizado. Aumenta con el contenido de G-C y con la fuerza iónica."
+    ],
+    [
+      "¿Qué pasa con la absorbancia a 260 nm al desnaturalizar?",
+      "Aumenta: el ADN de simple cadena absorbe más que el de doble cadena."
+    ],
+    [
+      "Definición molecular de gen",
+      "Secuencia completa de ADN necesaria para sintetizar un producto funcional (ARN o proteína): exones, intrones y regiones de control."
+    ],
+    [
+      "¿La secuencia reguladora forma parte del gen?",
+      "Sí: las regiones de control, como el promotor y los elementos reguladores, son parte del gen."
+    ],
+    [
+      "Cromosoma procarionte vs eucarionte",
+      "Procarionte: ADN circular, operones, proteínas no histónicas. Eucarionte: ADN lineal con histonas y no histonas, secuencias codificantes y no codificantes."
+    ],
+    [
+      "Elementos funcionales del cromosoma eucarionte",
+      "Centrómero (cinetocoro), telómeros (repeticiones en tándem en los extremos) y orígenes de replicación."
+    ],
+    [
+      "¿Cómo se forma el octámero de histonas?",
+      "Un tetrámero H3–H4 más dos dímeros H2A–H2B."
+    ],
+    [
+      "¿Qué es el nucleosoma?",
+      "Unidad estructural de la cromatina (10 nm): unos 147 pb enrollados en un octámero de histonas."
+    ],
+    [
+      "Niveles de empaquetamiento",
+      "Nucleosomas (10 nm) → fibra de 30 nm (con H1) → bucles → cromosoma mitótico condensado."
+    ],
+    [
+      "¿Dónde ocurren las modificaciones de las histonas?",
+      "En las colas N-terminales: acetilación, metilación, fosforilación y ubiquitinación."
+    ],
+    [
+      "Efecto de la acetilación de lisinas",
+      "Neutraliza la carga positiva, afloja la cromatina y favorece la transcripción (HAT). Las HDAC la revierten."
+    ],
+    [
+      "¿Qué es el código de histonas?",
+      "La combinación de marcas en las colas, que interpretan proteínas lectoras para activar o silenciar genes."
+    ],
+    [
+      "Eucromatina vs heterocromatina",
+      "Eucromatina: laxa, accesible, activa. Heterocromatina: condensada, silenciada (por ejemplo, por metilación de histonas)."
+    ],
+    [
+      "Herencia genética vs epigenética",
+      "Genética: depende de la secuencia del ADN. Epigenética: cambios heredables sin cambio en la secuencia (marcas de histonas, metilación del ADN)."
+    ],
+    [
+      "¿Qué es CENP-A?",
+      "Variante de la histona H3 presente en el centrómero, necesaria para armar el cinetocoro."
+    ],
+    [
+      "Nucléolo y speckles",
+      "Nucléolo: transcripción y ensamblado del ARN ribosomal. Speckles: concentran factores de transcripción y de procesamiento del ARNm."
+    ],
+    [
+      "ARN polimerasas eucariontes",
+      "I: ARNr grandes. II: ARNm y varios ARN no codificantes. III: ARNt y ARNr 5S."
+    ],
+    [
+      "Diferencias entre ARN polimerasa y ADN polimerasa",
+      "La ARN polimerasa no necesita cebador, sintetiza 5'→3' con rNTP y comete más errores."
+    ],
+    [
+      "¿Qué hace TFIID?",
+      "Su subunidad TBP reconoce la caja TATA del promotor e inicia el armado del complejo de iniciación."
+    ],
+    [
+      "Funciones de TFIIH",
+      "Helicasa (abre el ADN con ATP) y quinasa (fosforila la Ser5 del CTD de la ARN pol II, que así sale del promotor)."
+    ],
+    [
+      "¿Para qué sirve la fosforilación del CTD?",
+      "Libera la polimerasa del promotor y recluta las enzimas de caperuza, splicing y poliadenilación."
+    ],
+    [
+      "¿Quién realiza el splicing?",
+      "El espliceosoma: snRNA U1, U2, U4, U5 y U6 con proteínas (ribonucleoproteínas); consume ATP."
+    ],
+    [
+      "Función de la aminoacil-ARNt sintetasa",
+      "Une cada aminoácido a su ARNt con gasto de ATP; su dominio de edición hidroliza el aminoácido incorrecto."
+    ],
+    [
+      "¿Qué cataliza la unión peptídica?",
+      "La peptidil transferasa del ARNr de la subunidad mayor (actividad de ribozima)."
+    ],
+    [
+      "¿Cómo termina la traducción?",
+      "Un codón stop en el sitio A es reconocido por el factor de liberación, que agrega agua y libera el péptido."
+    ]
+  ],
+  "quiz": [
+    [
+      "Dos fragmentos de ADN del mismo largo: A con 70 % de G-C y B con 30 %. ¿Cuál tiene mayor Tm?",
+      [
+        "B",
+        "A",
+        "Igual",
+        "Depende solo del largo"
+      ],
+      1,
+      "Más G-C implica más puentes de hidrógeno y mejor apilamiento, por lo tanto mayor Tm."
+    ],
+    [
+      "Al desnaturalizar ADN, la absorbancia a 260 nm:",
+      [
+        "Disminuye",
+        "Aumenta",
+        "No cambia",
+        "Se vuelve cero"
+      ],
+      1,
+      "El ADN de simple cadena absorbe más que el de doble cadena (efecto hipercrómico)."
+    ],
+    [
+      "¿Cuál afirmación sobre el gen es correcta?",
+      [
+        "Solo incluye exones",
+        "No incluye las regiones reguladoras",
+        "Incluye exones, intrones y regiones de control",
+        "Solo existe si codifica proteína"
+      ],
+      2,
+      "La definición molecular incluye todo lo necesario para sintetizar el producto funcional, ARN o proteína."
+    ],
+    [
+      "El octámero de histonas está formado por:",
+      [
+        "H1 ×8",
+        "Un tetrámero H3–H4 y dos dímeros H2A–H2B",
+        "Dos tetrámeros H2A–H2B",
+        "H1, H2A, H2B y H3"
+      ],
+      1,
+      "H1 no forma parte del octámero: es la histona de enlace."
+    ],
+    [
+      "La acetilación de lisinas en las colas de histonas:",
+      [
+        "Compacta la cromatina",
+        "Neutraliza cargas positivas y favorece la transcripción",
+        "Es irreversible",
+        "Ocurre en el C-terminal"
+      ],
+      1,
+      "Las HAT acetilan las colas N-terminales; las HDAC revierten la marca."
+    ],
+    [
+      "¿Qué es la herencia epigenética?",
+      [
+        "Herencia de mutaciones puntuales",
+        "Transmisión de cambios que no alteran la secuencia del ADN",
+        "Herencia mitocondrial",
+        "Herencia ligada al X"
+      ],
+      1,
+      "Se basa en marcas de histonas y en la metilación del ADN, por ejemplo."
+    ],
+    [
+      "Una droga inhibe la quinasa de TFIIH. ¿Qué pasa?",
+      [
+        "No se reconoce la caja TATA",
+        "La ARN pol II no fosforila su CTD y no sale del promotor",
+        "No hay splicing pero sí transcripción completa",
+        "Se activa la traducción"
+      ],
+      1,
+      "La fosforilación de la Ser5 del CTD es necesaria para pasar a elongación."
+    ],
+    [
+      "¿Qué ARN polimerasa transcribe los ARNt?",
+      [
+        "I",
+        "II",
+        "III",
+        "Mitocondrial"
+      ],
+      2,
+      "La III transcribe ARNt y ARNr 5S; la II, ARNm; la I, ARNr grandes."
+    ],
+    [
+      "El splicing del pre-ARNm lo realiza:",
+      [
+        "La ARN polimerasa III",
+        "El espliceosoma con snRNA U1, U2, U4, U5 y U6",
+        "La peptidil transferasa",
+        "TFIIH"
+      ],
+      1,
+      "Es un complejo de ribonucleoproteínas que requiere ATP."
+    ],
+    [
+      "¿Cómo se evita cargar un aminoácido incorrecto en el ARNt?",
+      [
+        "Por el ribosoma",
+        "Por el dominio de edición de la aminoacil-ARNt sintetasa",
+        "Por el factor de liberación",
+        "No se evita"
+      ],
+      1,
+      "La sintetasa hidroliza el aminoácido equivocado antes de transferirlo."
+    ],
+    [
+      "La unión peptídica la cataliza:",
+      [
+        "Una proteína ribosomal",
+        "El ARNr de la subunidad mayor (ribozima)",
+        "El factor de elongación",
+        "El ARNt"
+      ],
+      1,
+      "La peptidil transferasa es una actividad del ARN ribosomal."
+    ],
+    [
+      "En una síntesis in vitro te olvidás del factor de elongación. Resultado:",
+      [
+        "Se sintetiza igual",
+        "No se alarga la cadena peptídica",
+        "Se traduce al revés",
+        "Solo falla la terminación"
+      ],
+      1,
+      "Los factores de elongación (con GTP) son necesarios para que avance el ribosoma."
+    ]
+  ]
+}

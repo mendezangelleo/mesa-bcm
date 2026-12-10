@@ -274,7 +274,7 @@ body.focus-on nav{top:58px}
  </div>
 </div></header>
 <nav><div class="wrap">
- <a href="#hoy">Hoy</a><a href="#tarjetas">Tarjetas</a><a href="#oral">Oral</a><a href="#mesa">Mesa completa</a><a href="#escrito">Escrito</a><a href="#preguntas">Preguntas</a><a href="#progreso">Progreso</a><a href="#ajustes">Ajustes</a>
+ <a href="#hoy">Hoy</a><a href="#tarjetas">Tarjetas</a><a href="#oral">Oral</a><a href="#mesa">Mesa completa</a><a href="#escrito">Escrito</a><a href="#preguntas">Preguntas</a><a href="#progreso">Progreso</a><a href="#ajustes">Ajustes</a><a href="estudiar.html">📚 Estudiar por tema</a>
 </div></nav>
 <main class="wrap">
 <div id="setupWarn"></div>
@@ -351,7 +351,7 @@ body.focus-on nav{top:58px}
 
 <section class="v" id="v-oral">
  <h2>Examinador oral</h2>
- <p class="lead">Escuchá la pregunta, respondé en voz alta y pedí la corrección. El examinador corrige según el Lodish y el Alberts y te repregunta como en la mesa.</p>
+ <p class="lead">Escuchá la pregunta, respondé en voz alta y pedí la corrección. El examinador corrige según el Lodish 7.ª ed. y te repregunta como en la mesa.</p>
  <div class="row"><select id="oTopic" aria-label="Tema"></select><button class="btn p" id="oNext">Nueva pregunta</button></div>
  <div id="oBox"></div>
 </section>
@@ -382,13 +382,10 @@ body.focus-on nav{top:58px}
 <dialog class="nb" id="nbDlg" aria-labelledby="nbH">
  <div class="in">
   <h3 id="nbH">Preguntarle a NotebookLM</h3>
-  <ol class="small">
-   <li>Tocá <b>Copiar y abrir</b>: el pedido queda copiado y se abre tu notebook.</li>
-   <li>En el chat del notebook, mantené presionado (o Ctrl+V) y elegí <b>Pegar</b>.</li>
-   <li>Enviá: te explica con el Lodish y te repregunta.</li>
-  </ol>
+  <ol class="small" id="nbSteps"></ol>
   <label class="small mute" for="nbTxt">Esto es lo que se va a copiar (lo podés editar):</label>
   <textarea id="nbTxt"></textarea>
+  <div id="podSave" hidden style="margin-top:12px"><label class="small mute" for="podUrl">Cuando esté listo: en NotebookLM tocá ⋮ del podcast → Compartir → Copiar link, y pegalo acá para que la próxima vez se abra directo:</label><div class="row" style="margin-top:6px"><input id="podUrl" type="url" placeholder="https://notebooklm.google.com/…" style="flex:1"><button class="btn" id="podOk">Guardar link</button></div></div>
   <div class="row" style="margin-top:12px;justify-content:flex-end"><button class="btn" id="nbClose">Cerrar</button><button class="btn p" id="nbGo">Copiar y abrir NotebookLM</button></div>
  </div>
 </dialog>
@@ -421,6 +418,11 @@ body.focus-on nav{top:58px}
  <div class="card">
   <h3>Voz</h3>
   <div class="row"><select id="vVoice" aria-label="Voz"></select><label class="row small"><input type="checkbox" id="vAuto"> Leer cada pregunta automáticamente</label></div>
+ </div>
+ <div class="card">
+  <h3>Podcasts por tema</h3>
+  <p class="small mute">Pegá el link de cada podcast de NotebookLM (⋮ → Compartir → Copiar link). Así "Escuchar el podcast" lo abre directo.</p>
+  <div id="podSet" style="display:grid;gap:8px;margin-top:10px"></div>
  </div>
  <div class="card">
   <h3>Banco de preguntas</h3>
@@ -462,11 +464,11 @@ async function gemini(system,user){
  if(!r.ok)throw new Error(j.error?.message||('Error '+r.status));
  const t=j.candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('')||'';
  const m=t.match(/\{[\s\S]*\}/);return JSON.parse(m?m[0]:t)}
-function guide(ti){const g=G[ti];return g?`GUÍA DEL TEMA "${g.tema}" (basada en Lodish 7.ª ed. y Alberts 5.ª ed.):\n- ${g.claves.join('\n- ')}\nErrores típicos: ${g.errores.join('; ')}`:''}
-const SYS=ti=>`Sos profesor examinador de la materia Biología Celular y Molecular de la Facultad de Farmacia y Bioquímica (UBA). La bibliografía es Lodish, Biología Celular y Molecular, 7.ª ed. (libro principal), complementado con Alberts, Biología Molecular de la Célula, 5.ª ed. Corregís siempre con el contenido, el criterio y la terminología del Lodish; usá la guía del tema y la respuesta modelo como referencia. No inventes contenido que no esté en el libro. Sos exigente pero cálido: la alumna, ${NAME}, se está preparando para su final y necesita confianza. Español rioplatense.\n\n${guide(ti)}`;
-const FORMAT=`Devolvé SOLO JSON: {"nota": entero 0-10, "veredicto": "una frase", "bien": ["lo correcto"], "falto": ["conceptos clave ausentes"], "errores": ["afirmaciones incorrectas con su corrección"], "repregunta": "una repregunta breve como en el oral", "clave": "respuesta modelo en 4 a 8 líneas que empiezan con •", "aliento": "una frase breve de ánimo, concreta sobre lo que hizo bien", "revision_modelo": "vacío si la respuesta modelo de referencia es correcta según el Lodish; si tiene un error u omisión importante, explicalo en una frase"}`;
+function guide(ti){const g=G[ti];return g?`GUÍA DEL TEMA "${g.tema}" (basada en el Lodish 7.ª ed.):\n- ${g.claves.join('\n- ')}\nErrores típicos: ${g.errores.join('; ')}`:''}
+const SYS=ti=>`Sos profesor examinador de la materia Biología Celular y Molecular de la Facultad de Farmacia y Bioquímica (UBA). La única fuente de verdad es el libro Lodish, Biología Celular y Molecular, 7.ª ed. Corregís exclusivamente con el contenido, el criterio y la terminología del Lodish; usá la guía del tema y la respuesta modelo (verificada contra el Lodish) como referencia. No agregues contenido que no esté en el Lodish ni cites otros libros. Sos exigente pero cálido: la alumna, ${NAME}, se está preparando para su final y necesita confianza. Español rioplatense.\n\n${guide(ti)}`;
+const FORMAT=`Devolvé SOLO JSON: {"nota": entero 0-10, "veredicto": "una frase", "bien": ["lo correcto"], "falto": ["conceptos clave ausentes"], "errores": ["afirmaciones incorrectas con su corrección"], "repregunta": "una repregunta breve como en el oral", "clave": "respuesta modelo en 4 a 8 líneas que empiezan con •", "aliento": "una frase breve de ánimo, concreta sobre lo que hizo bien", "revision_modelo": "vacío si la respuesta modelo coincide con el Lodish; si algo contradice al libro, explicalo en una frase"}`;
 async function evaluate(q,ans,mode,follow){
- const u=`Final ${mode}. ${follow?`Pregunta original: "${q.t}". Repregunta: "${follow}".`:`Pregunta: "${q.t}"`}${q.a?`\nRespuesta modelo de referencia (basada en el Lodish): """${q.a}"""\nCompará la respuesta de la alumna con esta referencia y con el libro. Si la referencia tuviera un error, corregilo en "revision_modelo" y en "clave".`:''}\nRespuesta de la alumna: """${ans||'(no respondió)'}"""\nSi está vacía o dice que no sabe, nota 0-2 y enseñale el tema en la clave.\n${FORMAT}`;
+ const u=`Final ${mode}. ${follow?`Pregunta original: "${q.t}". Repregunta: "${follow}".`:`Pregunta: "${q.t}"`}${q.a?`\nRespuesta modelo de referencia (verificada contra el Lodish 7.ª ed.): """${q.a}"""\nCompará la respuesta de la alumna con esta referencia y con el libro. Si la referencia contradijera al Lodish, corregilo en "revision_modelo" y en "clave".`:''}\nRespuesta de la alumna: """${ans||'(no respondió)'}"""\nSi está vacía o dice que no sabe, nota 0-2 y enseñale el tema en la clave.\n${FORMAT}`;
  return gemini(SYS(q.ti),u)}
 
 /* ---------- Voz ---------- */
@@ -497,10 +499,20 @@ function todayCount(d){const k=dkey(d||today());return S.log.filter(x=>dkey(new 
 function copy(text){try{navigator.clipboard.writeText(text)}catch(e){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(_){}t.remove()}}
 let toastT=null;
 function toast(msg){let el=$('.toast');if(!el){el=document.createElement('div');el.className='toast';el.setAttribute('role','status');document.body.appendChild(el)}el.textContent=msg;el.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>el.hidden=true,4500)}
-const nbPrompt=q=>`Sos mi profesor de Biología Celular y Molecular (UBA). Basate solo en las fuentes de este notebook, sobre todo el Lodish 7.ª ed.\n\nPregunta de final (${q.src}):\n${q.t}\n\n1) Dame la respuesta que sacaría un 10, parte por parte, citando el capítulo del libro.\n2) Explicame con una analogía simple lo más difícil.\n3) Después tomame examen: haceme una repregunta como en el oral y esperá mi respuesta.`;
-function openNB(q){$('#nbTxt').value=nbPrompt(q);const d=$('#nbDlg');if(d.showModal)d.showModal();else d.setAttribute('open','')}
+const nbPrompt=q=>`Sos mi profesor de Biología Celular y Molecular (UBA). Basate únicamente en el libro Lodish 7.ª ed. que está en este notebook; si algo no está en el libro, decímelo en vez de inventarlo.\n\nPregunta de final (${q.src}):\n${q.t}\n\n1) Dame la respuesta que sacaría un 10, parte por parte, citando el capítulo del libro.\n2) Explicame con una analogía simple lo más difícil.\n3) Después tomame examen: haceme una repregunta como en el oral y esperá mi respuesta.`;
+const NB_STEPS=['Tocá <b>Copiar y abrir</b>: el pedido queda copiado y se abre tu notebook.','En el chat del notebook, mantené presionado (o Ctrl+V) y elegí <b>Pegar</b>.','Enviá: te explica con el Lodish y te repregunta.'];
+let podTopics=null;
+function dlg({title,steps,text,pod}){$('#nbH').textContent=title;$('#nbSteps').innerHTML=steps.map(s=>`<li>${s}</li>`).join('');$('#nbTxt').value=text;podTopics=pod||null;$('#podSave').hidden=!pod;$('#podUrl').value='';const d=$('#nbDlg');if(d.showModal)d.showModal();else d.setAttribute('open','')}
+function openNB(q){dlg({title:'Preguntarle a NotebookLM',steps:NB_STEPS,text:nbPrompt(q)})}
+const PODS=()=>LS('mesa.pods')||{};
+function podBtns(p){const tps=p&&p[1].length?p[1]:[];const pods=PODS();const have=tps.filter(ti=>pods[ti]);
+ return `<div class="row" style="gap:6px;justify-content:flex-end">${have.map(ti=>`<a class="btn" href="${esc(pods[ti])}" target="_blank" rel="noopener">▶ ${esc(SHORT[ti])}</a>`).join('')}${have.length<tps.length||!tps.length?`<button class="btn" data-podgen="${tps.join(',')}">${have.length?'Generar el resto':'Generar podcast'}</button>`:''}</div>`}
+const podPrompt=tps=>`Hacé un resumen de audio en español rioplatense sobre ${tps.map(i=>SHORT[i]).join(', ')}, basado únicamente en el libro Lodish 7.ª ed. de este notebook. Explicalo como un profesor de Biología Celular y Molecular dando una clase de repaso para el final: definiciones primero, mecanismos paso a paso, usando los términos del libro y analogías simples para lo difícil. Al final, repasá las preguntas de examen más probables de estos temas.`;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-podgen]');if(!b)return;const tps=b.dataset.podgen?b.dataset.podgen.split(',').map(Number):[];
+ dlg({title:'Generar el podcast del tema',steps:['Tocá <b>Copiar y abrir</b>: el pedido queda copiado y se abre el notebook.','En el panel <b>Studio</b>, en <b>Resumen de audio</b>, tocá <b>Personalizar</b> (el lápiz).','Pegá el pedido y tocá <b>Generar</b>. Tarda unos minutos.'],text:podPrompt(tps.length?tps:[0]),pod:tps})});
+$('#podOk').onclick=()=>{const u=$('#podUrl').value.trim();if(!/^https:\/\//.test(u)){toast('Pegá un link que empiece con https://');return}const pods=PODS();(podTopics||[]).forEach(ti=>pods[ti]=u);LS('mesa.pods',pods);toast('🎙️ Listo: la próxima vez el podcast se abre directo.');$('#nbDlg').close();renderPodSet();if(location.hash==='#hoy'||!location.hash)renderHoy()};
 $('#nbClose').onclick=()=>$('#nbDlg').close();
-$('#nbGo').onclick=()=>{copy($('#nbTxt').value);window.open(NB,'_blank','noopener');$('#nbDlg').close();toast('📋 Pedido copiado. En el chat del notebook: mantené presionado → Pegar.')};
+$('#nbGo').onclick=()=>{copy($('#nbTxt').value);window.open(NB,'_blank','noopener');if(!podTopics)$('#nbDlg').close();toast(podTopics?'📋 Pedido copiado. Pegalo en Personalizar del Resumen de audio.':'📋 Pedido copiado. En el chat del notebook: mantené presionado → Pegar.')};
 function confetti(n=70){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const cols=['#d9456f','#ff9bb8','#8f74e0','#5fd3a0','#f2b84b','#ffffff'];
  for(let i=0;i<n;i++){const c=document.createElement('i');c.className='conf';c.style.left=Math.random()*100+'vw';c.style.background=cols[i%cols.length];c.style.animationDuration=(1.6+Math.random()*1.8)+'s';c.style.animationDelay=(Math.random()*.4)+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),4200)}}
 
@@ -604,14 +616,14 @@ $('#eSubmit').onclick=async e=>{clearInterval(et);const b=e.currentTarget;b.disa
 /* ---------- Hoy y plan ---------- */
 const MOTIV=['Cada pregunta que practicás hoy es una que no te sorprende el 16.','No hace falta saber todo: hace falta explicar bien lo que sabés.','Un tema por vez. Hoy solo importa el bloque de hoy.','Lo que hoy sale en rojo, mañana sale en verde.','Ya estudiaste toda la cursada: esta semana es para ordenar y ganar confianza.','Respirá, hablá despacio y empezá por la definición. Así se arranca un buen oral.','Vas muy bien. Una mesa más y a descansar.'];
 function topicProg(ti){const qs=Q.filter(q=>q.ti===ti),ok=qs.filter(q=>S.r[q.id]&&S.r[q.id].n>=7).length,seen=qs.filter(q=>S.r[q.id]).length;return {n:qs.length,ok,seen}}
-const STEPS=[['🎙️','Escuchar el podcast del tema','En NotebookLM · 25 min',`<a class="btn" href="${NB}" target="_blank" rel="noopener">Abrir</a>`],['🃏','Tarjetas del tema','Respondé en voz alta y calificate · 30 min','<a class="btn" href="#tarjetas">Ir</a>'],['🧑‍🏫','Explicárselo a Angel en la pizarra','Sin apuntes · 20 min',''],['🎤',`${GOAL} preguntas en el oral`,'Mirá la respuesta y calificate · 30 min','<a class="btn" href="#oral">Ir</a>']];
+const STEPS=[['🎙️','Escuchar el podcast del tema','En NotebookLM · 25 min','@POD'],['🃏','Tarjetas del tema','Respondé en voz alta y calificate · 30 min','<a class="btn" href="#tarjetas">Ir</a>'],['🧑‍🏫','Explicárselo a Angel en la pizarra','Sin apuntes · 20 min',''],['🎤',`${GOAL} preguntas en el oral`,'Mirá la respuesta y calificate · 30 min','<a class="btn" href="#oral">Ir</a>']];
 function hello(){const h=new Date().getHours();$('#hello').textContent=`${h<12?'Buen día':h<20?'Buenas tardes':'Buenas noches'}, ${NAME}`;const s=new Date().toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'});$('#dateL').textContent=s}
 function renderHoy(){const t=today();const di=Math.max(0,Math.min(6,Math.round((t-new Date(2026,11,9))/864e5)));hello();$('#motiv').textContent=MOTIV[di];renderGoal();renderBadges();focusStats();
  const p=PLAN.find(x=>t.getMonth()===11&&t.getDate()===x[0]);const k=dkey(t);S.steps=S.steps||{};const st=S.steps[k]||[];
  const done=st.filter(Boolean).length;
  $('#todayCard').innerHTML=`<div class="row" style="justify-content:space-between"><span class="day-tag">Plan de hoy</span><span class="small mute">${done}/4 pasos</span></div>
   <h3>${p?p[1].length?p[1].map(i=>esc(SHORT[i])).join(' · '):'Día de simulacro':'Repaso libre'}</h3>${p&&p[2]?`<p class="mute small" style="margin:6px 0 0">${esc(p[2])}</p>`:''}
-  <ul class="steps-today">${STEPS.map((s,i)=>`<li class="step ${st[i]?'done':''}"><button class="chk" data-step="${i}" aria-pressed="${!!st[i]}" aria-label="Marcar paso ${i+1}">✓</button><div><div class="st-t">${s[0]} ${esc(s[1])}</div><div class="st-d">${esc(s[2])}</div></div>${s[3]}</li>`).join('')}</ul>`;
+  <ul class="steps-today">${STEPS.map((s,i)=>`<li class="step ${st[i]?'done':''}"><button class="chk" data-step="${i}" aria-pressed="${!!st[i]}" aria-label="Marcar paso ${i+1}">✓</button><div><div class="st-t">${s[0]} ${esc(s[1])}</div><div class="st-d">${esc(s[2])}</div></div>${s[3]==='@POD'?podBtns(p):s[3]}</li>`).join('')}</ul>`;
  $('#plan').innerHTML=PLAN.map(x=>{const d=new Date(2026,11,x[0]);const isT=d.getTime()===t.getTime(),past=d<t;const g=x[1].reduce((a,ti)=>{const r=topicProg(ti);a.n+=r.n;a.ok+=r.ok;return a},{n:0,ok:0});
   return `<div class="wd ${isT?'today':''} ${past?'past':''}" title="${esc(x[1].length?x[1].map(i=>SHORT[i]).join(', '):'Simulacro completo')}"><span>${esc(d.toLocaleDateString('es-AR',{weekday:'short'}))}</span><b>${x[0]}</b><div class="tps">${x[1].length?x[1].length+' temas':'Simulacro'}</div>${x[1].length?`<div class="mini"><i style="width:${g.n?g.ok/g.n*100:0}%"></i></div>`:''}</div>`}).join('')+`<div class="wd" style="background:var(--grad-e);color:#fff;border:0"><span>mié</span><b>16</b><div class="tps" style="color:#fff">¡FINAL! 🎓</div></div>`;
  const nx=PLAN.find(x=>new Date(2026,11,x[0])>t);$('#nextDay').innerHTML=nx?`<b>Mañana${new Date(2026,11,nx[0]).getTime()-t.getTime()>864e5?' ('+nx[0]+'/12)':''}:</b> ${esc(nx[1].length?nx[1].map(i=>SHORT[i]).join(' · '):'simulacro completo: mesa a la mañana, escrito a la tarde')}`:'<b>¡Mañana es el final!</b> Repasá lo rojo y dormí temprano.'}
@@ -751,6 +763,10 @@ $('#fTopic').onchange=()=>{fq=null;fNext()};
 addEventListener('keydown',e=>{if(location.hash!=='#tarjetas'||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)||$('#nbDlg').open)return;const fc=$('#fc');if(!fc)return;
  if(e.key===' '){e.preventDefault();fc.querySelector('.fc-front').click()}
  else if(fc.classList.contains('flip')&&['1','2','3'].includes(e.key))fRate({1:2,2:5,3:8}[e.key])});
+
+function renderPodSet(){const pods=PODS();$('#podSet').innerHTML=SHORT.map((s,i)=>`<label class="row small" style="gap:8px"><span style="width:170px">${esc(s)}</span><input type="url" data-pod="${i}" value="${esc(pods[i]||'')}" placeholder="Link del podcast" style="flex:1;min-height:40px"></label>`).join('')}
+$('#podSet').addEventListener('change',e=>{const i=e.target.dataset.pod;if(i===undefined)return;const pods=PODS();const u=e.target.value.trim();if(u)pods[i]=u;else delete pods[i];LS('mesa.pods',pods);toast('Guardado')});
+renderPodSet();
 
 function warn(){$('#setupWarn').innerHTML=!key()&&location.hash==='#ajustes'?`<p class="warn">Sin clave de Gemini igual podés practicar: tocá "Ver respuesta" y calificate. Con la clave, además te corrige la IA.</p>`:!Q.length?`<p class="warn">Falta el banco de preguntas: cargalo en <a href="#ajustes">Ajustes</a>.</p>`:''}
 

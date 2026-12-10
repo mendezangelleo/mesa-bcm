@@ -1,0 +1,277 @@
+{
+  "id": 4,
+  "tema": "Tráfico vesicular",
+  "fuente": "Teóricos 9 y 10 (Prof. Majowicz) · Lodish cap. 14",
+  "alcance": [
+    "Ciclo de una vesícula con cubierta: iniciación, gemación, fisión, desensamblaje, direccionamiento, anclaje y fusión",
+    "GTPasas del tránsito: Sar1, Arf, Rab y dinamina; GEF y GAP",
+    "Cubiertas: clatrina con AP1/AP2, COPII, COPI y retrómero",
+    "Señales de clasificación: KDEL, manosa-6-fosfato, NPXY",
+    "Fosfoinosítidos como marcadores de membrana",
+    "Transporte RE–Golgi y a través del Golgi: modelo vesicular y de maduración cisternal",
+    "Salida desde la red trans-Golgi: lisosomas, secreción constitutiva y regulada",
+    "Lisosomas, enfermedad de células I y retrómero",
+    "Vía endocítica: endosoma temprano, tardío, cuerpos multivesiculares, endosoma de reciclaje y exosomas",
+    "Exocitosis regulada en la sinapsis: SNARE, sinaptotagmina y calcio; proinsulina e insulina",
+    "Endocitosis: macropinocitosis, fagocitosis, mediada por receptor (LDL), cavéolas y transcitosis"
+  ],
+  "podcast": [
+    "Bienvenida a este repaso de Tráfico vesicular, el tema de los teóricos 9 y 10. Vamos a recorrerlo en el mismo orden que la clase: primero cómo se forma y se dirige una vesícula, después la ruta biosintética secretora, y por último la vía endocítica.",
+    "Empecemos por una idea que ordena todo el tema. La luz del retículo endoplásmico, del Golgi, de los endosomas y de los lisosomas es topológicamente equivalente al exterior de la célula. Por eso las proteínas pueden viajar entre esos compartimientos dentro de vesículas sin atravesar nunca una membrana. Hay transporte anterógrado, hacia la membrana plasmática, y transporte retrógrado, de recuperación. Y todo esto ocurre con muy alta especificidad, porque cada compartimiento tiene que mantener su identidad.",
+    "El ciclo de una vesícula con cubierta tiene siete pasos que conviene saber decir de corrido: iniciación, gemación, fisión, desensamblaje de la cubierta, direccionamiento, anclaje y fusión. En la gemación participan cuatro tipos de proteínas: una GTPasa, las proteínas de cubierta, las proteínas carga con sus receptores, y las v-SNARE que la vesícula va a necesitar al final para fusionarse.",
+    "Las GTPasas funcionan como interruptores. Están activas unidas a GTP e inactivas con GDP. El GEF las activa intercambiando GDP por GTP, y el GAP acelera la hidrólisis y las apaga. En el tránsito vesicular hay que conocer cuatro: Sar1, que recluta la cubierta COPII; Arf, que recluta clatrina y COPI; Rab, que dirige la vesícula hacia su membrana diana; y dinamina, que desprende la vesícula de clatrina.",
+    "¿Para qué sirven las cubiertas? Para dos cosas: seleccionan y concentran la carga, y deforman la membrana para darle curvatura. La cubierta de clatrina tiene dos capas. Afuera, los trisqueliones de clatrina forman el enrejado. Adentro, las proteínas adaptadoras eligen la carga: AP1 en las vesículas que van de la red trans Golgi a los endosomas, y AP2 en las que se forman en la membrana plasmática. La selección se basa en señales de clasificación. Por ejemplo, la secuencia NPXY en la cola del receptor de LDL es reconocida por AP2.",
+    "Un detalle que suelen preguntar son los fosfoinosítidos. Las quinasas y fosfatasas de fosfatidilinositol generan distintas formas fosforiladas que marcan cada membrana y cada dominio. El PI cuatro cinco bisfosfato, por ejemplo, marca la membrana plasmática y ayuda a reclutar la maquinaria de clatrina. Cuando la vesícula ya se formó, una fosfatasa lo modifica y eso favorece que la cubierta se desarme.",
+    "La fisión de la vesícula de clatrina la hace la dinamina. Forma una espiral alrededor del cuello, hidroliza GTP, cambia de conformación y estrangula la membrana, con ayuda del citoesqueleto de actina. Después la auxilina y la Hsp70 desarman la cubierta y los trisqueliones se reutilizan. Al quedar desnuda, la vesícula expone sus Rab y sus SNARE.",
+    "Las otras dos cubiertas. COPII lleva carga del retículo al Golgi. Sar1 activada se inserta en la membrana. Sec23 se une a Sar1, Sec24 selecciona la carga, y Sec13 con Sec31 forman el enrejado externo. COPI, en cambio, nace en el Golgi, la recluta Arf, y su cubierta es el coatómero de siete subunidades. Su función principal es el transporte retrógrado de recuperación hacia el retículo.",
+    "Ahora el direccionamiento. Cada membrana tiene su propia Rab, que funciona como una etiqueta de identidad. Por ejemplo, Rab5 en el endosoma temprano y Rab7 en el endosoma tardío. La Rab unida a GTP recluta a su efector en la membrana diana y así se produce el anclaje. Después viene la fusión, a cargo de las SNARE. La v-SNARE de la vesícula y las t-SNARE de la membrana diana se enrollan en un haz de hélices muy estable, el complejo trans-SNARE, que acerca las bicapas hasta fusionarlas. Una vez fusionadas, quedan en complejo cis, y el factor NSF las separa usando ATP para poder reutilizarlas.",
+    "Pasemos a la ruta biosintética secretora. Del retículo solo salen las proteínas correctamente plegadas, desde sitios de salida específicos, en vesículas COPII. Esas vesículas se fusionan entre sí y forman agregados túbulo-vesiculares que llevan la carga a la red cis Golgi. ¿Y qué pasa con las proteínas residentes del retículo que se escapan? Tienen en su extremo carboxilo la señal KDEL, lisina, aspártico, glutámico, leucina. En el cis Golgi, donde el pH es más ácido, el receptor de KDEL las une y las devuelve al retículo en vesículas COPI. En el retículo, con pH más alto, las libera.",
+    "El complejo de Golgi tiene polaridad: red cis, cisternas cis, medial y trans, y red trans Golgi. Sus enzimas, glucosiltransferasas y transportadores de azúcares nucleótido, están ordenadas en ese mismo sentido, así que los oligosacáridos se procesan de forma secuencial. Para explicar cómo avanzan las proteínas a través del Golgi hay dos modelos: el de transporte vesicular, con cisternas estáticas y vesículas COPI, y el de maduración cisternal, donde las cisternas avanzan y COPI devuelve hacia atrás las enzimas residentes.",
+    "Desde la red trans Golgi la carga tiene tres destinos. Primero, los lisosomas. Las hidrolasas lisosomales reciben en el cis Golgi una marca: la GlcNAc fosfotransferasa agrega un fosfato y queda expuesta la manosa seis fosfato. En el trans Golgi, el receptor de manosa seis fosfato las capta en vesículas de clatrina y AP1 y las lleva al endosoma. Ahí el pH ácido libera la enzima, y la cubierta de retrómero devuelve el receptor al Golgi. Si falla la fosfotransferasa, las enzimas no se marcan y se secretan: es la enfermedad de células I, una enfermedad de almacenamiento lisosómico.",
+    "Segundo destino, la secreción constitutiva, que tienen todas las células y que lleva continuamente proteínas y lípidos a la membrana plasmática. En los epitelios hay además clasificación apical o basolateral, por señales en la cola citoplasmática o por anclas GPI. Tercer destino, la secreción regulada, propia de células especializadas. Las proteínas se agregan, por ejemplo con cromograninas, se condensan en gránulos, el pH baja y se producen cortes proteolíticos. El ejemplo clásico es la proinsulina, que se corta en insulina y péptido C dentro de la vesícula secretoria. El gránulo espera una señal, en general un aumento de calcio, para fusionarse. En la sinapsis, la sinaptotagmina detecta el calcio y dispara la fusión mediada por sinaptobrevina, sintaxina y SNAP25.",
+    "Última parte: la vía endocítica. Existen macropinocitosis, que es inespecífica, depende de actina y forma macropinosomas; fagocitosis, de células especializadas como macrófagos y neutrófilos, que incorporan partículas grandes como bacterias o células apoptóticas; y endocitosis mediada por receptor, que es selectiva. El ejemplo de siempre es el colesterol: la partícula de LDL se une a su receptor, que se concentra en fosas de clatrina por su señal NPXY reconocida por AP2. Si el receptor no puede unirse a AP2, la LDL no entra y el colesterol queda alto en sangre: hipercolesterolemia familiar. También hay endocitosis independiente de clatrina, por cavéolas, formadas por caveolina en dominios ricos en colesterol y esfingolípidos.",
+    "Lo endocitado llega al endosoma temprano, con Rab5 y pH cercano a seis. Desde ahí, el receptor de LDL vuelve a la membrana por el endosoma de reciclaje, mientras que la LDL sigue al endosoma tardío. La maduración de temprano a tardío es unidireccional: baja el pH, aumentan las hidrolasas, Rab5 se reemplaza por Rab7 y se forman vesículas intraluminales. Así nacen los cuerpos multivesiculares. Los receptores de señalización marcados con ubiquitina quedan dentro de esas vesículas y se degradan en el lisosoma, lo que apaga la señal. Algunas de esas vesículas intraluminales se liberan afuera de la célula como exosomas, que transportan proteínas, lípidos y ARN, incluso microARN, y comunican células entre sí.",
+    "Para cerrar, la transcitosis: en epitelios polarizados, una molécula entra por un dominio, atraviesa la célula por los endosomas y sale por el otro, como ocurre con los anticuerpos. Y un ejemplo de reciclaje regulado: en adipocitos y músculo, el transportador GLUT4 espera en endosomas de reciclaje y la insulina lo manda a la membrana.",
+    "Resumen para la mesa: sabé nombrar los siete pasos del ciclo de una vesícula, qué GTPasa y qué cubierta corresponde a cada tramo, las tres señales clásicas KDEL, manosa seis fosfato y NPXY, la diferencia entre secreción constitutiva y regulada, y el recorrido completo del receptor de LDL. Con eso respondés la mayoría de las preguntas de este tema. Muy bien, a seguir."
+  ],
+  "tarjetas": [
+    [
+      "¿Cuáles son los pasos del ciclo de una vesícula con cubierta?",
+      "Iniciación, gemación, fisión o desprendimiento, desensamblaje de la cubierta, direccionamiento, anclaje y fusión con la membrana diana."
+    ],
+    [
+      "¿Qué cuatro tipos de proteínas participan en la gemación?",
+      "Una GTPasa de reclutamiento de cubierta, las proteínas de cubierta, la carga con sus receptores y las v-SNARE."
+    ],
+    [
+      "¿Qué GTPasa recluta cada cubierta?",
+      "Sar1 recluta COPII. Arf recluta COPI y clatrina."
+    ],
+    [
+      "¿Qué hacen GEF y GAP?",
+      "El GEF intercambia GDP por GTP y activa la GTPasa. El GAP acelera la hidrólisis de GTP y la inactiva."
+    ],
+    [
+      "¿Cuáles son las dos funciones de una cubierta?",
+      "Seleccionar y concentrar la carga, y curvar la membrana para formar la vesícula."
+    ],
+    [
+      "¿Qué diferencia hay entre AP1 y AP2?",
+      "Las dos son adaptadoras de clatrina. AP1 actúa de la red trans Golgi a endosomas; AP2, en la membrana plasmática (endocitosis)."
+    ],
+    [
+      "¿Qué hace la dinamina?",
+      "Forma una espiral en el cuello de la vesícula de clatrina, hidroliza GTP y la estrangula hasta desprenderla."
+    ],
+    [
+      "Componentes de COPII y función de cada uno",
+      "Sar1 (GTPasa); Sec23 se une a Sar1; Sec24 selecciona la carga; Sec13/Sec31 forman el enrejado. Llevan carga del RE al Golgi."
+    ],
+    [
+      "¿Qué es el coatómero?",
+      "La cubierta de COPI, de siete subunidades, reclutada por Arf; media el transporte retrógrado Golgi → RE."
+    ],
+    [
+      "¿Qué función cumplen las Rab?",
+      "Son marcadores de identidad de cada membrana; con GTP reclutan efectores que anclan la vesícula a la membrana correcta."
+    ],
+    [
+      "¿Cómo actúan las SNARE?",
+      "La v-SNARE y las t-SNARE forman un haz de hélices (complejo trans-SNARE) que acerca y fusiona las bicapas. NSF las separa con ATP."
+    ],
+    [
+      "¿Cómo se recuperan las proteínas residentes del RE?",
+      "Por la señal C-terminal KDEL: el receptor KDEL las une en el cis Golgi (pH ácido) y las devuelve al RE en vesículas COPI."
+    ],
+    [
+      "¿Qué son los fosfoinosítidos en el tráfico?",
+      "Fosfatidilinositoles fosforilados que marcan membranas y dominios; ej.: PI(4,5)P2 en la membrana plasmática recluta la maquinaria de clatrina."
+    ],
+    [
+      "Modelos de transporte a través del Golgi",
+      "Transporte vesicular (cisternas estáticas, vesículas COPI) y maduración cisternal (las cisternas avanzan; COPI devuelve enzimas residentes)."
+    ],
+    [
+      "¿Cómo se marca una hidrolasa lisosomal?",
+      "En el cis Golgi la GlcNAc-fosfotransferasa genera manosa-6-fosfato, reconocida en el trans Golgi por el receptor de M6P."
+    ],
+    [
+      "¿Qué hace el retrómero?",
+      "Devuelve el receptor de manosa-6-fosfato desde el endosoma al Golgi para reutilizarlo."
+    ],
+    [
+      "¿Qué es la enfermedad de células I?",
+      "Falla la GlcNAc-fosfotransferasa: las hidrolasas no tienen M6P, se secretan y los lisosomas acumulan sustratos sin degradar."
+    ],
+    [
+      "Secreción constitutiva vs regulada",
+      "Constitutiva: continua, en todas las células. Regulada: gránulos que se acumulan en células especializadas y se fusionan ante una señal (Ca2+)."
+    ],
+    [
+      "¿Dónde se procesa la proinsulina?",
+      "En las vesículas secretorias, después de salir de la red trans Golgi; se corta en insulina y péptido C."
+    ],
+    [
+      "Proteínas de la exocitosis sináptica",
+      "v-SNARE sinaptobrevina; t-SNARE sintaxina y SNAP25; la sinaptotagmina detecta el Ca2+ y dispara la fusión."
+    ],
+    [
+      "Tipos de endocitosis",
+      "Macropinocitosis (inespecífica, actina), fagocitosis (células especializadas, partículas grandes) y endocitosis mediada por receptor (selectiva, clatrina/AP2). También por cavéolas."
+    ],
+    [
+      "Recorrido del receptor de LDL",
+      "Une LDL, entra por fosas de clatrina/AP2 (señal NPXY), en el endosoma temprano se libera la LDL y el receptor vuelve a la membrana por el endosoma de reciclaje."
+    ],
+    [
+      "Maduración de endosoma temprano a tardío",
+      "Unidireccional: baja el pH, aumentan las hidrolasas, Rab5 → Rab7 y se forman vesículas intraluminales (cuerpo multivesicular)."
+    ],
+    [
+      "¿Para qué sirven los cuerpos multivesiculares?",
+      "Degradan receptores de membrana ubiquitinados (apagan la señalización) y pueden liberar exosomas al exterior."
+    ],
+    [
+      "¿Qué son los exosomas?",
+      "Vesículas extracelulares de 40–160 nm que derivan de las vesículas intraluminales; llevan proteínas, lípidos y ARN (incluido miARN) y comunican células."
+    ],
+    [
+      "¿Qué es la transcitosis?",
+      "Transporte a través de una célula polarizada: endocitosis en un dominio y exocitosis en el otro (ej.: anticuerpos)."
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué GTPasa inicia la formación de vesículas COPII?",
+      [
+        "Arf",
+        "Sar1",
+        "Rab5",
+        "Dinamina"
+      ],
+      1,
+      "Sar1-GTP se inserta en la membrana del RE y recluta Sec23/24. Arf recluta COPI y clatrina."
+    ],
+    [
+      "Una proteína soluble residente del RE llega por error al cis Golgi. ¿Cómo vuelve?",
+      [
+        "Por su señal M6P y vesículas de clatrina",
+        "Por su señal KDEL, el receptor KDEL y vesículas COPI",
+        "Por su señal NPXY y AP2",
+        "No vuelve: se secreta"
+      ],
+      1,
+      "El receptor KDEL la une en el cis Golgi, de pH más ácido, y la devuelve en vesículas COPI."
+    ],
+    [
+      "¿Qué proteína desprende la vesícula de clatrina?",
+      [
+        "Sec24",
+        "NSF",
+        "Dinamina",
+        "Sinaptotagmina"
+      ],
+      2,
+      "La dinamina forma una espiral en el cuello y, al hidrolizar GTP, lo estrangula. NSF separa complejos SNARE."
+    ],
+    [
+      "En la enfermedad de células I, las hidrolasas lisosomales:",
+      [
+        "Se acumulan en el RE",
+        "Se secretan al exterior por falta de manosa-6-fosfato",
+        "Llegan al lisosoma pero inactivas",
+        "Se degradan en el proteasoma"
+      ],
+      1,
+      "Sin GlcNAc-fosfotransferasa no se genera M6P: el receptor no las capta y siguen la vía secretora."
+    ],
+    [
+      "¿Qué cubierta devuelve el receptor de M6P al Golgi?",
+      [
+        "COPII",
+        "COPI",
+        "Retrómero",
+        "Caveolina"
+      ],
+      2,
+      "El retrómero recicla el receptor desde el endosoma hacia la red trans Golgi."
+    ],
+    [
+      "¿Cuál es la función de las Rab?",
+      [
+        "Fusionar las bicapas",
+        "Dar identidad a la membrana y anclar la vesícula mediante efectores",
+        "Seleccionar la carga en el RE",
+        "Acidificar el endosoma"
+      ],
+      1,
+      "Las Rab-GTP reclutan efectores que anclan la vesícula a la membrana correcta. La fusión la hacen las SNARE."
+    ],
+    [
+      "¿Qué caracteriza a la secreción regulada?",
+      [
+        "Ocurre en todas las células de forma continua",
+        "Usa vesículas COPI",
+        "Los gránulos se acumulan y se fusionan ante una señal, como el aumento de Ca2+",
+        "No requiere SNARE"
+      ],
+      2,
+      "Es propia de células especializadas: la señal (por ejemplo Ca2+) dispara la fusión."
+    ],
+    [
+      "El receptor de LDL se concentra en fosas de clatrina gracias a:",
+      [
+        "La señal KDEL unida a COPI",
+        "La señal NPXY reconocida por AP2",
+        "La manosa-6-fosfato",
+        "Su anclaje GPI"
+      ],
+      1,
+      "AP2 reconoce la señal NPXY de su cola citoplasmática. Si falla, hay hipercolesterolemia familiar."
+    ],
+    [
+      "Durante la maduración del endosoma temprano a tardío:",
+      [
+        "Aumenta el pH y Rab7 se reemplaza por Rab5",
+        "Baja el pH, aumentan las hidrolasas y Rab5 se reemplaza por Rab7",
+        "Se pierden las vesículas intraluminales",
+        "Se vuelve reversible"
+      ],
+      1,
+      "Es unidireccional: se acidifica, gana hidrolasas, cambia Rab5 por Rab7 y forma vesículas intraluminales."
+    ],
+    [
+      "Los exosomas se originan en:",
+      [
+        "La red trans Golgi",
+        "Las vesículas intraluminales de los cuerpos multivesiculares",
+        "Las cavéolas",
+        "Los peroxisomas"
+      ],
+      1,
+      "Cuando el cuerpo multivesicular se fusiona con la membrana plasmática, libera sus vesículas intraluminales como exosomas."
+    ],
+    [
+      "¿Dónde se corta la proinsulina en insulina y péptido C?",
+      [
+        "En el RE",
+        "En la cisterna cis del Golgi",
+        "En las vesículas secretorias, después de salir de la red trans Golgi",
+        "En el citosol"
+      ],
+      2,
+      "El procesamiento proteolítico ocurre durante la maduración del gránulo secretor."
+    ],
+    [
+      "¿Qué complejo detecta el Ca2+ en la exocitosis sináptica?",
+      [
+        "Sintaxina",
+        "Sinaptotagmina",
+        "NSF",
+        "Clatrina"
+      ],
+      1,
+      "La sinaptotagmina une Ca2+ y dispara la fusión mediada por sinaptobrevina, sintaxina y SNAP25."
+    ]
+  ]
+}

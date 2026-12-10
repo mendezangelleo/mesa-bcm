@@ -1,0 +1,271 @@
+{
+  "id": 11,
+  "tema": "Replicación y reparación",
+  "fuente": "Teóricos 26 y 27 (Dra. Casali) · Lodish cap. 6",
+  "alcance": [
+    "Qué es la replicación, cuándo ocurre (fase S) y por qué importa",
+    "Características: semiconservativa (Meselson y Stahl), sentido 5'→3', replisoma, origen y bidireccionalidad, gasto de energía, fidelidad",
+    "Replisoma: ADN polimerasas α (primasa), ε (conductora) y δ (rezagada); helicasa; abrazadera deslizante PCNA y su cargador; proteínas SSB; RNasa H/FEN1; ligasa; topoisomerasas I y II",
+    "Horquilla de replicación, hebra conductora y rezagada, fragmentos de Okazaki",
+    "Orígenes de replicación: procariota (un ORI, secuencias ricas en AT, proteína iniciadora, hemimetilación GATC y SeqA) y eucariota (muchos ORI, ORC, Cdc6, Cdt1, helicasa MCM cargada en G1 y activada en S; replicación una sola vez por ciclo)",
+    "Telómeros y telomerasa (TERT + molde de ARN); senescencia replicativa",
+    "Mutaciones: espontáneas (despurinación, desaminación) y por agentes (UV, radiación ionizante, genotóxicos)",
+    "Corrección de pruebas 3'→5' exonucleasa",
+    "Reparación por escisión de base, de nucleótido y de apareamiento incorrecto; roturas de doble cadena: unión de extremos no homólogos y recombinación homóloga"
+  ],
+  "podcast": [
+    "Repaso de Replicación y reparación del ADN, teóricos 26 y 27. La replicación es la copia del genoma antes de que la célula se divida, para que cada célula hija reciba una copia completa. En eucariotas ocurre en la fase S de la interfase. Importa para entender enfermedades genéticas, el cáncer y muchas técnicas de biología molecular, como la PCR.",
+    "La cátedra resume la replicación en seis características: es semiconservativa, ocurre en sentido 5 prima a 3 prima, la hace un replisoma, parte de orígenes y avanza en forma bidireccional, gasta energía, y debe ser prácticamente sin errores. Semiconservativa significa que cada molécula hija tiene una hebra vieja, que sirvió de molde, y una nueva. Lo demostraron Meselson y Stahl: cultivaron bacterias con nitrógeno pesado, las pasaron a nitrógeno liviano y separaron el ADN por centrifugación en gradiente de cloruro de cesio. En la primera generación todo el ADN era híbrido, y en la segunda apareció mitad híbrido y mitad liviano.",
+    "Sentido 5 prima a 3 prima: la ADN polimerasa solo agrega nucleótidos al extremo 3 prima OH de una cadena que ya existe; no puede empezar de cero, necesita un cebador. El nucleótido entrante es un desoxirribonucleósido trifosfato; al formar el enlace fosfodiéster se libera pirofosfato, que las pirofosfatasas hidrolizan, y eso hace la reacción prácticamente irreversible. De ahí sale el gasto de energía.",
+    "El replisoma. En el ser humano hay al menos 17 ADN polimerasas, pero el genoma nuclear lo replican tres. La polimerasa alfa tiene actividad primasa: sintetiza un cebador corto de ARN y lo extiende un poco con ADN. La polimerasa épsilon sintetiza la hebra conductora y la delta la hebra rezagada. Como las dos hebras del molde son antiparalelas y la síntesis solo va de 5 prima a 3 prima, una hebra se copia en forma continua, la conductora, y la otra en fragmentos de Okazaki de 100 a 200 nucleótidos, la rezagada.",
+    "El resto del replisoma. La helicasa, una proteína hexamérica, usa ATP para avanzar sobre una hebra simple y abrir la doble hélice; un defecto en una helicasa causa el síndrome de Bloom. La abrazadera deslizante, PCNA en eucariotas, es un anillo que rodea al ADN y mantiene a la polimerasa unida, lo que aumenta mucho su procesividad; la coloca un cargador de abrazadera que gasta ATP. Las proteínas de unión a ADN de cadena simple estabilizan las hebras abiertas y evitan horquillas. En la hebra rezagada, la RNasa H y la nucleasa FEN1 eliminan los cebadores de ARN, la polimerasa rellena el hueco y la ADN ligasa sella el último enlace fosfodiéster. Finalmente, las topoisomerasas alivian el superenrollamiento que se acumula delante de la horquilla: la tipo I corta una hebra, la tipo II corta las dos. Detrás de la horquilla, chaperonas de histonas como CAF1 y Asf1 vuelven a armar los nucleosomas.",
+    "Orígenes de replicación. En procariotas, como E. coli, hay un solo origen en un cromosoma de unos 4 millones de pares de bases. Tiene secuencias ricas en adenina y timina, que se abren fácil, y sitios de unión para la proteína iniciadora, que con ATP abre el ADN y recluta a la helicasa. Para no reiniciar enseguida, el origen recién replicado queda hemimetilado en sus secuencias GATC: la proteína SeqA lo secuestra durante un período refractario hasta que la metilasa Dam termina de metilarlo.",
+    "En eucariotas el genoma es mucho más grande, unos 150 millones de pares de bases por cromosoma, así que hay muchos orígenes, de 20 a 80 por cromosoma, que forman unidades de replicación. Cada origen avanza en dos direcciones, generando una burbuja con dos horquillas. El mecanismo que asegura que el ADN se replique una sola vez por ciclo es muy preguntado. En G1, cuando la actividad de las Cdk es baja, el complejo de reconocimiento del origen, ORC, junto con Cdc6 y Cdt1, carga la helicasa MCM en estado inactivo: se forma el complejo prerreplicativo, el origen queda licenciado. En la fase S, las Cdk de fase S y otra quinasa activan la helicasa y empieza la replicación; al mismo tiempo fosforilan a Cdc6, ORC y Cdt1, que se degradan o inactivan, y la geminina inhibe a Cdt1. Mientras la actividad Cdk siga alta, en S, G2 y M, no se pueden armar nuevos complejos prerreplicativos. Recién al terminar la mitosis cae la actividad Cdk y se puede licenciar de nuevo.",
+    "Los telómeros. En el extremo de un cromosoma lineal, la hebra rezagada no puede completarse porque no queda lugar para un último cebador, así que en cada ciclo el cromosoma se acortaría. Los telómeros son repeticiones en tándem de TTAGGG que protegen esos extremos. La telomerasa es una ribonucleoproteína con actividad de retrotranscriptasa, TERT, que lleva su propio molde de ARN y alarga el extremo 3 prima. Las células somáticas tienen poca telomerasa, sus telómeros se acortan y al llegar a un límite entran en senescencia replicativa. Las células madre y la mayoría de las células tumorales la expresan.",
+    "Ahora la reparación. El ADN sufre entre 10 mil y un millón de lesiones por día. Algunas son espontáneas: la despurinación, que pierde una base púrica, y la desaminación, que convierte citosina en uracilo. Otras vienen de agentes externos: la luz ultravioleta forma dímeros de timina, la radiación ionizante rompe las dos hebras, y los agentes genotóxicos forman aductos.",
+    "Primera línea, durante la replicación: la corrección de pruebas. Las polimerasas replicativas tienen actividad exonucleasa 3 prima a 5 prima: si incorporan un nucleótido mal apareado, retroceden, lo eliminan y siguen. Ojo con no confundirla con la exonucleasa 5 prima a 3 prima, que en bacterias tiene la polimerasa I y sirve para quitar los cebadores de ARN.",
+    "Después, en cualquier momento del ciclo, actúan los sistemas de reparación por escisión, que usan la hebra intacta como molde. La reparación por escisión de base corrige bases dañadas pequeñas, como un uracilo por desaminación: una ADN glicosilasa quita la base, una endonucleasa AP corta en el sitio vacío, la polimerasa rellena y la ligasa sella. La reparación por escisión de nucleótido corrige lesiones voluminosas que distorsionan la hélice, como los dímeros de timina: se recorta un fragmento de unos 30 nucleótidos y se resintetiza; su falla causa xeroderma pigmentoso. La reparación de apareamientos incorrectos corrige errores que escaparon a la corrección de pruebas, inserciones y deleciones pequeñas: reconoce la hebra nueva, elimina un tramo y la vuelve a copiar; su falla se asocia a cáncer de colon hereditario.",
+    "Las roturas de doble cadena son las más peligrosas, por radiación o por una horquilla de replicación colapsada. Hay dos vías. La unión de extremos no homólogos procesa y pega directamente los extremos rotos; funciona en cualquier fase, pero es propensa a errores porque se pueden perder nucleótidos. La recombinación homóloga usa como molde la cromátide hermana, por eso actúa en S y G2; es precisa. Esa misma maquinaria de recombinación, en la meiosis, genera variabilidad genética. Si el daño no puede repararse, los puntos de control del ciclo detienen la célula y, si persiste, p53 induce la apoptosis.",
+    "Resumen para la mesa: definí replicación y sus seis características; nombrá cada componente del replisoma con su función, incluyendo las tres polimerasas; explicá hebra conductora, rezagada y Okazaki; contá cómo se asegura una sola replicación por ciclo con ORC, Cdc6, Cdt1, MCM y las Cdk; explicá la telomerasa; y para reparación, la corrección de pruebas, los tres sistemas de escisión y las dos vías para roturas de doble cadena."
+  ],
+  "tarjetas": [
+    [
+      "¿Cuándo se replica el ADN en eucariotas?",
+      "En la fase S de la interfase."
+    ],
+    [
+      "Seis características de la replicación",
+      "Semiconservativa, 5'→3', replisoma, orígenes bidireccionales, gasta energía, alta fidelidad."
+    ],
+    [
+      "¿Qué demostró Meselson y Stahl?",
+      "Que la replicación es semiconservativa (ADN híbrido 15N-14N en la 1ª generación; híbrido + liviano en la 2ª)."
+    ],
+    [
+      "¿Por qué la polimerasa necesita un cebador?",
+      "Solo agrega nucleótidos a un extremo 3'-OH preexistente."
+    ],
+    [
+      "¿De dónde sale la energía de la polimerización?",
+      "De los dNTP: se libera pirofosfato, que se hidroliza y hace la reacción irreversible."
+    ],
+    [
+      "Polimerasas α, ε y δ",
+      "α: primasa + inicio del cebador. ε: hebra conductora. δ: hebra rezagada."
+    ],
+    [
+      "Hebra conductora vs rezagada",
+      "Conductora: síntesis continua. Rezagada: discontinua, en fragmentos de Okazaki (100-200 nt)."
+    ],
+    [
+      "Función de la helicasa",
+      "Hexámero que usa ATP para abrir la doble hélice; su defecto causa síndrome de Bloom."
+    ],
+    [
+      "¿Qué es PCNA?",
+      "La abrazadera deslizante eucariota: anillo que mantiene a la polimerasa unida (procesividad); la carga un cargador con ATP."
+    ],
+    [
+      "Función de las proteínas SSB",
+      "Unen y estabilizan el ADN de cadena simple en la horquilla."
+    ],
+    [
+      "¿Cómo se completa la hebra rezagada?",
+      "RNasa H/FEN1 quitan el ARN cebador, la polimerasa rellena y la ligasa sella."
+    ],
+    [
+      "Topoisomerasas I y II",
+      "Alivian el superenrollamiento: la I corta una hebra, la II corta las dos."
+    ],
+    [
+      "Origen procariota",
+      "Uno solo, rico en AT, con sitios para la proteína iniciadora; GATC hemimetilado secuestrado por SeqA (período refractario)."
+    ],
+    [
+      "Origen eucariota",
+      "Muchos (20-80 por cromosoma), bidireccionales; los reconoce el complejo ORC."
+    ],
+    [
+      "¿Qué es el complejo prerreplicativo?",
+      "ORC + Cdc6 + Cdt1 cargan la helicasa MCM inactiva en G1 (licenciamiento)."
+    ],
+    [
+      "¿Cómo se replica una sola vez por ciclo?",
+      "Licenciamiento solo en G1 (Cdk baja); en S las Cdk activan MCM y bloquean Cdc6/Cdt1 (más geminina) hasta el fin de la mitosis."
+    ],
+    [
+      "¿Por qué se acortan los cromosomas lineales?",
+      "La hebra rezagada no puede completarse en el extremo: falta lugar para el último cebador."
+    ],
+    [
+      "¿Qué es la telomerasa?",
+      "Ribonucleoproteína: retrotranscriptasa (TERT) con molde de ARN que alarga los telómeros (TTAGGG)."
+    ],
+    [
+      "Senescencia replicativa",
+      "Detención permanente cuando los telómeros llegan a una longitud crítica."
+    ],
+    [
+      "Lesiones espontáneas del ADN",
+      "Despurinación (pérdida de purina) y desaminación (C→U)."
+    ],
+    [
+      "Corrección de pruebas",
+      "Actividad exonucleasa 3'→5' de la polimerasa: elimina el nucleótido mal incorporado."
+    ],
+    [
+      "Reparación por escisión de base",
+      "Glicosilasa quita la base, endonucleasa AP corta, polimerasa rellena, ligasa sella."
+    ],
+    [
+      "Reparación por escisión de nucleótido",
+      "Recorta un fragmento con lesión voluminosa (dímeros de timina por UV); falla: xeroderma pigmentoso."
+    ],
+    [
+      "Reparación de apareamientos incorrectos",
+      "Corrige errores que escaparon a la corrección de pruebas, reconociendo la hebra nueva."
+    ],
+    [
+      "Unión de extremos no homólogos",
+      "Pega directamente los extremos de una rotura doble; en cualquier fase, propensa a errores."
+    ],
+    [
+      "Recombinación homóloga",
+      "Repara roturas dobles usando la cromátide hermana como molde; en S y G2, precisa."
+    ]
+  ],
+  "quiz": [
+    [
+      "En la segunda generación del experimento de Meselson y Stahl se observa:",
+      [
+        "Solo ADN pesado",
+        "Solo ADN híbrido",
+        "Mitad híbrido y mitad liviano",
+        "Mitad pesado y mitad liviano"
+      ],
+      2,
+      "Cada hebra vieja queda en una molécula distinta: replicación semiconservativa."
+    ],
+    [
+      "¿Qué polimerasa tiene actividad primasa?",
+      [
+        "δ",
+        "ε",
+        "α",
+        "γ"
+      ],
+      2,
+      "Sintetiza el cebador de ARN/ADN; ε y δ extienden las hebras."
+    ],
+    [
+      "Los fragmentos de Okazaki se forman en:",
+      [
+        "La hebra conductora",
+        "La hebra rezagada",
+        "Ambas hebras",
+        "Los telómeros solamente"
+      ],
+      1,
+      "Porque esa hebra se sintetiza en sentido opuesto al avance de la horquilla."
+    ],
+    [
+      "La procesividad de la polimerasa depende principalmente de:",
+      [
+        "La helicasa",
+        "La abrazadera deslizante PCNA",
+        "La primasa",
+        "La ligasa"
+      ],
+      1,
+      "PCNA mantiene a la polimerasa unida al molde."
+    ],
+    [
+      "¿Qué enzima sella el último enlace fosfodiéster entre fragmentos?",
+      [
+        "Topoisomerasa",
+        "ADN ligasa",
+        "Primasa",
+        "Helicasa"
+      ],
+      1,
+      "La RNasa H/FEN1 quita el cebador y la polimerasa rellena antes."
+    ],
+    [
+      "El complejo prerreplicativo se forma en:",
+      [
+        "G1",
+        "S",
+        "G2",
+        "M"
+      ],
+      0,
+      "Con actividad Cdk baja; en S se activa y no puede volver a formarse."
+    ],
+    [
+      "La geminina impide la rereplicación al inhibir a:",
+      [
+        "ORC",
+        "Cdt1",
+        "La helicasa MCM activa",
+        "La polimerasa δ"
+      ],
+      1,
+      "Así no se carga nueva helicasa durante S, G2 y M."
+    ],
+    [
+      "La telomerasa es:",
+      [
+        "Una ADN polimerasa dependiente de ADN",
+        "Una retrotranscriptasa con molde de ARN propio",
+        "Una helicasa",
+        "Una nucleasa"
+      ],
+      1,
+      "Alarga el extremo 3' con repeticiones TTAGGG."
+    ],
+    [
+      "La corrección de pruebas de la polimerasa se debe a su actividad:",
+      [
+        "Exonucleasa 5'→3'",
+        "Exonucleasa 3'→5'",
+        "Endonucleasa AP",
+        "Glicosilasa"
+      ],
+      1,
+      "La 5'→3' (polimerasa I bacteriana) quita cebadores."
+    ],
+    [
+      "Los dímeros de timina por UV se reparan por:",
+      [
+        "Escisión de base",
+        "Escisión de nucleótido",
+        "Unión de extremos no homólogos",
+        "Corrección de pruebas"
+      ],
+      1,
+      "Son lesiones voluminosas; su falla da xeroderma pigmentoso."
+    ],
+    [
+      "Un uracilo por desaminación de citosina se repara por:",
+      [
+        "Escisión de base",
+        "Recombinación homóloga",
+        "Escisión de nucleótido",
+        "Telomerasa"
+      ],
+      0,
+      "Una glicosilasa reconoce y quita el uracilo."
+    ],
+    [
+      "La recombinación homóloga es precisa porque:",
+      [
+        "Pega directamente los extremos",
+        "Usa la cromátide hermana como molde",
+        "Ocurre en G1",
+        "No requiere enzimas"
+      ],
+      1,
+      "Por eso actúa en S y G2, cuando existe la cromátide hermana."
+    ]
+  ]
+}
