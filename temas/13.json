@@ -1,33 +1,33 @@
 {
   "id": 13,
   "tema": "Uniones y matriz",
-  "fuente": "Teóricos 24 y 25 (Prof. Casali) · Lodish cap. 20",
+  "fuente": "Teóricos 24 y 25 (Prof. Casali) · verificado con Lodish 7.ª ed., cap. 20 (pp. 926–967), cap. 21 (polaridad epitelial, pp. 1001–1002) y cap. 18 (plaquinas, p. 865)",
   "alcance": [
     "Organización de los tejidos: en epitelios el estrés lo transmite el citoesqueleto anclado a uniones; en conectivo lo soporta la matriz",
-    "Matriz extracelular: funciones; colágenos (fibrilares I, II, III y de red tipo IV; síntesis con vitamina C; enfermedades), GAG y proteoglucanos (ácido hialurónico, agrecano, decorina), elastina, proteínas multiadhesivas (fibronectina, laminina)",
-    "Lámina basal: colágeno IV, laminina, nidógeno/entactina, perlecano; funciones",
-    "Remodelado de la matriz: metaloproteasas",
+    "Matriz extracelular: funciones; colágenos (fibrilares I, II, III y de red tipo IV; síntesis con vitamina C; enfermedades: osteogénesis imperfecta; Ehlers-Danlos dado en el teórico, no está en el Lodish), GAG y proteoglucanos (ácido hialurónico, agrecán; decorina dada en el teórico, no está en el Lodish), elastina, proteínas multiadhesivas (fibronectina, laminina)",
+    "Lámina basal (60-120 nm): colágeno IV, laminina, nidógeno/entactina, perlecano; funciones",
+    "Remodelado de la matriz: metaloproteasas de matriz dependientes de cinc (MMP: colagenasas, gelatinasas, elastasas, agrecanasas)",
     "Moléculas de adhesión: interacciones homofílicas y heterofílicas; polaridad epitelial (dominios apical y basolateral; complejos Par, Crumbs, Scribble)",
     "Uniones de anclaje célula-célula: adherentes (cadherinas clásicas, Ca2+, cateninas, actina; transición epitelio-mesénquima) y desmosomas (cadherinas desmosómicas, filamentos intermedios; pénfigo)",
-    "Uniones de anclaje célula-matriz: integrinas (heterodímeros α/β, activación de afuera hacia adentro y de adentro hacia afuera, talina, FAK), adhesiones focales (actina) y hemidesmosomas (α6β4, filamentos intermedios)",
+    "Uniones de anclaje célula-matriz: integrinas (heterodímeros α/β, conformación curva inactiva y extendida activa, activación de afuera hacia adentro y de adentro hacia afuera, talina y kindlinas, FAK), adhesiones focales (actina) y hemidesmosomas (α6β4, plaquinas, filamentos intermedios)",
     "Uniones estrechas: claudinas, ocludina, JAM, tricelulina, ZO; barrera y cerco; transporte paracelular vs transcelular",
-    "Uniones gap: conexinas, conexones, paso de moléculas < 1 kDa, regulación",
-    "Selectinas y CAM de la superfamilia Ig; extravasación de leucocitos; nanotubos"
+    "Uniones gap (en el Lodish, uniones de hendidura): conexinas, conexones, paso de moléculas < 1200 Da, regulación",
+    "Selectinas y CAM de la superfamilia Ig; extravasación de leucocitos; nanotubos (dados en el teórico; no están en el Lodish)"
   ],
   "podcast": [
     "Repaso de Matriz extracelular y uniones celulares, teóricos 24 y 25. La idea de entrada: en el tejido conectivo el estrés mecánico lo soporta la matriz extracelular, mientras que en el epitelio lo transmite el citoesqueleto de célula a célula a través de las uniones. Por eso vamos a ver primero la matriz y después las uniones.",
     "La matriz extracelular es una red de proteínas y polisacáridos secretados por las células, sobre todo por fibroblastos en el conectivo. Cumple muchas funciones: sostiene y da arquitectura al tejido, define sus propiedades mecánicas, regula polaridad, supervivencia, proliferación y diferenciación, facilita o frena la migración, funciona como reservorio de factores de crecimiento y activa receptores de superficie.",
-    "Sus componentes. Los colágenos son la proteína más abundante: tres cadenas alfa en triple hélice, con repeticiones de glicina, prolina e hidroxiprolina. Su síntesis requiere vitamina C para hidroxilar prolinas y lisinas; sin ella no se estabiliza la triple hélice. Los fibrilares, tipos I, II y III, forman fibrillas con un patrón de bandas de 67 nanómetros y resisten la tensión; su orientación depende de las fuerzas de tracción de las células. Mutaciones del colágeno causan osteogénesis imperfecta o el síndrome de Ehlers-Danlos. El colágeno tipo IV, en cambio, forma redes en la lámina basal.",
-    "Los glucosaminoglucanos son polisacáridos largos, no ramificados, de disacáridos repetidos y muy cargados negativamente. Retienen cationes y mucha agua, forman un gel y resisten la compresión. El ácido hialurónico es el más grande, no está unido a proteínas y actúa como relleno; además favorece la migración celular. Los demás, como condroitín, dermatán, queratán y heparán sulfato, se unen covalentemente a una proteína central formando proteoglucanos, como el agrecano del cartílago o la decorina. La elastina forma las fibras elásticas de vasos, piel y pulmón, que se estiran y vuelven a su forma, organizadas sobre microfibrillas de fibrilina. Y las proteínas multiadhesivas, como fibronectina y laminina, tienen varios dominios que unen otros componentes de la matriz y receptores celulares, sobre todo integrinas.",
-    "La lámina basal es una lámina fina y resistente de matriz especializada, que está debajo de los epitelios y rodea a células musculares y adiposas. Separa el epitelio del conectivo y los conecta mecánicamente, funciona como filtro selectivo y orienta la polaridad celular. Sus componentes son colágeno tipo IV, laminina, nidógeno o entactina, que hace de puente entre las redes de laminina y colágeno, y el proteoglucano perlecano. La matriz se remodela permanentemente: la degradan metaloproteasas, como colagenasas y gelatinasas, cuya actividad se controla localmente, algo importante en reparación, desarrollo y también en la invasión tumoral.",
-    "Pasamos a las uniones. Las células se adhieren mediante moléculas de adhesión celular. La unión puede ser homofílica, entre moléculas iguales, o heterofílica, entre moléculas distintas. Los epitelios están polarizados, con un dominio apical y uno basolateral, y las uniones se clasifican en tres grupos: de anclaje, que pueden ser célula-célula o célula-matriz; oclusivas, que son las uniones estrechas; y formadoras de canales, las uniones gap.",
-    "Uniones adherentes. Usan cadherinas clásicas, como la E-cadherina, que dependen de calcio y se unen de forma homofílica. Cada unión individual es débil, pero muchas juntas forman un efecto velcro. Por dentro, la cola de la cadherina se une a cateninas, entre ellas beta catenina, que la conectan con filamentos de actina. En los epitelios forman el cinturón de adhesión, que permite cambios de forma en la morfogénesis. La pérdida de E-cadherina es parte de la transición epitelio-mesénquima, que ocurre en el desarrollo, en la fibrosis y en la invasión del cáncer.",
-    "Desmosomas. Usan cadherinas no clásicas, las desmogleínas y desmocolinas, unidas por proteínas de placa como placoglobina y desmoplaquina a filamentos intermedios, sobre todo queratinas. Forman una red que atraviesa todo el tejido y da resistencia a la tracción. En el pénfigo vulgar, una enfermedad autoinmune, anticuerpos contra la desmogleína destruyen los desmosomas de la epidermis y aparecen ampollas.",
-    "Uniones célula-matriz e integrinas. Las integrinas son heterodímeros transmembrana de una subunidad alfa y una beta; hay 24 combinaciones, así que existe gran diversidad. Tienen baja afinidad por sus ligandos, como fibronectina, laminina o colágeno, y funcionan por muchas uniones simultáneas. Además de adherir, señalizan. Pueden estar inactivas, parcialmente activas o totalmente activas. La activación de afuera hacia adentro ocurre cuando une su ligando: cambia de conformación, se separan las colas citosólicas y se une la talina, que la conecta con la actina. La activación de adentro hacia afuera ocurre cuando la talina se une primero desde el citosol, separa las subunidades y la integrina aumenta su afinidad por el ligando, como pasa en las plaquetas.",
-    "Hay dos uniones célula-matriz. Las adhesiones focales unen integrinas a la fibronectina y, por dentro, a filamentos de actina mediante talina, vinculina, paxilina y alfa actinina; allí se activa la quinasa de adhesión focal, FAK, que regula supervivencia, división, migración y expresión génica. Esto explica la dependencia de anclaje: muchas células necesitan estar adheridas para sobrevivir. Los hemidesmosomas, en cambio, usan la integrina alfa 6 beta 4 unida a la laminina de la lámina basal y, por dentro, a filamentos intermedios mediante plectina.",
-    "Uniones estrechas, u oclusivas. Están en el borde apical del dominio lateral y sellan el espacio entre las células. Sus proteínas son las claudinas y la ocludina, de cuatro hélices transmembrana, las JAM, de la superfamilia de las inmunoglobulinas, y la tricelulina en los puntos donde se encuentran tres células. Por dentro se anclan a proteínas ZO, con dominios PDZ, que las conectan con la actina. Cumplen dos funciones: barrera, porque controlan el paso paracelular, y las claudinas pueden formar poros selectivos para ciertos iones; y cerco, porque impiden que las proteínas y lípidos de membrana pasen del dominio apical al basolateral, manteniendo la polaridad. Así se diferencia el transporte paracelular, entre las células, del transcelular, a través de ellas por transportadores. La polaridad se establece además con los complejos Par, Crumbs y Scribble.",
-    "Uniones gap o comunicantes. Cada conexina tiene cuatro hélices transmembrana; seis conexinas forman un conexón, o hemicanal, y dos conexones de células vecinas se alinean y forman un canal acuoso que conecta ambos citoplasmas. Dejan pasar iones y moléculas pequeñas, de menos de unos 1000 daltons, como segundos mensajeros y nutrientes, por lo que acoplan eléctrica y metabólicamente a las células, por ejemplo en el corazón. Su apertura se regula por fosforilación, pH, calcio y voltaje. Existen además los nanotubos tunelizantes, prolongaciones con actina que conectan citosoles a distancia.",
-    "Otras moléculas de adhesión. Las selectinas dependen de calcio y tienen un dominio de lectina que reconoce oligosacáridos: L-selectina en leucocitos, E-selectina en endotelio y P-selectina en plaquetas y endotelio. Las CAM de la superfamilia de inmunoglobulinas no dependen de calcio: ICAM y VCAM en el endotelio, que se unen a integrinas del leucocito, y N-CAM en neuronas. Juntas orquestan la extravasación de leucocitos: rodamiento por selectinas, activación de integrinas, adhesión firme a ICAM y migración hacia el tejido.",
+    "Sus componentes. El colágeno es la proteína fibrosa más abundante del tejido conectivo, y lo secretan sobre todo los fibroblastos: tres cadenas alfa en triple hélice, con repeticiones de glicina, prolina e hidroxiprolina. Su síntesis requiere vitamina C, cofactor de las hidroxilasas que agregan grupos hidroxilo a prolinas y lisinas; sin ella, como en el escorbuto, las cadenas no se hidroxilan lo suficiente y el procolágeno no forma una triple hélice estable a la temperatura del cuerpo. Los fibrilares, tipos I, II y III, forman fibrillas en las que las moléculas se escalonan cada 67 nanómetros, lo que da el patrón de bandas, y resisten el estiramiento; en el teórico se agregó que su orientación depende de las fuerzas de tracción de las células, algo que el Lodish no plantea así. Mutaciones del colágeno tipo uno causan osteogénesis imperfecta, la enfermedad de los huesos quebradizos: como cada tercer aminoácido debe ser glicina, cambiar una glicina desarma la triple hélice. En el teórico se nombró también el síndrome de Ehlers-Danlos, que no se desarrolla en el texto del Lodish. El colágeno tipo IV, en cambio, forma redes en la lámina basal.",
+    "Los glucosaminoglucanos son polisacáridos largos, no ramificados, de disacáridos repetidos y muy cargados negativamente. Retienen cationes y mucha agua, forman un gel y resisten la compresión. El ácido hialurónico, o hialuronano, es enorme, no está sulfatado y no se une covalentemente a una proteína: lo fabrica una enzima de la membrana plasmática y sale directo al espacio extracelular. Forma un gel hidratado, resiste la compresión y facilita la migración celular. Los demás, como condroitín, dermatán, queratán y heparán sulfato, se unen covalentemente a una proteína central formando proteoglucanos. En el cartílago, muchas moléculas del proteoglucano agrecán se unen, sin enlace covalente, a una molécula central de hialuronano y forman agregados gigantes. En el teórico se nombró también la decorina, que no está en el Lodish. La elastina forma el centro de las fibras elásticas, por ejemplo de piel y pulmón, que se estiran y vuelven a su forma; ese centro está rodeado por microfibrillas de fibrilina. Mutaciones de la fibrilina uno causan el síndrome de Marfan. Y las proteínas multiadhesivas, como fibronectina y laminina, tienen varios dominios que unen otros componentes de la matriz y receptores celulares, sobre todo integrinas.",
+    "La lámina basal es una malla fina de matriz especializada, de 60 a 120 nanómetros de espesor, que está debajo de los epitelios y rodea a células musculares y adiposas. Separa el epitelio del conectivo y los conecta mecánicamente, funciona como filtro selectivo, como en el riñón, forma parte de la barrera hematoencefálica, guía a las neuronas que migran en el desarrollo, interviene en la regeneración y orienta la polaridad celular. Sus componentes son colágeno tipo IV, laminina, nidógeno o entactina, que hace de puente entre las redes de laminina y colágeno, y el proteoglucano perlecano. La matriz se remodela permanentemente: la degradan metaloproteasas de matriz que dependen de cinc, cuyos nombres indican su sustrato, como colagenasas, gelatinasas, elastasas y agrecanasas; muchas se sintetizan como precursoras inactivas y su actividad se controla localmente, algo importante en reparación, desarrollo y también en la invasión tumoral.",
+    "Pasamos a las uniones. Las células se adhieren mediante moléculas de adhesión celular. La unión puede ser homofílica, entre moléculas iguales, o heterofílica, entre moléculas distintas. Los epitelios están polarizados, con un dominio apical y uno basolateral; la polaridad se establece con el complejo Par apical, el complejo Crumbs, inmediatamente apical a él, y el complejo Scribble basolateral. Y las uniones se clasifican en tres grupos: de anclaje, que pueden ser célula-célula o célula-matriz; oclusivas, que son las uniones estrechas; y formadoras de canales, las uniones gap.",
+    "Uniones adherentes. Usan cadherinas clásicas, como la E-cadherina, que dependen de calcio y se unen de forma homofílica. Cada unión individual es débil, pero muchas juntas forman un efecto velcro. Por dentro, la cola de la cadherina se une a la beta catenina, y la alfa catenina la conecta con los filamentos de actina. En los epitelios forman un cinturón, asociado a un anillo de actina y miosina, justo por debajo de las uniones estrechas. Los cambios en las moléculas de adhesión son parte de la transición epitelio-mesénquima, que ocurre en el desarrollo, en la cicatrización de heridas y en la metástasis del cáncer. En el teórico se remarcó la pérdida de E-cadherina en esa transición; el Lodish no lo dice con esas palabras.",
+    "Desmosomas. Usan cadherinas no clásicas, las desmogleínas y desmocolinas, unidas por proteínas de placa como placoglobina y desmoplaquina a filamentos intermedios, sobre todo queratinas. Junto con las uniones adherentes, dan fuerza y rigidez a todo el epitelio. En el pénfigo vulgar, una enfermedad autoinmune, los autoanticuerpos, sobre todo contra la desmogleína, interrumpen la adhesión entre las células epiteliales y aparecen ampollas en la piel y las mucosas.",
+    "Uniones célula-matriz e integrinas. Las integrinas son heterodímeros transmembrana de una subunidad alfa y una beta; se conocen al menos 24, formadas a partir de 18 tipos de subunidad alfa y 8 de beta, así que existe gran diversidad. Tienen baja afinidad por sus ligandos, como fibronectina, laminina o colágeno, y funcionan por muchas uniones simultáneas. Además de adherir, señalizan. El Lodish describe dos conformaciones: una curva, inactiva y de baja afinidad, y una extendida, activa y de alta afinidad, con las colas citosólicas separadas. En el teórico se agregó un estado intermedio, parcialmente activo, que no está en el Lodish. La señalización de afuera hacia adentro ocurre cuando une su ligando: se estabiliza la forma activa, se separan las colas citosólicas y se unen proteínas adaptadoras como la talina, que la conectan con la actina y activan vías de señalización. La de adentro hacia afuera ocurre cuando la talina, junto con las kindlinas, se une primero a la cola citosólica de la cadena beta, separa las colas, extiende la integrina y aumenta su afinidad por el ligando. El ejemplo es la integrina alfa dos b beta tres de las plaquetas, que en reposo no une con fuerza al fibrinógeno y se activa cuando la plaqueta recibe señales durante la formación del coágulo.",
+    "Hay dos uniones célula-matriz. Las adhesiones focales unen integrinas a la fibronectina y, por dentro, a filamentos de actina mediante talina, vinculina, paxilina y alfa actinina; allí se activan quinasas como la quinasa de adhesión focal, FAK, y las de la familia Src, que regulan supervivencia, proliferación, migración y expresión génica. Esto explica la dependencia de anclaje: muchas células necesitan estar adheridas para sobrevivir y proliferar. Los hemidesmosomas, en cambio, usan la integrina alfa 6 beta 4 unida a la laminina de la lámina basal y, por dentro, a filamentos intermedios de queratina mediante proteínas de la familia de las plaquinas, como la plectina.",
+    "Uniones estrechas, u oclusivas. Están en el borde apical del dominio lateral y sellan el espacio entre las células. Sus proteínas son las claudinas y la ocludina, de cuatro hélices transmembrana, las JAM, de la superfamilia de las inmunoglobulinas, y la tricelulina en los puntos donde se encuentran tres células. Por dentro se anclan a proteínas ZO, con dominios PDZ, que las conectan con la actina. Cumplen dos funciones: barrera, porque controlan el paso paracelular, y las claudinas pueden formar poros selectivos para ciertos iones; y cerco, porque impiden que las proteínas y lípidos de membrana pasen del dominio apical al basolateral, manteniendo la polaridad. Así se diferencia el transporte paracelular, entre las células, del transcelular, a través de ellas por transportadores.",
+    "Uniones gap o comunicantes, que el Lodish llama uniones de hendidura. Cada conexina tiene cuatro hélices transmembrana; seis conexinas forman un conexón, o hemicanal, y dos conexones de células vecinas se alinean y forman un canal acuoso que conecta ambos citoplasmas. Dejan pasar libremente iones y moléculas pequeñas, de menos de 1200 daltons, como el AMP cíclico, el IP3 y el calcio, o precursores y metabolitos; las de más de 2000 daltons no pasan. Por eso acoplan eléctrica y metabólicamente a las células, por ejemplo en el corazón. Su permeabilidad se regula por fosforilación de las conexinas, pH intracelular, calcio y voltaje. En el teórico se vieron además los nanotubos tunelizantes, prolongaciones con actina que conectan citosoles a distancia; no están en el Lodish.",
+    "Otras moléculas de adhesión. Las selectinas tienen un dominio de lectina dependiente de calcio que reconoce oligosacáridos; el ligando de las selectinas P y E es el antígeno sialil Lewis x de los leucocitos. La P-selectina está en el endotelio, guardada en vesículas hasta que el endotelio se activa. La ubicación de la L-selectina en leucocitos, de la E-selectina en el endotelio y de la P-selectina en plaquetas se dio en el teórico; el Lodish no la detalla. Las CAM de la superfamilia de inmunoglobulinas no dependen de calcio: ICAM y VCAM en el endotelio, que se unen a integrinas del leucocito, y N-CAM en neuronas. Juntas orquestan la extravasación de leucocitos: rodamiento por selectinas, activación de integrinas por quimioquinas y el factor activador de plaquetas, adhesión firme de la integrina alfa L beta 2 a ICAM y migración entre las células endoteliales hacia el tejido.",
     "Resumen para la mesa: nombrá los componentes de la matriz y de la lámina basal con su función, diferenciá uniones adherentes de desmosomas por la cadherina y el filamento al que se unen, hacé lo mismo con adhesiones focales y hemidesmosomas, explicá las dos funciones de las uniones estrechas y cómo están hechas las uniones gap, y contá cómo se activa una integrina en los dos sentidos."
   ],
   "tarjetas": [
@@ -41,11 +41,11 @@
     ],
     [
       "Estructura del colágeno",
-      "Tres cadenas α en triple hélice con repeticiones Gly-X-Y (prolina, hidroxiprolina)."
+      "Tres cadenas α en triple hélice con repeticiones Gly-X-Y (X suele ser prolina e Y hidroxiprolina); cada tercer residuo debe ser glicina."
     ],
     [
       "¿Por qué se necesita vitamina C para el colágeno?",
-      "Para hidroxilar prolinas y lisinas, necesarias para estabilizar la triple hélice."
+      "Es cofactor de las hidroxilasas de prolina y lisina; sin hidroxilación (escorbuto) el procolágeno no forma una triple hélice estable a temperatura corporal."
     ],
     [
       "Colágenos fibrilares vs tipo IV",
@@ -57,7 +57,7 @@
     ],
     [
       "Ácido hialurónico",
-      "GAG enorme, no unido a proteína; rellena espacio y favorece la migración."
+      "GAG enorme, no sulfatado y no unido covalentemente a proteína; forma un gel que resiste la compresión, facilita la migración y es el eje de los agregados de agrecán."
     ],
     [
       "Proteínas multiadhesivas",
@@ -69,11 +69,11 @@
     ],
     [
       "Funciones de la lámina basal",
-      "Separa y une epitelio y conectivo, filtro selectivo, orienta la polaridad, regula supervivencia y diferenciación."
+      "Sostén y separación del epitelio y el conectivo, filtro selectivo (riñón), barrera hematoencefálica, guía de migración y regeneración, orientación de la polaridad."
     ],
     [
       "¿Quién degrada la matriz?",
-      "Metaloproteasas (colagenasas, gelatinasas), con actividad controlada localmente."
+      "Metaloproteasas de matriz dependientes de cinc (MMP: colagenasas, gelatinasas, elastasas, agrecanasas), muchas sintetizadas como precursoras inactivas."
     ],
     [
       "Unión homofílica vs heterofílica",
@@ -81,7 +81,7 @@
     ],
     [
       "Uniones adherentes",
-      "Cadherinas clásicas (Ca2+, homofílicas) unidas por cateninas a actina; forman el cinturón de adhesión."
+      "Cadherinas clásicas (Ca2+, homofílicas) unidas por β-catenina y α-catenina a actina; forman un cinturón bajo las uniones estrechas."
     ],
     [
       "Desmosomas",
@@ -89,23 +89,23 @@
     ],
     [
       "¿Qué es el pénfigo vulgar?",
-      "Enfermedad autoinmune con anticuerpos contra la desmogleína: se destruyen desmosomas y aparecen ampollas."
+      "Enfermedad autoinmune: autoanticuerpos sobre todo contra la desmogleína interrumpen la adhesión entre células epiteliales y aparecen ampollas en piel y mucosas."
     ],
     [
       "Estructura de las integrinas",
-      "Heterodímeros α/β (24 combinaciones), baja afinidad, muchas uniones; adhieren y señalizan."
+      "Heterodímeros α/β (al menos 24, de 18 α y 8 β), baja afinidad, muchas uniones; adhieren y señalizan. Conformación curva inactiva o extendida activa."
     ],
     [
       "Activación de afuera hacia adentro",
-      "El ligando se une, la integrina cambia de forma, se separan las colas y se une talina, que la conecta a la actina."
+      "El ligando se une y estabiliza la forma extendida con las colas separadas; adaptadores como la talina se unen, la conectan a la actina y activan señales."
     ],
     [
       "Activación de adentro hacia afuera",
-      "La talina se une desde el citosol, separa las subunidades y aumenta la afinidad por el ligando (ej.: plaquetas)."
+      "La talina (con kindlinas) se une a la cola β desde el citosol, separa las colas y aumenta la afinidad por el ligando (ej.: αIIbβ3 de plaquetas)."
     ],
     [
       "Adhesiones focales vs hemidesmosomas",
-      "Focales: integrinas + fibronectina + actina (talina, vinculina; FAK). Hemidesmosomas: α6β4 + laminina + filamentos intermedios (plectina)."
+      "Focales: integrinas + fibronectina + actina (talina, vinculina, paxilina; FAK y Src). Hemidesmosomas: α6β4 + laminina + filamentos intermedios (plaquinas, como la plectina)."
     ],
     [
       "¿Qué es la dependencia de anclaje?",
@@ -120,16 +120,16 @@
       "Barrera (controla el paso paracelular) y cerco (mantiene separados los dominios apical y basolateral)."
     ],
     [
-      "Estructura de la unión gap",
-      "Seis conexinas forman un conexón; dos conexones alineados forman un canal entre citoplasmas."
+      "Estructura de la unión gap (de hendidura)",
+      "Conexina de 4 hélices TM; seis conexinas forman un conexón (hemicanal); dos conexones alineados forman un canal entre citoplasmas."
     ],
     [
       "¿Qué pasa por una unión gap?",
-      "Iones y moléculas menores a ~1 kDa: acoplamiento eléctrico y metabólico."
+      "Iones y moléculas menores a 1200 Da (AMPc, IP3, Ca2+); no pasan las mayores de 2000 Da. Acoplamiento eléctrico y metabólico."
     ],
     [
       "Selectinas",
-      "Dependen de Ca2+, reconocen oligosacáridos (lectina): L (leucocitos), E (endotelio), P (plaquetas)."
+      "Dominio de lectina dependiente de Ca2+ que reconoce oligosacáridos (sialil Lewis x). P-selectina en endotelio (Lodish); L en leucocitos, E en endotelio y P en plaquetas: dado en el teórico."
     ],
     [
       "CAM de la superfamilia Ig",
@@ -141,12 +141,12 @@
       "El escorbuto afecta al colágeno porque falta:",
       [
         "Glicina",
-        "Vitamina C para hidroxilar prolinas y lisinas",
+        "Vitamina C, cofactor de las hidroxilasas de prolina y lisina",
         "Calcio",
         "Laminina"
       ],
       1,
-      "Sin hidroxilación la triple hélice no se estabiliza."
+      "Sin hidroxilación el procolágeno no forma una triple hélice estable."
     ],
     [
       "La resistencia a la compresión del cartílago depende sobre todo de:",
@@ -157,7 +157,7 @@
         "Integrinas"
       ],
       1,
-      "El gel hidratado de proteoglucanos como el agrecano resiste la compresión."
+      "El hialuronano y los agregados de agrecán retienen agua y cationes y forman un gel que resiste la compresión."
     ],
     [
       "¿Cuál NO es componente típico de la lámina basal?",
@@ -179,7 +179,7 @@
         "Lámina basal"
       ],
       1,
-      "Mediante cateninas; los desmosomas se anclan a filamentos intermedios."
+      "Mediante β- y α-catenina; los desmosomas se anclan a filamentos intermedios."
     ],
     [
       "En el pénfigo vulgar el blanco de los anticuerpos es:",
@@ -190,7 +190,7 @@
         "Claudina"
       ],
       1,
-      "Se destruyen los desmosomas de la epidermis."
+      "Los autoanticuerpos interrumpen la adhesión entre células epiteliales: ampollas en piel y mucosas."
     ],
     [
       "Los hemidesmosomas usan:",
@@ -201,7 +201,7 @@
         "Conexinas"
       ],
       0,
-      "Las adhesiones focales son las que se unen a fibronectina y actina."
+      "Las adhesiones focales son las que se unen a fibronectina y actina; en el hemidesmosoma el adaptador es una plaquina."
     ],
     [
       "La activación de una integrina de adentro hacia afuera comienza con:",
@@ -212,7 +212,7 @@
         "La degradación de la laminina"
       ],
       1,
-      "La talina separa las colas y aumenta la afinidad por el ligando."
+      "La talina (con kindlinas) separa las colas y extiende la integrina, que aumenta su afinidad por el ligando."
     ],
     [
       "La función de cerco de las uniones estrechas consiste en:",
@@ -245,7 +245,7 @@
         "ARNm"
       ],
       1,
-      "Pasan iones y moléculas pequeñas, menores a ~1 kDa."
+      "Pasan iones y moléculas menores a 1200 Da; el AMPc es uno de los segundos mensajeros que pasan."
     ],
     [
       "Las selectinas reconocen:",
@@ -256,7 +256,7 @@
         "Cadherinas"
       ],
       1,
-      "Tienen un dominio de lectina y dependen de calcio."
+      "Tienen un dominio de lectina dependiente de calcio; el ligando de las selectinas P y E es el sialil Lewis x."
     ],
     [
       "La pérdida de E-cadherina se asocia con:",
@@ -267,7 +267,7 @@
         "Síntesis de colágeno"
       ],
       1,
-      "Las células pierden adhesión y adquieren capacidad migratoria."
+      "Los cambios en las moléculas de adhesión son parte de la transición epitelio-mesénquima (Lodish); la pérdida de E-cadherina en particular se remarcó en el teórico."
     ]
   ]
 }

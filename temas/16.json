@@ -1,39 +1,39 @@
 {
   "id": 16,
   "tema": "Meiosis y fecundación",
-  "fuente": "Teórico 32 (Prof. Damiano) · Lodish cap. 19",
+  "fuente": "Teórico 32 (Prof. Damiano) · verificado con Lodish 7.ª ed., cap. 19 (meiosis, sección 19.8, pp. 913–918; no disyunción, p. 912), cap. 21 (fecundación, pp. 977–980), cap. 20 (hialuronidasa, p. 956) y cap. 4 (estructura de Holliday, p. 157, página en imagen, no se pudo leer). Gametogénesis, capacitación y reproducción asistida: dados en el teórico, no están en el Lodish",
   "alcance": [
     "Reproducción asexual vs sexual; organismos diploides, gametos haploides; variabilidad genética",
     "Meiosis: proceso reduccional, una fase S y dos divisiones; etapas de meiosis I y II",
     "Comparación mitosis-meiosis: biorientación vs coorientación, apareamiento de homólogos, recombinación, cohesión y división de centrómeros",
     "Fuentes de diversidad: distribución independiente de homólogos (2^n gametos) y entrecruzamiento",
-    "Profase I: sinapsis, complejo sinaptonémico, quiasmas, unión de Holliday; función mecánica del entrecruzamiento",
-    "Shugoshina: protección de la cohesión centromérica en anafase I",
-    "Errores: no disyunción y aneuploidía",
-    "Diferencias entre oogénesis y espermatogénesis; estructura del oocito y del espermatozoide",
-    "Fecundación: capacitación, zona pelúcida (ZP1, ZP2, ZP3), reacción acrosómica, fusión, onda de calcio, reacción cortical y bloqueo de la polispermia, pronúcleos",
-    "Técnicas de reproducción asistida: inseminación, FIV e ICSI"
+    "Profase I: sinapsis, complejo sinaptonémico, bivalentes, quiasmas, estructura de Holliday; función mecánica del entrecruzamiento (subetapas como el diploteno: dado en el teórico; no está en el Lodish)",
+    "Cohesinas con Rec8 y shugoshina (Mei-S332/Sgo1)-PP2A: protección de la cohesión centromérica en anafase I; complejo monopolina y coorientación",
+    "Errores: no disyunción, aneuploidía y trisomías (síndrome de Down, trisomía 21)",
+    "Diferencias entre oogénesis y espermatogénesis; estructura del oocito y del espermatozoide (casi todo dado en el teórico; el Lodish solo describe acrosoma, flagelo, zona pelúcida y gránulos corticales)",
+    "Fecundación: capacitación (dado en el teórico; no está en el Lodish), células del cúmulo, zona pelúcida (ZP1, ZP2, ZP3), reacción acrosómica, fusión, flujo de calcio, reacción cortical y bloqueo de la polispermia, fusión de los núcleos",
+    "Técnicas de reproducción asistida: inseminación, FIV e ICSI (dado en el teórico; no está en el Lodish)"
   ],
   "podcast": [
     "Repaso de Meiosis y fecundación, teórico 32. La reproducción asexual es simple y genera descendientes genéticamente idénticos al progenitor. La sexual mezcla los genomas de dos individuos y produce descendientes distintos entre sí y de sus padres. Ocurre en organismos diploides, cuyas células tienen dos juegos de cromosomas, uno de cada progenitor, pero las células que la llevan a cabo son haploides. Para producirlas hace falta un tipo especial de división, la meiosis. La ventaja de la reproducción sexual es la variabilidad genética.",
-    "La meiosis es reduccional: empieza en células diploides de la línea germinal, en ovarios o testículos, y produce células haploides. Hay una sola replicación del ADN, en la fase S premeiótica, seguida de dos divisiones. En la meiosis I se separan los cromosomas homólogos; en la meiosis II se separan las cromátides hermanas, como en una mitosis. Por eso, si preguntan cuál de las dos se parece a la mitosis en su mecanismo, la respuesta es la meiosis II. Cada división tiene profase, metafase, anafase y telofase con citocinesis.",
-    "Las diferencias con la mitosis son clásicas de examen. La mitosis es una sola división que da dos células hijas idénticas a la madre, puede ocurrir en células diploides o haploides, y mantiene el número de cromosomas. La meiosis son dos divisiones que dan cuatro productos con la mitad de cromosomas, solo ocurre en células diploides, y genera variación. En la mitosis los homólogos no se aparean ni recombinan, y los cinetocoros de las cromátides hermanas se biorientan, hacia polos opuestos. En la meiosis I los homólogos se aparean en toda su longitud, formando un bivalente, hay al menos un entrecruzamiento por par, y los cinetocoros de las cromátides hermanas se coorientan, hacia el mismo polo. En la mitosis los centrómeros se dividen en anafase; en la meiosis no se dividen en la anafase I, sino recién en la II.",
+    "La meiosis es reduccional: empieza en células diploides de la línea germinal, en ovarios o testículos, y produce células haploides. Hay una sola replicación del ADN, en la fase S premeiótica, seguida de dos divisiones. En la meiosis I se separan los cromosomas homólogos; en la meiosis II se separan las cromátides hermanas, como en una mitosis. Esto genera células haploides y, además, diversidad: cada gameta recibe una combinación única de alelos, distinta de la de cada padre. Por eso, si preguntan cuál de las dos se parece a la mitosis en su mecanismo, la respuesta es la meiosis II. Cada división tiene profase, metafase, anafase y telofase con citocinesis.",
+    "Las diferencias con la mitosis son clásicas de examen. La mitosis es una sola división que da dos células hijas idénticas a la madre, puede ocurrir en células diploides o haploides, y mantiene el número de cromosomas. La meiosis son dos divisiones que dan cuatro productos con la mitad de cromosomas, solo ocurre en células diploides, y genera variación. En la mitosis los homólogos no se aparean y la recombinación entre cromátides no hermanas es rara, y los cinetocoros de las cromátides hermanas se biorientan, hacia polos opuestos. En la meiosis I los homólogos se aparean en toda su longitud, formando un bivalente, hay al menos un entrecruzamiento por par, y los cinetocoros de las cromátides hermanas se coorientan, hacia el mismo polo, gracias a un complejo del cinetocoro llamado monopolina; en cambio, los cinetocoros de los dos homólogos del bivalente sí quedan biorientados. En la mitosis toda la cohesión se pierde al comienzo de la anafase; en la meiosis, la de los brazos se pierde en la anafase I y la del centrómero recién en la anafase II, y por eso las cromátides hermanas se separan en la II.",
     "Un ejercicio frecuente: dibujar una célula 2n igual a 4 o 2n igual a 6. En metafase de mitosis, cada cromosoma, con sus dos cromátides, se ubica en la placa por separado, con las cromátides apuntando a polos opuestos. En metafase I de meiosis, los homólogos se ubican de a pares, como bivalentes, con un homólogo de cada lado del plano ecuatorial. En metafase II, en cada célula hay solo n cromosomas, cada uno con dos cromátides biorientadas.",
-    "La meiosis genera diversidad de dos maneras. Primero, la distribución independiente de los homólogos maternos y paternos en la meiosis I: con n pares hay 2 a la n combinaciones posibles; si n es 3, hay 8 gametos distintos, y en el ser humano, con 23 pares, son más de 8 millones. Segundo, el entrecruzamiento durante la profase I, que intercambia segmentos de ADN entre cromosomas homólogos y redistribuye los alelos.",
-    "La profase I es larga. Los homólogos se condensan, se aparean y empieza la recombinación. Se arma el complejo sinaptonémico, una estructura proteica que funciona como andamio y mantiene a los homólogos estrechamente unidos: eso es la sinapsis, que puede durar días. Luego, en el diploteno, el complejo se desarma, los cromosomas se condensan más y los homólogos quedan unidos solo en los quiasmas, que son los puntos visibles donde ocurrió el intercambio. A nivel molecular, el intermediario de la recombinación es la unión de Holliday.",
-    "El entrecruzamiento no solo genera variabilidad: también tiene una función mecánica. Los quiasmas mantienen unidos a los homólogos y, cuando el huso tira de ellos, generan la tensión que detecta el punto de control del huso. Si no hay entrecruzamiento, los homólogos se comportan como univalentes sueltos, se alinean mal, se separan al azar y se forman gametos aneuploides.",
-    "¿Por qué en la anafase I las cromátides hermanas siguen juntas? En la anafase I la separasa corta las cohesinas de los brazos, lo que permite separar a los homólogos, pero en el centrómero la shugoshina recluta una fosfatasa que mantiene a las cohesinas desfosforiladas y las protege del corte. Si se inhibe la shugoshina, las cromátides hermanas se separarían antes de tiempo y se producirían errores de segregación en la meiosis II.",
-    "Errores de la meiosis. La aneuploidía es la ganancia o pérdida de uno o más cromosomas. La causa principal es la no disyunción, cuando los homólogos en la anafase I, o las cromátides en la anafase II, no se separan correctamente. La regulación es distinta en ambos sexos. En la mujer, los oocitos inician la meiosis en el ovario fetal y se detienen después del diploteno de la profase I; la meiosis I se completa recién en la ovulación, y la meiosis II solo si hay fecundación. Esa larga detención explica en parte por qué los errores aumentan con la edad materna. En el hombre, la meiosis empieza en la pubertad en los espermatocitos, es continua y un espermatocito la completa en unas tres semanas y media.",
-    "Las gametas. El oocito es grande e inmóvil. Su citoplasma, el vitelo, es rico en nutrientes. Lo rodea una cubierta de matriz extracelular, la zona pelúcida, que lo protege y actúa como barrera específica de especie para los espermatozoides. Debajo de su membrana tiene gránulos corticales, vesículas secretoras que evitan la polispermia. La oogénesis es por etapas, con divisiones asimétricas que dan un solo oocito y cuerpos polares, y se detiene en metafase II hasta la fecundación. El espermatozoide es pequeño y móvil, casi sin orgánulos citoplasmáticos. Su cabeza tiene el núcleo haploide muy compactado con protaminas y la vesícula acrosómica con enzimas hidrolíticas; su cola es un flagelo. La espermatogénesis es continua desde la pubertad, cada espermatocito da cuatro gametos, y las células hijas quedan unidas por puentes citoplasmáticos formando un sincicio.",
-    "La fecundación es la fusión de un espermatozoide y un oocito haploides para formar el cigoto diploide. Antes, el espermatozoide debe capacitarse en el tracto genital femenino: cambian sus glucoproteínas, lípidos y canales iónicos, la membrana se hiperpolariza, aumenta el pH citosólico, se fosforilan tirosinas y se exponen receptores para la zona pelúcida. En el ser humano dura unas 5 a 6 horas y aumenta la motilidad. El espermatozoide atraviesa las células de la granulosa con hialuronidasa y llega a la zona pelúcida, formada por las glucoproteínas ZP2 y ZP3, que forman filamentos, y ZP1, que los entrecruza.",
-    "La ZP3 induce la reacción acrosómica: aumenta el calcio en el espermatozoide y el contenido del acrosoma se libera por exocitosis, lo que le permite atravesar la zona. Luego se fusiona con la membrana del oocito. Esa fusión activa al oocito con un aumento de calcio citosólico que se propaga como una onda, mediado por la vía de la fosfolipasa C y el IP3. El calcio dispara la reacción cortical: los gránulos corticales se exocitan, inactivan la ZP3 para que no se unan más espermatozoides y cortan parcialmente la ZP2, endureciendo la zona. Ese es el bloqueo de la polispermia. El calcio además reinicia el ciclo: el oocito completa la meiosis II y expulsa el segundo cuerpo polar. El núcleo del espermatozoide se descondensa y ambos pronúcleos se combinan en un núcleo diploide.",
-    "La clase cierra con las técnicas de reproducción asistida. El primer nacimiento por fecundación in vitro fue el de Louise Brown, en 1978. Las técnicas de baja complejidad, como la inseminación artificial, depositan los espermatozoides en el tracto femenino. Las de alta complejidad fecundan fuera del cuerpo: la fecundación in vitro, o FIV, pone en contacto oocitos y espermatozoides, y la ICSI inyecta un espermatozoide directamente en el citoplasma del oocito.",
+    "La meiosis genera diversidad de dos maneras. Primero, la distribución independiente de los homólogos maternos y paternos en la meiosis I: con n pares hay 2 a la n combinaciones posibles; si n es 3, hay 8 gametos distintos, y en el ser humano, con 23 pares, son más de 8 millones. El Lodish aclara que la diversidad genética surge principalmente de esta combinación independiente. Segundo, el entrecruzamiento durante la profase I, que intercambia segmentos de ADN entre cromosomas homólogos y redistribuye los alelos.",
+    "La profase I es larga. Los homólogos se aparean y sufren recombinación homóloga; al mismo tiempo se asocian entre sí en un proceso llamado sinapsis, que en la mayoría de los organismos está mediado por una estructura proteica, el complejo sinaptonémico. Los homólogos unidos forman un bivalente, y los quiasmas, los puntos donde ocurrió el entrecruzamiento, se ven al microscopio en la profase y la metafase de la meiosis I. A nivel molecular, el intermediario de la recombinación homóloga es la estructura, o unión, de Holliday. Las subetapas de la profase I, que la sinapsis puede durar días y que en el diploteno el complejo sinaptonémico se desarma y los homólogos quedan unidos solo por los quiasmas, se dieron en el teórico; no están en el Lodish.",
+    "El entrecruzamiento no solo genera variabilidad: también tiene una función mecánica. Dos uniones resisten la tracción del huso hasta la anafase I: el quiasma y las cohesinas de los brazos más allá del quiasma. Así se genera la tensión que usa el mismo mecanismo que en la mitosis para unir bien los cromosomas al huso. Si no hay recombinación, los homólogos se segregan al azar en la meiosis I, sin ir necesariamente a polos opuestos, y se forman gametos aneuploides. Llamarlos univalentes es la terminología del teórico.",
+    "¿Por qué en la anafase I las cromátides hermanas siguen juntas? En la meiosis las cohesinas llevan una subunidad especial, Rec8, que solo puede cortar la separasa y solo si está fosforilada. En la anafase I la separasa corta las cohesinas de los brazos, lo que permite separar a los homólogos, pero en el centrómero la shugoshina, llamada Mei-S332 o Sgo1 en el Lodish, recluta la fosfatasa PP2A, que mantiene a Rec8 desfosforilada y la protege del corte. En la metafase II la shugoshina y la PP2A se van, y en la anafase II la separasa corta la cohesina centromérica. Si se inhibe la shugoshina, las cromátides hermanas se separarían antes de tiempo y se producirían errores de segregación en la meiosis II.",
+    "Errores de la meiosis. La aneuploidía es la ganancia o pérdida de uno o más cromosomas. La causa principal es la no disyunción: según el Lodish, si la anafase empieza antes de que todos los cinetocoros estén bien unidos, las células hijas quedan con cromosomas de más o de menos. Si ocurre en la meiosis que forma un óvulo o un espermatozoide, puede producirse una trisomía; la del cromosoma 21 causa el síndrome de Down, y casi todas las demás son letales. Lo que sigue sobre la regulación en ambos sexos se dio en el teórico; no está en el Lodish. En la mujer, los oocitos inician la meiosis en el ovario fetal y se detienen después del diploteno de la profase I; la meiosis I se completa recién en la ovulación, y la meiosis II solo si hay fecundación. Esa larga detención explica en parte por qué los errores aumentan con la edad materna. En el hombre, la meiosis empieza en la pubertad en los espermatocitos, es continua y un espermatocito la completa en unas tres semanas y media.",
+    "Las gametas. Del Lodish: el oocito está rodeado por una capa de células del cúmulo y por la zona pelúcida, una matriz extracelular gelatinosa formada por tres glucoproteínas, ZP1, ZP2 y ZP3; debajo de su membrana tiene gránulos corticales; y aporta todo el ADN mitocondrial, de herencia materna, y ARN mensajero materno para las primeras etapas del desarrollo. El espermatozoide tiene en la punta el acrosoma, un compartimiento con hidrolasas y proteasas, y su flagelo humano tiene unas 9000 dineínas. El resto de esta descripción se dio en el teórico y no está en el Lodish. El oocito es grande e inmóvil. Su citoplasma, el vitelo, es rico en nutrientes. Lo rodea una cubierta de matriz extracelular, la zona pelúcida, que lo protege y actúa como barrera específica de especie para los espermatozoides. Debajo de su membrana tiene gránulos corticales, vesículas secretoras que evitan la polispermia. La oogénesis es por etapas, con divisiones asimétricas que dan un solo oocito y cuerpos polares, y se detiene en metafase II hasta la fecundación. El espermatozoide es pequeño y móvil, casi sin orgánulos citoplasmáticos. Su cabeza tiene el núcleo haploide muy compactado con protaminas y la vesícula acrosómica con enzimas hidrolíticas; su cola es un flagelo. La espermatogénesis es continua desde la pubertad, cada espermatocito da cuatro gametos, y las células hijas quedan unidas por puentes citoplasmáticos formando un sincicio.",
+    "La fecundación es la fusión de un espermatozoide y un oocito haploides para formar el cigoto diploide. Antes, el espermatozoide debe capacitarse en el tracto genital femenino, algo que se dio en el teórico y no está en el Lodish: cambian sus glucoproteínas, lípidos y canales iónicos, la membrana se hiperpolariza, aumenta el pH citosólico, se fosforilan tirosinas y se exponen receptores para la zona pelúcida. En el ser humano dura unas 5 a 6 horas y aumenta la motilidad. El espermatozoide atraviesa la capa de células del cúmulo y llega a la zona pelúcida, formada por las glucoproteínas ZP1, ZP2 y ZP3. Que el espermatozoide atraviesa el cúmulo con hialuronidasa se dio en el teórico; el Lodish solo dice que la hialuronidasa, al degradar el hialuronano, ayuda a liberar al oocito de las células que lo rodean después de la ovulación. Y que ZP2 y ZP3 forman filamentos y ZP1 los entrecruza también se dio en el teórico; no está en el Lodish.",
+    "La interacción de la ZP3 con una proteína de la superficie del espermatozoide, GalT, dispara la reacción acrosómica: el acrosoma se exocita y sus hidrolasas y proteasas degradan la zona, lo que le permite atravesarla. Luego proteínas de reconocimiento de ambas membranas permiten la fusión. La fusión dispara en el oocito un flujo de calcio que avanza a unos 5 a 10 micrómetros por segundo desde el sitio de entrada del espermatozoide. El calcio dispara la reacción cortical: los gránulos corticales liberan su contenido, y sus enzimas actúan sobre la zona pelúcida para impedir la unión de otros espermatozoides. Ese es el bloqueo de la polispermia. Por último el núcleo del espermatozoide entra al citoplasma y los núcleos de ambas gametas se fusionan en el núcleo diploide del cigoto. Se dieron en el teórico, y no están en el Lodish, estos detalles: la subida de calcio en el espermatozoide durante la reacción acrosómica, la vía de la fosfolipasa C y el IP3, que las enzimas corticales inactivan la ZP3 y cortan la ZP2, y que el calcio hace que el oocito complete la meiosis II y expulse el segundo cuerpo polar.",
+    "La clase cierra con las técnicas de reproducción asistida, que se dieron en el teórico y no están en el Lodish. El primer nacimiento por fecundación in vitro fue el de Louise Brown, en 1978. Las técnicas de baja complejidad, como la inseminación artificial, depositan los espermatozoides en el tracto femenino. Las de alta complejidad fecundan fuera del cuerpo: la fecundación in vitro, o FIV, pone en contacto oocitos y espermatozoides, y la ICSI inyecta un espermatozoide directamente en el citoplasma del oocito.",
     "Resumen para la mesa: definí meiosis y su importancia; compará mitosis y meiosis punto por punto; sabé dibujar una célula 2n en metafase de mitosis, metafase I y metafase II; explicá las dos fuentes de variabilidad, el complejo sinaptonémico y la función de los quiasmas y de la shugoshina; y para fecundación, la capacitación, la reacción acrosómica, la onda de calcio, la reacción cortical y el bloqueo de la polispermia."
   ],
   "tarjetas": [
     [
       "¿Qué ventaja da la reproducción sexual?",
-      "Variabilidad genética entre los descendientes."
+      "Variabilidad genética: cada gameta recibe una combinación única de alelos (combinación independiente y recombinación)."
     ],
     [
       "¿Qué es la meiosis?",
@@ -49,15 +49,15 @@
     ],
     [
       "Biorientación vs coorientación",
-      "Mitosis y meiosis II: cromátides hermanas hacia polos opuestos. Meiosis I: hacia el mismo polo (coorientación)."
+      "Mitosis y meiosis II: cromátides hermanas hacia polos opuestos. Meiosis I: hermanas hacia el mismo polo (coorientación, complejo monopolina); los dos homólogos, biorientados."
     ],
     [
-      "¿Cuándo se dividen los centrómeros?",
-      "En mitosis, en anafase. En meiosis, no en anafase I sino en anafase II."
+      "¿Cuándo se pierde la cohesión centromérica?",
+      "En mitosis, en la anafase. En meiosis, la de los brazos en la anafase I y la del centrómero recién en la anafase II."
     ],
     [
       "Fuentes de diversidad en la meiosis",
-      "Distribución independiente de los homólogos (2^n combinaciones) y entrecruzamiento."
+      "Distribución independiente de los homólogos (2^n combinaciones; según el Lodish, la fuente principal) y entrecruzamiento."
     ],
     [
       "¿Cuántos gametos distintos por distribución independiente si n = 3?",
@@ -65,75 +65,75 @@
     ],
     [
       "¿Qué es el complejo sinaptonémico?",
-      "Andamio proteico que mantiene a los homólogos estrechamente unidos (sinapsis) en la profase I."
+      "Estructura proteica que media la sinapsis (asociación estrecha de los homólogos) durante la profase I."
     ],
     [
       "¿Qué es un quiasma?",
-      "Punto visible donde ocurrió un entrecruzamiento entre cromátides no hermanas de homólogos."
+      "Sitio visible (profase y metafase I) donde hubo entrecruzamiento entre cromátides no hermanas de homólogos; mantiene unido al bivalente."
     ],
     [
-      "Unión de Holliday",
-      "Intermediario molecular de la recombinación homóloga donde dos dobles hélices intercambian hebras."
+      "Estructura (unión) de Holliday",
+      "Intermediario de la recombinación homóloga en el que dos dobles hélices intercambian hebras (Lodish cap. 4)."
     ],
     [
       "Función mecánica del entrecruzamiento",
-      "Los quiasmas mantienen unidos a los homólogos y generan la tensión que detecta el punto de control del huso."
+      "El quiasma y las cohesinas distales a él mantienen unidos a los homólogos y permiten la tensión en la metafase I."
     ],
     [
       "¿Qué pasa si no hay entrecruzamiento?",
-      "Homólogos sueltos (univalentes), mala alineación, no disyunción y gametos aneuploides."
+      "Los homólogos se segregan al azar en la meiosis I: gametos aneuploides. ('Univalentes' es término del teórico.)"
     ],
     [
       "Función de la shugoshina en meiosis",
-      "Recluta una fosfatasa que protege las cohesinas centroméricas en anafase I."
+      "Recluta PP2A, que mantiene desfosforilada a Rec8 en el centrómero y la protege de la separasa en la anafase I."
     ],
     [
       "¿Qué es la aneuploidía?",
-      "Ganancia o pérdida de uno o más cromosomas; causa principal: no disyunción."
+      "Ganancia o pérdida de uno o más cromosomas; causa principal: no disyunción (ej.: trisomía 21, síndrome de Down)."
     ],
     [
       "Meiosis en el oocito",
-      "Empieza en el ovario fetal, se detiene tras el diploteno de profase I; completa la I en la ovulación y la II solo si hay fecundación."
+      "Empieza en el ovario fetal, se detiene tras el diploteno de profase I; completa la I en la ovulación y la II solo si hay fecundación (dado en el teórico; no está en el Lodish)."
     ],
     [
       "Meiosis en el hombre",
-      "Empieza en la pubertad, es continua, sin detenciones; ~24 días por espermatocito."
+      "Empieza en la pubertad, es continua, sin detenciones; ~24 días por espermatocito (dado en el teórico; no está en el Lodish)."
     ],
     [
       "Estructuras del oocito",
-      "Vitelo, zona pelúcida (protección y barrera de especie) y gránulos corticales (bloqueo de la polispermia)."
+      "Células del cúmulo, zona pelúcida (ZP1-3) y gránulos corticales (bloqueo de la polispermia); vitelo y barrera de especie: dado en el teórico; no está en el Lodish."
     ],
     [
       "Estructura del espermatozoide",
-      "Cabeza con núcleo compactado por protaminas y vesícula acrosómica; cola con flagelo; casi sin orgánulos."
+      "Cabeza con acrosoma (hidrolasas y proteasas) y núcleo; flagelo (~9000 dineínas). Protaminas y casi sin orgánulos: dado en el teórico; no está en el Lodish."
     ],
     [
       "Diferencias espermatogénesis vs oogénesis",
-      "Espermatogénesis: continua desde la pubertad, 4 gametos por célula, sincicio. Oogénesis: por etapas, divisiones asimétricas, 1 oocito."
+      "Espermatogénesis: continua desde la pubertad, 4 gametos por célula, sincicio. Oogénesis: por etapas, divisiones asimétricas, 1 oocito (dado en el teórico; no está en el Lodish)."
     ],
     [
       "¿Qué es la capacitación?",
-      "Cambios del espermatozoide en el tracto femenino (lípidos, canales, hiperpolarización, pH, fosforilación) que lo habilitan para fecundar."
+      "Cambios del espermatozoide en el tracto femenino (lípidos, canales, hiperpolarización, pH, fosforilación) que lo habilitan para fecundar (dado en el teórico; no está en el Lodish)."
     ],
     [
       "Glucoproteínas de la zona pelúcida",
-      "ZP2 y ZP3 forman filamentos; ZP1 los entrecruza. ZP3 une al espermatozoide e induce la reacción acrosómica."
+      "ZP1, ZP2 y ZP3 (Lodish). ZP3 (vía GalT del espermatozoide) dispara la reacción acrosómica. ZP2 y ZP3 en filamentos y ZP1 entrecruzando: dado en el teórico; no está en el Lodish."
     ],
     [
       "Reacción acrosómica",
-      "Inducida por ZP3: sube el Ca2+ del espermatozoide y se exocita el acrosoma con enzimas hidrolíticas."
+      "Inducida por ZP3: exocitosis del acrosoma, cuyas hidrolasas y proteasas degradan la zona pelúcida. (Subida de Ca2+ en el espermatozoide: dado en el teórico; no está en el Lodish.)"
     ],
     [
       "Reacción cortical",
-      "Onda de Ca2+ en el oocito (PLC, IP3): exocitosis de gránulos corticales que inactivan ZP3 y cortan ZP2."
+      "Flujo de Ca2+ en el oocito desde el sitio de entrada: los gránulos corticales liberan enzimas que actúan sobre la zona pelúcida e impiden la unión de otros espermatozoides. (PLC/IP3 e inactivación de ZP3 y corte de ZP2: dado en el teórico; no está en el Lodish.)"
     ],
     [
       "¿Qué completa el oocito al ser fecundado?",
-      "La meiosis II, expulsando el segundo cuerpo polar; luego se combinan los pronúcleos."
+      "La meiosis II, expulsando el segundo cuerpo polar (dado en el teórico; no está en el Lodish); luego se fusionan los núcleos de ambas gametas (Lodish)."
     ],
     [
       "FIV vs ICSI",
-      "FIV: oocitos y espermatozoides juntos in vitro. ICSI: se inyecta un espermatozoide en el citoplasma del oocito."
+      "FIV: oocitos y espermatozoides juntos in vitro. ICSI: se inyecta un espermatozoide en el citoplasma del oocito (dado en el teórico; no está en el Lodish)."
     ]
   ],
   "quiz": [
@@ -168,7 +168,7 @@
         "En dos placas"
       ],
       1,
-      "Los cinetocoros de las hermanas están coorientados."
+      "Los cinetocoros de las hermanas están coorientados; los de los homólogos, biorientados."
     ],
     [
       "Con n = 23, las combinaciones por distribución independiente son:",
@@ -179,7 +179,7 @@
         "4"
       ],
       2,
-      "Sin contar el entrecruzamiento."
+      "2^23 = 8.388.608, sin contar el entrecruzamiento."
     ],
     [
       "El complejo sinaptonémico se desarma en:",
@@ -190,7 +190,7 @@
         "Metafase II"
       ],
       2,
-      "Desde ahí los homólogos quedan unidos por los quiasmas."
+      "Desde ahí los homólogos quedan unidos por los quiasmas. (Las subetapas de la profase I se dieron en el teórico; no están en el Lodish.)"
     ],
     [
       "Si no hay entrecruzamiento en un par de homólogos:",
@@ -201,7 +201,7 @@
         "Se duplica el ADN"
       ],
       1,
-      "Los quiasmas son necesarios para la tensión y la segregación correcta."
+      "Sin quiasma no hay tensión y los homólogos se segregan al azar en la meiosis I (Lodish)."
     ],
     [
       "La shugoshina protege:",
@@ -212,7 +212,7 @@
         "La zona pelúcida"
       ],
       1,
-      "Así las cromátides hermanas siguen juntas hasta la anafase II."
+      "La shugoshina recluta PP2A, que protege a Rec8; las cromátides hermanas siguen juntas hasta la anafase II."
     ],
     [
       "El oocito humano se detiene por años en:",
@@ -223,7 +223,7 @@
         "Telofase I"
       ],
       1,
-      "La meiosis I se completa en la ovulación; la II, si hay fecundación."
+      "La meiosis I se completa en la ovulación; la II, si hay fecundación. (Dado en el teórico; no está en el Lodish.)"
     ],
     [
       "La reacción acrosómica es inducida por:",
@@ -234,7 +234,7 @@
         "La hialuronidasa"
       ],
       2,
-      "ZP3 une al espermatozoide y dispara la entrada de calcio."
+      "ZP3, por su interacción con GalT del espermatozoide, dispara la exocitosis del acrosoma."
     ],
     [
       "El bloqueo de la polispermia depende de:",
@@ -245,18 +245,18 @@
         "La protamina"
       ],
       1,
-      "Los gránulos corticales inactivan ZP3 y cortan ZP2."
+      "Las enzimas de los gránulos corticales actúan sobre la zona pelúcida e impiden la unión de otros espermatozoides."
     ],
     [
       "La activación del oocito tras la fusión se debe a:",
       [
         "Una caída de AMPc",
-        "Una onda de Ca2+ citosólico vía PLC e IP3",
+        "Un flujo de Ca2+ citosólico desde el sitio de entrada del espermatozoide",
         "La degradación de ZP1",
         "La replicación del ADN"
       ],
       1,
-      "El calcio dispara la reacción cortical y reanuda la meiosis II."
+      "El calcio dispara la reacción cortical (Lodish). La vía PLC/IP3 y la reanudación de la meiosis II se dieron en el teórico."
     ],
     [
       "Una diferencia entre espermatogénesis y oogénesis es que la espermatogénesis:",
@@ -267,7 +267,7 @@
         "Comienza en la vida fetal"
       ],
       1,
-      "Cada espermatocito da cuatro gametos y no completan la citocinesis."
+      "Cada espermatocito da cuatro gametos y no completan la citocinesis. (Dado en el teórico; no está en el Lodish.)"
     ]
   ]
 }

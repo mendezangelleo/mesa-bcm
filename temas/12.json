@@ -1,32 +1,32 @@
 {
   "id": 12,
   "tema": "Ciclo celular",
-  "fuente": "Teóricos 28 y 29 (Dra. Calabrese) · Lodish cap. 19",
+  "fuente": "Teóricos 28 y 29 (Dra. Calabrese) · verificado con Lodish 7.ª ed., cap. 19 (pp. 873–912) y cap. 18 (cinetocoro, Ndc80 y Aurora B, pp. 855–858)",
   "alcance": [
-    "Conceptos: fases del ciclo, proliferación, crecimiento y diferenciación; ploidía; G0 (quiescencia) vs senescencia; estudio por citometría de flujo (IP, DAPI)",
-    "Sistemas de control: Cdk y ciclinas; regulación por CAK, Wee1 y Cdc25; inhibidores (INK4: p16; Cip/Kip: p21, p27, p57); proteólisis por SCF y APC/C (Cdc20 y Cdh1)",
-    "Señalización mitogénica: RTK → Ras → MAPK → genes de respuesta temprana (myc, fos, jun) y tardía",
-    "Transición G1/S: ciclina D-Cdk4/6, fosforilación de Rb, liberación de E2F, ciclinas E y A-Cdk2, retroalimentación positiva; degradación de Sic1/p27 por SCF",
-    "Fase S: complejos prerreplicativos, una sola replicación, síntesis de histonas, cohesinas, duplicación del centrosoma",
-    "Transición G2/M: activación abrupta de Cdk-M (Wee1, Cdc25, Plk1); sustratos: láminas, nucleoporinas; huso y centrosoma (Plk1, Aurora A)",
-    "Metafase/anafase: biorientación, tensión, Aurora B y Ndc80, punto de control del huso; APC/C-Cdc20, segurina, separasa, cohesinas; shugoshina-PP2A",
+    "Conceptos: fases del ciclo (Lodish: ~24 h; G1 9 h, S 10 h, G2 4,5 h, M 30 min), proliferación, crecimiento y diferenciación; ploidía; G0 (salida reversible del ciclo); senescencia (dado en el teórico; no está en el Lodish); estudio por citometría de flujo con yoduro de propidio (DAPI y pico sub-G1: dado en el teórico; no está en el Lodish)",
+    "Sistemas de control: CDK y ciclinas; regulación por CAK, Wee1 y Cdc25; inhibidores (INK4: p16, p15; p21, p27, p57); proteólisis por SCF y CPA/C o APC/C (Cdc20 y Cdh1)",
+    "Señalización mitogénica: RTK → Ras → MAPK → genes de respuesta temprana (c-Fos, c-Jun, Myc) y de respuesta demorada (tardía)",
+    "Transición G1/S (START en levaduras): ciclina D-CDK4/6, fosforilación de Rb, liberación de E2F, ciclinas E y A-CDK2, retroalimentación positiva; degradación de Sic1/p27 por SCF",
+    "Fase S: complejos prerreplicativos y helicasa MCM, una sola replicación, cohesinas, duplicación del centrosoma (CDK de G1/S y Plk4); síntesis de histonas (dado en el teórico; no está en el Lodish)",
+    "Transición G2/M: activación abrupta de CDK mitótica (Wee1, Cdc25; Plk1 en los bucles dado en el teórico; no está en el Lodish); sustratos: laminas, nucleoporinas, proteínas de la membrana nuclear interna; huso (cinasas Polo y Aurora)",
+    "Metafase/anafase: biorientación, tensión, Aurora B y Ndc80, punto de control del ensamblaje del huso (Mad2); CPA/C-Cdc20, securina, separasa, cohesinas; shugoshina (Mei-S332/Sgo1)-PP2A",
     "Salida de mitosis y citocinesis: Cdc14, APC/C-Cdh1, reacumulación de inhibidores, anillo contráctil y centralspindlina",
     "Vigilancia del daño al ADN: ATM/ATR, Chk1/Chk2, inhibición de Cdc25, p53 → p21, reparación o apoptosis"
   ],
   "podcast": [
-    "Repaso de Control del ciclo celular eucarionte, teóricos 28 y 29. En una célula humana típica el ciclo dura unas 24 horas: la mitosis ocupa cerca de una hora y el resto es interfase, que incluye G1, S y G2. Conviene distinguir tres conceptos: proliferación es el aumento del número de células; crecimiento es el aumento de tamaño; diferenciación es el cambio en la expresión génica que da un fenotipo y una función distintos. Los tejidos mantienen su homeostasis equilibrando proliferación, diferenciación y muerte celular.",
-    "Fuera del ciclo está G0. La quiescencia es un estado de no proliferación reversible, como en linfocitos, células endoteliales o células madre, importante para la regeneración. La senescencia, en cambio, es un arresto en G1 asociado a daño, al envejecimiento y a procesos degenerativos. El ciclo se estudia por citometría de flujo: se tiñe el ADN con ioduro de propidio o DAPI y se mide su cantidad por célula; las células en G1 tienen 2n, las de G2 y M tienen 4n, las de S quedan en el medio, y un pico por debajo de G1 indica apoptosis.",
-    "Los sistemas de control son tres: las quinasas dependientes de ciclinas, los inhibidores de esas quinasas y los sistemas proteolíticos. Las Cdk son quinasas de serina y treonina cuya concentración es constante a lo largo del ciclo; lo que varía es la concentración de ciclinas, que se acumulan por síntesis y se degradan abruptamente en el proteasoma. La ciclina activa a la Cdk y además define a qué sustratos fosforila. Por eso cada fase tiene su par: ciclina D con Cdk4 y 6 en G1, ciclina E con Cdk2 en G1/S, ciclina A con Cdk2 en S, y ciclina B con Cdk1 en mitosis.",
-    "Además de la ciclina, la Cdk necesita fosforilaciones. La quinasa activadora de Cdk, CAK, fosforila un sitio activador. La quinasa Wee1 fosforila un sitio inhibitorio que impide colocar el ATP, y la fosfatasa Cdc25 quita ese fosfato. Hay dos familias de inhibidores, las CKI. La familia INK4, como p16, se une a Cdk4 y 6 libres e impide que se unan a ciclina D. La familia Cip/Kip, que incluye p21, p27 y p57, se une a complejos ciclina-Cdk ya formados y los bloquea; p21 actúa en G1 y G2 y depende de p53, p27 de G1 a S, y p57 en el desarrollo embrionario.",
-    "Los sistemas proteolíticos son ubiquitina ligasas que marcan proteínas para el proteasoma. El complejo SCF controla la transición G1/S, degradando ciclinas de G1 e inhibidores como p27, y también la G2/M al degradar Wee1. El complejo promotor de la anafase, o ciclosoma, APC/C, actúa en mitosis: unido a Cdc20 degrada la segurina y la ciclina mitótica para iniciar la anafase y salir de la mitosis; unido a Cdh1 mantiene bajas las ciclinas desde el final de la mitosis hasta G1.",
-    "Ahora las transiciones. Todo empieza con un mitógeno, un factor de crecimiento como EGF o FGF, que activa un receptor tirosina quinasa. Eso activa Ras, que activa la cascada Raf, MEK, ERK; ERK entra al núcleo y activa genes de respuesta temprana, como myc, fos y jun, que son factores de transcripción. Ellos inducen genes de respuesta tardía, entre ellos la ciclina D. Por eso, si se quita el suero a un cultivo, que es la fuente de mitógenos, las células dejan de proliferar y se detienen en G1.",
-    "El punto de control G1/S, también llamado punto de restricción o START, se explica con la proteína del retinoblastoma. Rb sin fosforilar está unida a los factores de transcripción E2F y los mantiene inactivos. Ciclina D con Cdk4 y 6 fosforila a Rb, que libera E2F, y E2F activa la transcripción de ciclina E, ciclina A, Cdk2 y proteínas de la replicación. Ciclina E con Cdk2 fosforila más Rb: es una retroalimentación positiva que hace la transición abrupta e irreversible. Además, la Cdk de G1/S fosforila al inhibidor de la Cdk de fase S, Sic1 en levaduras o p27 en mamíferos; SCF lo reconoce, lo poliubiquitina y lo degrada, y así se libera la actividad de fase S.",
-    "En la fase S, la Cdk de fase S activa la helicasa de los complejos prerreplicativos armados en G1 y bloquea que se formen nuevos, de modo que el ADN se replica una sola vez. También se sintetizan histonas, se cargan las cohesinas que mantienen unidas a las cromátides hermanas, y se duplica el centrosoma, iniciado por Cdk2 con ciclina E y la quinasa Plk4.",
-    "Transición G2/M. Durante S y G2 se acumula ciclina B unida a Cdk1, pero inactiva porque Wee1 la tiene fosforilada en el sitio inhibitorio. La activación es abrupta: Cdc25 quita ese fosfato, y la Cdk mitótica activa fosforila a su vez a Cdc25, que se activa más, y a Wee1, que se inactiva. La quinasa Polo 1 refuerza ambos bucles. Son retroalimentaciones positivas. La Cdk mitótica, junto con otras quinasas, fosforila láminas nucleares, nucleoporinas y proteínas de la membrana nuclear interna, lo que desarma la envoltura nuclear; también promueve la condensación de los cromosomas, la maduración de los centrosomas con Plk1 y Aurora A, y el armado del huso.",
-    "Punto de control metafase-anafase, el más preguntado junto con G1/S. Los cromosomas deben estar biorientados, es decir, cada cromátide hermana unida a microtúbulos de polos opuestos. La célula lo detecta por tensión. Si una unión es incorrecta y no hay tensión, la quinasa Aurora B, en el centrómero, fosforila a Ndc80 en el cinetocoro y debilita esa unión para que se corrija. Cuando hay tensión, el cinetocoro se aleja de Aurora B, Ndc80 no se fosforila y la unión se estabiliza. Mientras haya un cinetocoro sin unir, el punto de control del huso mantiene inhibido a APC/C-Cdc20.",
-    "Cuando todos los cromosomas están biorientados, APC/C con Cdc20 poliubiquitina a la segurina, que se degrada en el proteasoma. La segurina inhibía a la separasa; libre, la separasa corta las cohesinas y las cromátides hermanas se separan: empieza la anafase. Si una mutación impidiera la poliubiquitinación de la segurina, la célula quedaría detenida en metafase. Un detalle: durante la profase, Plk1 y Aurora B fosforilan cohesinas de los brazos y se eliminan, pero en el centrómero la shugoshina recluta a la fosfatasa PP2A, que las protege hasta la anafase.",
-    "Salida de la mitosis. APC/C degrada la ciclina mitótica, primero con Cdc20 y luego con Cdh1. La fosfatasa Cdc14 desfosforila los sustratos de la Cdk mitótica y también a Cdh1, que así puede unirse a APC/C, y promueve la reacumulación de inhibidores como Sic1. La citocinesis la hace un anillo contráctil de actina y miosina II, que se forma en la zona media del huso con la participación de la centralspindlina. Si una mutación impidiera que Cdh1 se una a APC/C, la ciclina mitótica no se mantendría baja y la salida de mitosis y el siguiente G1 se alterarían.",
-    "Vigilancia del daño en el ADN. Las quinasas ATM, que detecta roturas de doble cadena, y ATR, que detecta ADN de cadena simple y horquillas de replicación detenidas, activan a las quinasas Chk2 y Chk1. Ellas fosforilan a Cdc25 en un sitio inhibitorio, de modo que las Cdk quedan inactivas y el ciclo se frena. También estabilizan a p53, un factor de transcripción que induce p21, que inhibe las Cdk y detiene el ciclo en G1 o G2 mientras se repara. Si el daño no se puede reparar, p53 induce apoptosis. Por ejemplo, la radiación solar daña el ADN, activa esta vía y la célula se detiene para reparar.",
+    "Repaso de Control del ciclo celular eucarionte, teóricos 28 y 29. En una célula humana que se replica rápido el ciclo dura unas 24 horas. Según el Lodish, G1 lleva unas 9 horas, la fase S unas 10, G2 unas 4 horas y media, y la mitosis solo unos 30 minutos; todo lo que no es mitosis es interfase. Conviene distinguir tres conceptos: proliferación es el aumento del número de células; crecimiento es el aumento de tamaño; diferenciación es el cambio en la expresión génica que da un fenotipo y una función distintos. Los tejidos mantienen su homeostasis equilibrando proliferación, diferenciación y muerte celular.",
+    "Fuera del ciclo está G0. Muchas células diferenciadas salen del ciclo en G1 y entran en G0; algunas, como los fibroblastos y los linfocitos, pueden ser estimuladas para volver a dividirse, mientras que otras, como las neuronas, no reingresan nunca. Ese estado de no proliferación reversible es la quiescencia. La senescencia, en cambio, es un arresto en G1 asociado a daño, al envejecimiento y a procesos degenerativos; eso se dio en el teórico y no está en el Lodish. El ciclo se estudia por citometría de flujo: se tiñe el ADN con yoduro de propidio y se mide su cantidad por célula; las células con ADN sin replicar forman un pico, las que ya replicaron tienen el doble, y las que están en fase S quedan en el medio. El uso de DAPI y que un pico por debajo de G1 indica apoptosis se dio en el teórico; no está en el Lodish.",
+    "Los sistemas de control son tres: las quinasas dependientes de ciclinas, los inhibidores de esas quinasas y los sistemas proteolíticos. Las Cdk son quinasas de serina y treonina cuya concentración es constante a lo largo del ciclo; solas son inactivas porque una región llamada bucle T tapa el sitio activo. Lo que varía es la concentración de ciclinas, que se acumulan por síntesis y se degradan abruptamente en el proteasoma. La ciclina activa a la Cdk y además define a qué sustratos fosforila. Por eso cada fase tiene su par: ciclina D con Cdk4 y 6 en G1, ciclina E con Cdk2 en G1/S, ciclina A con Cdk2 en S, y ciclinas B, y también A, con Cdk1 en mitosis.",
+    "Además de la ciclina, la Cdk necesita fosforilaciones. La quinasa activadora de Cdk, CAK, fosforila una treonina activadora del bucle T; su actividad es constante y no es el paso limitante. La quinasa Wee1 fosforila una tirosina y una treonina vecinas, la 15 y la 14, en el bolsillo del ATP, lo que impide colocarlo; la fosfatasa Cdc25 quita esos fosfatos. Hay dos familias de inhibidores, las CKI. La familia INK4, como p16, se une a Cdk4 y 6 libres e impide que se unan a ciclina D. La familia Cip/Kip, que incluye p21, p27 y p57, se une a complejos ciclina-Cdk ya formados y los bloquea. p21 es inducida por p53 ante el daño del ADN y detiene el ciclo en G1 y G2; p27 frena las Cdk de G1/S y de fase S durante G1. Que p57 actúa en el desarrollo embrionario se dio en el teórico; no está en el Lodish. Ambas copias del gen de p16 están inactivadas en una gran fracción de los cánceres humanos.",
+    "Los sistemas proteolíticos son ubiquitina ligasas que marcan proteínas para el proteasoma. El complejo SCF está activo todo el ciclo pero solo reconoce sustratos fosforilados; controla la transición G1/S degradando ciclinas de G1/S e inhibidores como p27. Que el SCF también degrada a Wee1 en G2/M se dio en el teórico; no está en el Lodish. El complejo promotor de la anafase, o ciclosoma, que el Lodish abrevia CPA/C y en inglés es APC/C, reconoce sus sustratos todo el ciclo pero solo está activo desde la mitosis: unido a Cdc20 degrada la segurina y la ciclina mitótica para iniciar la anafase y salir de la mitosis; unido a Cdh1 mantiene bajas las ciclinas mitóticas desde el final de la mitosis y durante G1.",
+    "Ahora las transiciones. Todo empieza con un mitógeno, un factor de crecimiento como EGF o FGF, que activa un receptor tirosina quinasa. Eso activa Ras, que activa la cascada Raf, MEK, ERK; ERK entra al núcleo y en pocos minutos activa genes de respuesta temprana, como c-Fos, c-Jun y Myc, que son factores de transcripción. Ellos inducen genes de respuesta demorada, o tardía; AP-1 y Myc inducen los genes de las ciclinas de G1, la ciclina D, y de las Cdk. Por eso, si se quita el suero a un cultivo, que es la fuente de mitógenos, las células dejan de proliferar y quedan detenidas en G0; al volver a agregar suero reingresan al ciclo. Al revés, el factor de crecimiento transformante beta es un antimitógeno: induce el inhibidor p15 y detiene la célula en G1.",
+    "La transición G1/S es el punto en que la célula queda comprometida de forma irreversible a dividirse; en levaduras se llama START, y en el teórico, punto de restricción. Se explica con la proteína del retinoblastoma. Rb sin fosforilar está unida a los factores de transcripción E2F y los convierte en represores, porque recluta enzimas que condensan la cromatina. Ciclina D con Cdk4 y 6 fosforila a Rb, que libera E2F, y E2F activa la transcripción de ciclina E, ciclina A, Cdk2, del propio E2F y de proteínas de la replicación. Ciclina E con Cdk2 fosforila más Rb: es una retroalimentación positiva que hace la transición abrupta e irreversible. Además, la Cdk de G1/S fosforila al inhibidor de la Cdk de fase S, Sic1 en levaduras o p27 en mamíferos; SCF lo reconoce, lo poliubiquitina y lo degrada, y así se libera la actividad de fase S.",
+    "En la fase S, la Cdk de fase S activa la helicasa MCM de los complejos prerreplicativos armados en G1 y, al fosforilar a Cdc6, Cdt1 y la propia MCM, impide que se vuelva a cargar hasta que la actividad Cdk caiga al salir de la mitosis; así cada origen se usa una sola vez. Las cohesinas, que se asocian a los cromosomas desde G1, establecen la cohesión entre las cromátides hermanas durante la replicación. Y se duplica el centrosoma, iniciado por las Cdk de G1/S, ciclina E con Cdk2, y la quinasa Plk4. La síntesis de histonas en la fase S se dio en el teórico; no está en el Lodish.",
+    "Transición G2/M. Durante S y G2 se acumula ciclina mitótica unida a Cdk1, pero inactiva porque Wee1 la tiene fosforilada en la treonina 14 y la tirosina 15. La activación es abrupta: al completarse la replicación, Cdc25 quita esos fosfatos, y la Cdk mitótica activa estimula a su vez a Cdc25 e inhibe a Wee1. Son retroalimentaciones positivas. Que la quinasa Polo 1 refuerza ambos bucles se dio en el teórico; no está en el Lodish. La Cdk mitótica fosforila las laminas nucleares, que se despolimerizan, nucleoporinas, que desarman los poros, y proteínas de la membrana nuclear interna, lo que desarma la envoltura nuclear; también promueve la condensación de los cromosomas y la separación de los centrosomas para armar el huso, donde son críticas las cinasas Polo y Aurora. El detalle de Plk1 y Aurora A en la maduración del centrosoma se dio en el teórico; no está en el Lodish.",
+    "Punto de control metafase-anafase, el más preguntado junto con G1/S. Los cromosomas deben estar biorientados, es decir, cada cromátide hermana unida a microtúbulos de polos opuestos. La célula lo detecta por tensión. Si una unión es incorrecta y no hay tensión, la quinasa Aurora B, ubicada entre los dos cinetocoros hermanos, fosforila al complejo Ndc80 del cinetocoro y debilita esa unión para que se corrija. Cuando hay tensión, el cinetocoro se aleja de Aurora B, Ndc80 no se fosforila y la unión se estabiliza. Mientras haya un cinetocoro sin unir, el punto de control del ensamblaje del huso, a través de Mad2, mantiene inhibido a Cdc20 y por lo tanto a APC/C-Cdc20.",
+    "Cuando todos los cromosomas están biorientados, APC/C con Cdc20 poliubiquitina a la securina, que en el teórico se llama segurina, y se degrada en el proteasoma. La securina inhibía a la separasa; libre, la separasa corta la subunidad Scc1 de las cohesinas y las cromátides hermanas se separan: empieza la anafase. Si una mutación impidiera la poliubiquitinación de la securina, la célula quedaría detenida en metafase. Un detalle: durante la profase y la metafase temprana, la cinasa Polo y Aurora B fosforilan las cohesinas de los brazos y estas se liberan, pero en el centrómero la shugoshina, llamada Mei-S332 o Sgo1 en el Lodish, recluta a la fosfatasa PP2A, que las protege hasta la anafase.",
+    "Salida de la mitosis. APC/C degrada la ciclina mitótica, primero con Cdc20 y luego con Cdh1. La fosfatasa Cdc14, estudiada en levaduras, se activa en la anafase y desfosforila los sustratos de la Cdk mitótica y también a Cdh1, que así puede unirse a APC/C, y promueve la reacumulación del inhibidor Sic1. La citocinesis la hace un anillo contráctil de actina y miosina II, que se forma en la zona media del huso con la participación de la centralspindlina. Si una mutación impidiera que Cdh1 se una a APC/C, la ciclina mitótica no se mantendría baja y la salida de mitosis y el siguiente G1 se alterarían.",
+    "Vigilancia del daño en el ADN. Las quinasas ATM, que solo responde a roturas de doble cadena, y ATR, que reconoce daños más diversos, como ADN de cadena simple y horquillas de replicación detenidas, se reclutan al sitio del daño y activan a las quinasas Chk2 y Chk1. Ellas fosforilan e inactivan a Cdc25: si el daño ocurre en G1, la inhibición de Cdc25A frena las Cdk de G1/S y de fase S; si ocurre en S o G2, la de Cdc25C frena las Cdk mitóticas y la célula se detiene en G2. Además el daño activa a p53, un factor de transcripción que induce p21, que se une a todos los complejos ciclina-Cdk y detiene el ciclo en G1 y G2 mientras se repara. Si el daño es extenso, p53 también induce apoptosis. Por ejemplo, la radiación solar daña el ADN, activa esta vía y la célula se detiene para reparar.",
     "Resumen para la mesa: nombrá las fases y los puntos de control G1/S, G2/M y metafase/anafase con su mecanismo; explicá cómo se activa una Cdk, incluyendo ciclina, CAK, Wee1, Cdc25 e inhibidores; la vía desde el mitógeno hasta Rb y E2F; qué hacen SCF y APC/C con Cdc20 y con Cdh1; y cómo actúa p53 ante el daño. Practicá también las preguntas de mutaciones: ciclina no degradable, inhibidor no degradable, Cdc25 inactiva o segurina no ubiquitinable."
   ],
   "tarjetas": [
@@ -36,15 +36,15 @@
     ],
     [
       "Quiescencia vs senescencia",
-      "Quiescencia: G0 reversible (linfocitos, células madre). Senescencia: arresto en G1 por daño, asociado al envejecimiento."
+      "Quiescencia: G0, salida reversible del ciclo (fibroblastos, linfocitos pueden reingresar). Senescencia: arresto en G1 por daño, asociado al envejecimiento (dado en el teórico; no está en el Lodish)."
     ],
     [
       "¿Cómo se estudia el ciclo por citometría?",
-      "Tinción de ADN (IP o DAPI): G1 = 2n, S intermedio, G2/M = 4n; sub-G1 = apoptosis."
+      "Tinción de ADN con yoduro de propidio: un pico con ADN sin replicar (G1), otro con el doble (G2/M) y la fase S en el medio. DAPI y pico sub-G1 = apoptosis: dado en el teórico; no está en el Lodish."
     ],
     [
       "Tres sistemas de control del ciclo",
-      "Cdk con ciclinas, inhibidores de Cdk (CKI) y sistemas proteolíticos (SCF y APC/C)."
+      "Cdk con ciclinas, inhibidores de Cdk (CKI) y sistemas proteolíticos (SCF y CPA/C o APC/C)."
     ],
     [
       "¿Qué varía a lo largo del ciclo, las Cdk o las ciclinas?",
@@ -52,31 +52,31 @@
     ],
     [
       "Pares ciclina-Cdk",
-      "D-Cdk4/6 (G1), E-Cdk2 (G1/S), A-Cdk2 (S), B-Cdk1 (M)."
+      "D-Cdk4/6 (G1), E-Cdk2 (G1/S), A-Cdk2 (S), B y A-Cdk1 (M)."
     ],
     [
       "CAK, Wee1 y Cdc25",
-      "CAK: fosforilación activadora. Wee1: fosforilación inhibidora. Cdc25: fosfatasa que la quita."
+      "CAK: fosforila la treonina activadora del bucle T (actividad constante). Wee1: fosforila T14 e Y15 (inhibidora). Cdc25: fosfatasa que las quita."
     ],
     [
       "Familias de CKI",
-      "INK4 (p16): bloquea Cdk4/6 libres. Cip/Kip (p21, p27, p57): bloquean complejos ciclina-Cdk."
+      "INK4 (p16, p15): se unen a Cdk4/6 e impiden su unión a ciclina D. p21, p27, p57 (Cip/Kip): bloquean complejos ciclina-Cdk."
     ],
     [
       "Funciones del SCF",
-      "Degrada ciclinas de G1 e inhibidores (p27/Sic1) en G1/S, y Wee1 en G2/M."
+      "Reconoce sustratos fosforilados: degrada ciclinas de G1/S e inhibidores (Sic1/p27) en G1/S. (Degradar Wee1 en G2/M: dado en el teórico; no está en el Lodish.)"
     ],
     [
       "APC/C con Cdc20 y con Cdh1",
-      "Cdc20: degrada segurina y ciclina M (anafase y salida). Cdh1: mantiene ciclinas bajas al final de M y en G1."
+      "Cdc20: degrada securina y ciclina mitótica (anafase y salida). Cdh1: mantiene bajas las ciclinas mitóticas al final de M y en G1."
     ],
     [
       "Vía del mitógeno",
-      "RTK → Ras → Raf → MEK → ERK → genes tempranos (myc, fos, jun) → genes tardíos (ciclina D)."
+      "RTK → Ras → Raf → MEK → ERK → genes de respuesta temprana (c-Fos, c-Jun, Myc) → genes de respuesta demorada; AP-1 y Myc inducen ciclinas de G1 (D) y Cdk."
     ],
     [
       "¿Por qué sin suero las células se detienen?",
-      "Faltan mitógenos: no se activa la vía MAPK ni se sintetiza ciclina D; Rb sigue reteniendo a E2F."
+      "Faltan mitógenos: no se induce la ciclina D, Rb sigue reteniendo a E2F y las células quedan en G0 (Lodish); al agregar suero reingresan."
     ],
     [
       "Punto de control G1/S",
@@ -84,15 +84,15 @@
     ],
     [
       "Entrada en fase S",
-      "La Cdk G1/S fosforila a Sic1/p27, SCF lo degrada y se activa la Cdk de fase S."
+      "La Cdk de G1/S fosforila a Sic1/p27 en varios sitios, SCF lo degrada y se activa la Cdk de fase S."
     ],
     [
       "Eventos de la fase S",
-      "Replicación (una vez), síntesis de histonas, carga de cohesinas, duplicación del centrosoma."
+      "Replicación (cada origen una sola vez), cohesión de cromátides hermanas, duplicación del centrosoma (Cdk de G1/S y Plk4). Síntesis de histonas: dado en el teórico; no está en el Lodish."
     ],
     [
       "Activación abrupta de Cdk-M",
-      "Cdc25 quita la fosforilación inhibitoria; Cdk-M y Plk1 activan Cdc25 e inactivan Wee1 (retroalimentación positiva)."
+      "Cdc25 quita las fosforilaciones inhibitorias; la Cdk mitótica activa más Cdc25 e inhibe Wee1 (retroalimentación positiva). (Plk1 en estos bucles: dado en el teórico; no está en el Lodish.)"
     ],
     [
       "Sustratos de Cdk-M en profase",
@@ -104,31 +104,31 @@
     ],
     [
       "Aurora B y Ndc80",
-      "Sin tensión, Aurora B fosforila Ndc80 y desestabiliza la unión incorrecta; con tensión, no la alcanza."
+      "Sin tensión, Aurora B (entre los cinetocoros hermanos) fosforila el complejo Ndc80 y desestabiliza la unión incorrecta; con tensión, no lo alcanza."
     ],
     [
       "Transición metafase/anafase",
-      "APC/C-Cdc20 degrada segurina; la separasa libre corta cohesinas."
+      "CPA/C-Cdc20 degrada la securina (segurina); la separasa libre corta la cohesina (Scc1)."
     ],
     [
       "Función de la shugoshina",
-      "Recluta PP2A al centrómero y protege las cohesinas centroméricas hasta la anafase."
+      "Shugoshina (Mei-S332/Sgo1) recluta PP2A al centrómero y protege las cohesinas centroméricas hasta la anafase."
     ],
     [
       "Salida de la mitosis",
-      "Degradación de ciclina M (APC/C), Cdc14 desfosforila sustratos y activa Cdh1; reacumulan inhibidores."
+      "Degradación de la ciclina mitótica (CPA/C), Cdc14 desfosforila sustratos y activa Cdh1; reacumula Sic1."
     ],
     [
       "ATM y ATR",
-      "ATM: roturas de doble cadena. ATR: cadena simple y horquillas detenidas. Activan Chk2 y Chk1."
+      "ATM: solo roturas de doble cadena. ATR: daños más diversos (cadena simple, horquillas detenidas). Activan Chk2 y Chk1."
     ],
     [
       "¿Cómo frena el ciclo el daño al ADN?",
-      "Chk1/Chk2 inhiben Cdc25 y estabilizan p53, que induce p21; si no hay reparación, apoptosis."
+      "Chk1/Chk2 inhiben Cdc25 (A en G1, C en S/G2); p53 induce p21, que inhibe todos los complejos ciclina-Cdk (G1 y G2); si el daño es extenso, apoptosis."
     ],
     [
       "Mutación: ciclina M no ubiquitinable",
-      "La ciclina no se degrada, la Cdk-M sigue activa y la célula no sale de la mitosis."
+      "La ciclina no se degrada (le falta la caja de destrucción), la Cdk mitótica sigue activa y la célula no sale de la mitosis (experimento en extractos de huevo de rana)."
     ],
     [
       "Mutación: Cdc25 inactiva",
@@ -151,7 +151,7 @@
       "p16 (INK4) actúa:",
       [
         "Uniéndose a complejos ciclina B-Cdk1",
-        "Uniéndose a Cdk4/6 libres e impidiendo su unión a ciclina D",
+        "Uniéndose a Cdk4/6 e impidiendo su unión a ciclina D",
         "Degradando Rb",
         "Activando E2F"
       ],
@@ -184,12 +184,12 @@
       "¿Cuál es un gen de respuesta temprana?",
       [
         "Ciclina B",
-        "c-myc",
+        "c-Myc",
         "p53",
         "Segurina"
       ],
       1,
-      "myc, fos y jun son factores de transcripción inducidos por la vía MAPK."
+      "Myc, c-Fos y c-Jun son factores de transcripción de respuesta temprana inducidos por los mitógenos."
     ],
     [
       "Si Cdc25 está inactiva, la célula:",
@@ -206,26 +206,26 @@
       "La activación abrupta de Cdk-M se debe a:",
       [
         "Síntesis rápida de Cdk1",
-        "Retroalimentación positiva sobre Cdc25 y Wee1, con Plk1",
+        "Retroalimentación positiva: la Cdk mitótica activa a Cdc25 e inhibe a Wee1",
         "La degradación de Rb",
         "La acción de p21"
       ],
       1,
-      "La Cdk-M activa más Cdc25 e inactiva Wee1."
+      "Una vez que Cdc25 empieza a quitar los fosfatos, la Cdk mitótica activa estimula más Cdc25 e inactiva Wee1."
     ],
     [
       "El desarme de la envoltura nuclear se debe a la fosforilación de:",
       [
         "Cohesinas",
-        "Láminas y nucleoporinas",
+        "Laminas y nucleoporinas",
         "Segurina",
         "Rb"
       ],
       1,
-      "Por Cdk-M, entre otras quinasas."
+      "Por las Cdk mitóticas: las laminas se despolimerizan y los poros se desarman."
     ],
     [
-      "Si la segurina no puede poliubiquitinarse:",
+      "Si la securina (segurina) no puede poliubiquitinarse:",
       [
         "La célula se detiene en metafase",
         "La anafase ocurre antes",
@@ -266,7 +266,7 @@
         "E2F"
       ],
       1,
-      "p21 inhibe complejos ciclina-Cdk en G1 y G2."
+      "p21 se une a todos los complejos ciclina-Cdk y detiene el ciclo en G1 y G2."
     ]
   ]
 }

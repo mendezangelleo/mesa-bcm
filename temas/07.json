@@ -1,32 +1,32 @@
 {
   "id": 7,
   "tema": "Señalización",
-  "fuente": "Teóricos 15 a 18 (Comunicación entre células I y II; La célula en su entorno I y II) · Lodish caps. 15 y 16",
+  "fuente": "Teóricos 15 a 18 (Comunicación entre células I y II; La célula en su entorno I y II) · verificado con Lodish 7.ª ed., cap. 15 (pp. 675–711), cap. 16 (pp. 722–759), cap. 8 (mTOR, pp. 400–402), cap. 19 (p. 891) y cap. 20 (extravasación, pp. 965–966)",
   "alcance": [
     "Componentes de una vía: señal, receptor, transducción, efectores, respuesta y apagado; tipos de señalización (endocrina, paracrina, autocrina, por contacto)",
     "Proteínas G heterotriméricas y monoméricas como interruptores (GEF/GAP)",
-    "GPCR → Gαs → adenilato ciclasa → AMPc → PKA → CREB (ej.: serotonina y memoria)",
-    "GPCR → Gαq → fosfolipasa C-β → IP3 (Ca2+) y DAG (PKC)",
+    "GPCR → Gαs → adenilato ciclasa → AMPc → PKA → CREB (ej.: serotonina y memoria, dado en el teórico; no está en el Lodish)",
+    "GPCR → Gαq (o Gαo) → fosfolipasa C-β → IP3 (Ca2+) y DAG (PKC)",
     "RTK: dimerización, autofosforilación, SH2/Grb2/Sos → Ras → Raf → MEK → ERK (MAPK): proliferación",
-    "PI3K → PIP3 → PDK1/Akt → mTOR: supervivencia y crecimiento (síntesis de proteínas y lípidos); PTEN",
+    "PI3K → PIP3 → PDK1 y PDK2 activan PKB/Akt (supervivencia: inactiva Bad y FOXO3a); mTOR estimula la síntesis de proteínas (la síntesis de lípidos y los nombres mTORC1/mTORC2 se dieron en el teórico; no están en el Lodish); PTEN",
     "Receptores de citoquinas asociados a JAK → STAT",
     "TGF-β: receptores serina/treonina quinasa → Smad",
     "NF-κB: TNF/IL-1 → IKK → degradación de IκB; regulación negativa",
-    "Apagado: hidrólisis de GTP, fosfatasas, fosfodiesterasas, desensibilización y endocitosis de receptores",
+    "Apagado: hidrólisis de GTP, fosfatasas, fosfodiesterasas, desensibilización (BARK y beta-arrestina) y endocitosis de receptores",
     "Adhesión de leucocitos y extravasación (selectinas, integrinas, ICAM) como ejemplo de señalización en el entorno"
   ],
   "podcast": [
     "Repaso de Señalización celular, teóricos 15 a 18. Es uno de los temas que más se toman en el oral, casi siempre con la consigna: elegí una vía y explicala desde el receptor hasta la respuesta, incluyendo cómo se apaga. Así que vamos a ordenar las vías con esa lógica.",
     "Toda vía tiene los mismos componentes: una señal o ligando, un receptor, proteínas de transducción que amplifican y distribuyen la señal, efectores que producen la respuesta, y mecanismos de apagado. La señalización puede ser endocrina, a distancia por la sangre; paracrina, a células vecinas; autocrina, sobre la propia célula; o por contacto directo entre moléculas de membrana.",
     "Un concepto que atraviesa todo el tema: las proteínas G funcionan como interruptores moleculares. Unidas a GTP están activas; cuando hidrolizan el GTP a GDP se apagan. Un GEF las activa favoreciendo el intercambio, y un GAP acelera su apagado. Hay dos familias: las heterotriméricas, con subunidades alfa, beta y gamma, que acoplan los receptores de siete pasos transmembrana; y las monoméricas pequeñas, como Ras, Rho, Rac o Rab.",
-    "Vía del AMP cíclico. El ligando se une a un receptor acoplado a proteína G, de siete hélices transmembrana. El receptor activo actúa como GEF sobre Gα estimulatoria: libera GDP, une GTP y se separa de Gβγ. Gαs activa la adenilato ciclasa, que convierte ATP en AMP cíclico. El AMP cíclico se une a las subunidades reguladoras de la proteína quinasa A y libera las catalíticas, que fosforilan blancos en el citosol y, en el núcleo, al factor de transcripción CREB, que activa genes. Este es el ejemplo de la serotonina en la memoria. ¿Cómo se apaga? Gα hidroliza su GTP, la fosfodiesterasa degrada el AMP cíclico, fosfatasas quitan los fosfatos, y el receptor se desensibiliza: una quinasa de receptores lo fosforila y la arrestina lo bloquea y lo lleva a endocitosis.",
-    "Vía de la fosfolipasa C. El receptor acoplado a Gαq activa la fosfolipasa C beta, que corta el fosfatidilinositol 4,5 bisfosfato de la membrana en dos segundos mensajeros. El IP3, soluble, se une a su receptor canal en el retículo endoplásmico y libera calcio al citosol. El diacilglicerol queda en la membrana y, junto con el calcio, activa la proteína quinasa C. El calcio además actúa a través de la calmodulina. La vía se apaga cuando se recapta el calcio con bombas y se metabolizan IP3 y DAG.",
+    "Vía del AMP cíclico. El ligando se une a un receptor acoplado a proteína G, de siete hélices transmembrana. El receptor activo actúa como GEF sobre Gα estimulatoria: libera GDP, une GTP y se separa de Gβγ. Gαs activa la adenilato ciclasa, que convierte ATP en AMP cíclico. El AMP cíclico se une a las subunidades reguladoras de la proteína quinasa A y libera las catalíticas, que fosforilan blancos en el citosol y, en el núcleo, al factor de transcripción CREB, que activa genes. En el teórico se dio como ejemplo la serotonina en la memoria; ese ejemplo no está en el Lodish. ¿Cómo se apaga? Gα hidroliza su GTP, la fosfodiesterasa degrada el AMP cíclico, fosfatasas quitan los fosfatos, y el receptor se desensibiliza: la quinasa del receptor beta adrenérgico, llamada BARK, fosforila al receptor ocupado por la hormona, y la beta arrestina se une, le impide activar a la proteína G y lo lleva a endocitosis. La propia proteína quinasa A también fosforila al receptor y reduce su acople a Gs.",
+    "Vía de la fosfolipasa C. El receptor acoplado a Gαq, o a Gαo, activa la fosfolipasa C beta, que corta el fosfatidilinositol 4,5 bisfosfato de la membrana en dos segundos mensajeros. El IP3, soluble, se une a su receptor canal en el retículo endoplásmico y libera calcio al citosol. El diacilglicerol queda en la membrana y, junto con el calcio, activa la proteína quinasa C. El calcio además actúa a través de la calmodulina. La vía se apaga porque el IP3 se desfosforila enseguida y deja de abrir el canal, y las bombas de calcio devuelven el calcio al retículo y al exterior. Además, el calcio alto en el pico inhibe al propio canal de IP3.",
     "Receptores tirosina quinasa, la base de las vías de proliferación. El factor de crecimiento, por ejemplo EGF, induce la dimerización del receptor; cada monómero fosforila tirosinas del otro, lo que se llama autofosforilación cruzada. Esas fosfotirosinas son sitios de anclaje para proteínas con dominios SH2. La adaptadora Grb2 se une y trae a Sos, que es el GEF de Ras. Ras unido a GTP activa la cascada de quinasas MAP: Raf, que fosforila a MEK, que fosforila a ERK. ERK entra al núcleo y fosforila factores de transcripción que activan genes de proliferación, como los que llevan a la síntesis de ciclina D. Si Ras está mutado y no puede hidrolizar GTP, queda siempre activo: es un oncogén frecuente en cáncer. La vía se apaga por la GTPasa de Ras estimulada por GAP, fosfatasas, y endocitosis y degradación del receptor.",
-    "La otra rama de los RTK, y también de la insulina, es la vía de PI3K, la de supervivencia y crecimiento. La PI3K se une a fosfotirosinas del receptor y fosforila el PIP2 a PIP3. El PIP3 recluta a la membrana a PDK1 y a Akt, también llamada PKB; PDK1 y mTORC2 activan Akt. Akt promueve la supervivencia, porque inactiva proteínas proapoptóticas como Bad, y el crecimiento, porque activa mTORC1, que aumenta la síntesis de proteínas y de lípidos. Por eso, si te preguntan qué vía aumenta la síntesis de proteínas y lípidos, la respuesta es PI3K-Akt-mTOR. El apagado lo hace la fosfatasa PTEN, que convierte el PIP3 en PIP2; PTEN es un supresor de tumores.",
-    "Una pregunta clásica es comparar los receptores tirosina quinasa con los receptores de citoquinas. Los dos dimerizan al unir su ligando y fosforilan tirosinas. La diferencia es que el RTK tiene actividad quinasa propia, mientras que el receptor de citoquinas no: está asociado a quinasas citosólicas de la familia JAK. En la vía JAK-STAT, la citoquina, por ejemplo eritropoyetina o un interferón, acerca las JAK, que se fosforilan entre sí y fosforilan el receptor. Los STAT se unen por sus dominios SH2, son fosforilados, dimerizan y entran al núcleo como factores de transcripción. Se apaga por fosfatasas y por proteínas SOCS, inducidas por la propia vía.",
-    "Vía de TGF beta. Usa receptores con actividad serina treonina quinasa, de tipo uno y dos. El ligando une al tipo dos, que recluta y fosforila al tipo uno. El tipo uno fosforila a las Smad reguladas, Smad2 y Smad3, que se asocian a Smad4 y entran al núcleo, donde activan genes, entre ellos inhibidores del ciclo como p15 y p21, y genes de matriz extracelular. Por eso TGF beta suele frenar la proliferación de células epiteliales.",
-    "Vía de NF kappa B, típica de inflamación e inmunidad. En reposo, NF kappa B está en el citosol retenido por su inhibidor, I kappa B, que oculta su señal de localización nuclear. Señales como TNF alfa o interleuquina 1 activan, a través de adaptadores, el complejo quinasa IKK. IKK fosforila a I kappa B; eso lo marca para ser ubiquitinado y degradado en el proteasoma. Liberado, NF kappa B entra al núcleo y activa genes de citoquinas, moléculas de adhesión y supervivencia. Uno de los genes que activa es el del propio I kappa B, así que la vía tiene retroalimentación negativa: el nuevo inhibidor saca a NF kappa B del núcleo y la apaga.",
-    "La célula en su entorno. La extravasación de leucocitos durante la inflamación integra señalización y adhesión. Las citoquinas y la histamina activan el endotelio, que expresa selectinas: el leucocito rueda unido a ellas por interacciones débiles con oligosacáridos. Quimioquinas activan las integrinas del leucocito, que se unen con fuerza a ICAM del endotelio; el leucocito se detiene y migra entre las células endoteliales hacia el tejido.",
+    "La otra rama de los RTK, y también de la insulina, es la vía de PI3K, la de supervivencia y crecimiento. La PI3K se une a fosfotirosinas del receptor y fosforila el PIP2 a PIP3. El PIP3 recluta a la membrana, por sus dominios PH, a PDK1 y a la proteína quinasa B, también llamada Akt; PDK1 y una segunda quinasa, que el Lodish llama PDK2, la activan por completo. En el teórico esa segunda quinasa se presentó como mTORC2; ese nombre no está en el Lodish. Akt promueve la supervivencia, porque fosforila e inactiva proteínas proapoptóticas como Bad y al factor de transcripción FOXO3a. Y la señal de los factores de crecimiento estimula el crecimiento a través de mTOR: inactiva al complejo TSC1 TSC2, que es el GAP de la proteína G pequeña Rheb; Rheb unida a GTP activa mTOR, y mTOR aumenta la síntesis de proteínas, porque libera al factor de iniciación eIF4E, activa la quinasa S6 y estimula la producción de ribosomas. En el teórico se agregó que mTORC1 también aumenta la síntesis de lípidos; eso no está en el Lodish. Por eso, si te preguntan qué vía aumenta la síntesis de proteínas, la respuesta es PI3K-Akt-mTOR. El apagado lo hace la fosfatasa PTEN, que quita el fosfato de la posición 3 y convierte el PIP3 en PIP2; PTEN es un supresor de tumores y está delecionado en muchos cánceres humanos.",
+    "Una pregunta clásica es comparar los receptores tirosina quinasa con los receptores de citoquinas. Los dos dimerizan al unir su ligando y fosforilan tirosinas. La diferencia es que el RTK tiene actividad quinasa propia, mientras que el receptor de citoquinas no: está asociado a quinasas citosólicas de la familia JAK. En la vía JAK-STAT, la citoquina, por ejemplo eritropoyetina o un interferón, acerca las JAK, que se fosforilan entre sí y fosforilan el receptor. Los STAT se unen por sus dominios SH2, son fosforilados, dimerizan y entran al núcleo como factores de transcripción. Se apaga a corto plazo por la fosfatasa SHP1, que desfosforila a JAK, y a largo plazo por las proteínas SOCS, inducidas por los propios STAT.",
+    "Vía de TGF beta. Usa receptores con actividad serina treonina quinasa, de tipo uno y dos. El ligando une al tipo dos, que recluta y fosforila al tipo uno. El tipo uno fosforila a las Smad reguladas, Smad2 y Smad3, que se asocian a Smad4 y entran al núcleo, donde activan genes, entre ellos el inhibidor del ciclo p15, que detiene el ciclo en G1, y genes de proteínas de la matriz extracelular, como fibronectina y colágenos, y del inhibidor de proteasas PAI 1. En el teórico se nombró también p21; eso no está en el Lodish. Por eso TGF beta frena la proliferación de la mayoría de las células epiteliales y del sistema inmunitario.",
+    "Vía de NF kappa B, típica de inflamación e inmunidad. En reposo, NF kappa B está en el citosol retenido por su inhibidor, I kappa B, que oculta su señal de localización nuclear. Señales como TNF alfa o interleuquina 1 activan, a través de adaptadores, el complejo quinasa IKK. IKK fosforila a I kappa B; eso lo marca para ser ubiquitinado y degradado en el proteasoma. Liberado, NF kappa B entra al núcleo y activa genes de citoquinas, quimioquinas, moléculas de adhesión y proteínas antiapoptóticas. Uno de los genes que activa es el del propio I kappa B, así que la vía tiene retroalimentación negativa: el nuevo inhibidor saca a NF kappa B del núcleo y la apaga.",
+    "La célula en su entorno. La extravasación de leucocitos durante la inflamación integra señalización y adhesión. Las señales inflamatorias activan el endotelio, que lleva a su superficie la selectina P guardada en vesículas; en el teórico se nombró a la histamina como una de esas señales, aunque el Lodish no la menciona. El leucocito rueda unido a la selectina por uniones débiles con oligosacáridos de su superficie. Quimioquinas y el factor activador de plaquetas, a través de receptores acoplados a proteína G del leucocito, activan sus integrinas, que se unen con fuerza a ICAM del endotelio; el leucocito se detiene y migra entre las células endoteliales hacia el tejido.",
     "Resumen para la mesa: elegí una vía y contala completa, receptor, transducción, efector, respuesta y apagado. Las que más se piden son MAPK, PI3K-Akt, fosfolipasa C y NF kappa B. Sabé diferenciar RTK de receptores de citoquinas, y explicar qué pasa si una proteína como Ras está mutada."
   ],
   "tarjetas": [
@@ -48,11 +48,11 @@
     ],
     [
       "¿Cómo se apaga la vía del AMPc?",
-      "Gα hidroliza GTP, fosfodiesterasa degrada AMPc, fosfatasas, y desensibilización del receptor (GRK y arrestina)."
+      "Gα hidroliza GTP, fosfodiesterasa degrada AMPc, fosfatasas, y desensibilización del receptor (BARK, la quinasa del receptor β-adrenérgico, y β-arrestina; también PKA)."
     ],
     [
       "Vía de la fosfolipasa C",
-      "GPCR → Gαq → PLC-β corta PIP2 en IP3 (libera Ca2+ del RE) y DAG (con Ca2+ activa PKC)."
+      "GPCR → Gαq (o Gαo) → PLC-β corta PIP2 en IP3 (libera Ca2+ del RE) y DAG (con Ca2+ activa PKC)."
     ],
     [
       "¿Cómo se activa un RTK?",
@@ -68,15 +68,15 @@
     ],
     [
       "Vía PI3K-Akt",
-      "RTK/insulina → PI3K → PIP3 → PDK1 y Akt → supervivencia (inhibe Bad) y crecimiento vía mTORC1."
+      "RTK/insulina → PI3K → PIP3 → PDK1 y PDK2 activan PKB/Akt → supervivencia (inactiva Bad y FOXO3a); los factores de crecimiento activan mTOR (vía TSC1/TSC2 y Rheb) → crecimiento."
     ],
     [
       "¿Qué vía aumenta la síntesis de proteínas y lípidos?",
-      "PI3K → Akt → mTORC1."
+      "PI3K → Akt → mTOR: síntesis de proteínas (libera eIF4E, activa S6 cinasa, más ribosomas). La síntesis de lípidos por mTORC1 se dio en el teórico; no está en el Lodish."
     ],
     [
       "¿Quién apaga la vía PI3K?",
-      "PTEN, fosfatasa que convierte PIP3 en PIP2; es supresor de tumores."
+      "PTEN, fosfatasa que convierte PIP3 en PIP2; es supresor de tumores (delecionado en muchos cánceres)."
     ],
     [
       "RTK vs receptor de citoquinas",
@@ -84,11 +84,11 @@
     ],
     [
       "Vía JAK-STAT",
-      "Citoquina → JAK se activan y fosforilan el receptor → STAT (SH2) se fosforilan, dimerizan y van al núcleo. Apagado: fosfatasas y SOCS."
+      "Citoquina → JAK se activan y fosforilan el receptor → STAT (SH2) se fosforilan, dimerizan y van al núcleo. Apagado: fosfatasa SHP1 y proteínas SOCS."
     ],
     [
       "Vía de TGF-β",
-      "Receptor tipo II fosforila al tipo I (serina/treonina quinasas) → Smad2/3 + Smad4 → núcleo: genes como p15, p21 y de matriz."
+      "Receptor tipo II fosforila al tipo I (serina/treonina quinasas) → Smad2/3 + Smad4 → núcleo: genes como p15, PAI-1 y de matriz (p21 se dio en el teórico; no está en el Lodish)."
     ],
     [
       "Vía de NF-κB",
@@ -104,7 +104,7 @@
     ],
     [
       "Extravasación de leucocitos",
-      "Rodamiento por selectinas → activación de integrinas por quimioquinas → adhesión firme a ICAM → migración entre células endoteliales."
+      "Endotelio activado expone selectina P → rodamiento del leucocito (oligosacáridos) → quimioquinas/PAF activan integrinas → adhesión firme a ICAM → migración entre células endoteliales."
     ],
     [
       "Segundos mensajeros principales",
@@ -209,7 +209,7 @@
         "TGF-β"
       ],
       1,
-      "mTORC1 activa la maquinaria de traducción y la síntesis de lípidos."
+      "mTOR fosforila 4E-BP (libera eIF4E), activa la S6 cinasa y aumenta la producción de ribosomas; lo de lípidos se dio en el teórico."
     ],
     [
       "Una mutación que impide a Ras hidrolizar GTP provoca:",
@@ -225,13 +225,13 @@
     [
       "La desensibilización de un GPCR incluye:",
       [
-        "Su fosforilación por GRK y unión de arrestina",
+        "Su fosforilación por BARK (quinasa del receptor β-adrenérgico) y unión de β-arrestina",
         "Su autofosforilación en tirosinas",
         "Su unión a Smad",
         "Su ubiquitinación por IKK"
       ],
       0,
-      "La arrestina bloquea la unión a G y promueve la endocitosis del receptor."
+      "La β-arrestina bloquea la unión a la proteína G y promueve la endocitosis del receptor."
     ],
     [
       "El rodamiento de leucocitos sobre el endotelio se debe a:",

@@ -1,32 +1,32 @@
 {
   "id": 6,
   "tema": "Regulación génica",
-  "fuente": "Teóricos 13 y 14 (Prof. Majowicz) · Lodish caps. 7 y 8",
+  "fuente": "Teóricos 13 y 14 (Prof. Majowicz) · verificado con Lodish 7.ª ed., cap. 7 (pp. 279–340) y cap. 8 (pp. 360–383); heterocromatina y HP1 también en cap. 6 (pp. 261–262)",
   "alcance": [
-    "Por qué las células de un organismo, con el mismo genoma, expresan proteínas distintas; proteínas constitutivas y específicas",
+    "Por qué las células de un organismo, con el mismo genoma, expresan proteínas distintas; proteínas constitutivas y específicas (dado en el teórico; no está en el Lodish)",
     "Niveles de control; el principal es el inicio de la transcripción",
-    "Factores de transcripción: dominios de unión al ADN y de activación o represión; motivos hélice-giro-hélice, homeodominio, dedos de zinc, cremallera de leucina; dimerización y unión cooperativa",
-    "Procariontes: promotor (−35, −10), operador, operón; operón trp (control negativo) y operón lac (represor, alolactosa, CAP-AMPc); atenuación por interruptores ribosómicos",
-    "Eucariontes: promotores (caja TATA, iniciador, islas CpG), elementos proximales, potenciadores, silenciadores, aislantes y secuencias barrera; potencisoma; Mediador",
+    "Factores de transcripción: dominios de unión al ADN y de activación o represión; motivos hélice-giro-hélice (homeodominio), dedos de cinc, cremallera de leucina (bZIP) y hélice-bucle-hélice básico; dimerización y unión cooperativa",
+    "Procariontes: promotor (−35, −10), operador, operón; operón trp (control negativo) y operón lac (represor, alolactosa, CAP-AMPc); control de la elongación: atenuación del operón trp y ribosensores (interruptores ribosómicos)",
+    "Eucariontes: promotores (caja TATA, iniciador, islas CpG), elementos proximales, potenciadores, silenciadores; aislantes y secuencias barrera (dado en el teórico; no está en el Lodish) — el Lodish habla de «elementos límite» que frenan la heterocromatina; potencisoma; Mediador",
     "Activadores: mecanismo directo (reclutan factores generales y Mediador) e indirecto (modifican la cromatina); represores; acetilación y desacetilación dirigidas; metilación H3K9 y HP1",
-    "Epigenética: metilación del ADN (de mantenimiento y de novo)",
+    "Epigenética: metilación del ADN (de mantenimiento, DNMT1, y de novo, DNMT3a y DNMT3b)",
     "ARN no codificantes: lncRNA (Xist e inactivación del X), miARN y siARN (Drosha, Dicer, RISC, Argonauta)",
-    "Postranscripcional: splicing alternativo, poliadenilación alternativa, edición del ARN (ApoB), localización del ARNm, degradación, traducción dependiente de caperuza o de IRES, poliadenilación citoplasmática en ovocitos"
+    "Postranscripcional: splicing alternativo, poliadenilación alternativa, edición del ARN (ApoB), localización del ARNm, degradación, traducción dependiente de caperuza o de IRES (IRES: dado en el teórico; no está en el Lodish), poliadenilación citoplasmática en ovocitos (CPEB)"
   ],
   "podcast": [
     "Repaso de Regulación de la expresión génica, teóricos 13 y 14. La pregunta central del tema es esta: si todas las células de un organismo tienen el mismo genoma, ¿por qué una neurona y un hepatocito son tan distintos? Porque expresan combinaciones distintas de genes.",
-    "Hay proteínas constitutivas, que tienen todas las células, como las histonas, las polimerasas o las enzimas de la glucólisis, y proteínas específicas de cada tipo celular, como la hemoglobina en los precursores eritroides o la insulina en las células beta. La expresión génica cambia durante el desarrollo, en respuesta a señales como hormonas y en enfermedades como el cáncer.",
+    "Hay proteínas constitutivas, que tienen todas las células, como las histonas, las polimerasas o las enzimas de la glucólisis, y proteínas específicas de cada tipo celular, como la hemoglobina en los precursores eritroides o la insulina en las células beta. Esta clasificación se dio en el teórico; no está en el Lodish. La expresión génica cambia durante el desarrollo, en respuesta a señales como hormonas y en enfermedades como el cáncer.",
     "La expresión se puede controlar en varios niveles: transcripción, procesamiento y degradación del ARN mensajero, traducción y degradación de la proteína. Pero el principal, tanto en procariontes como en eucariontes, es el control del inicio de la transcripción. Depende de dos elementos: las proteínas de regulación génica, o factores de transcripción, que pueden ser activadores o represores, y las secuencias reguladoras del ADN donde se unen.",
-    "Los factores de transcripción leen la secuencia sin abrir la doble hélice, sobre todo por el surco mayor, donde los bordes de las bases ofrecen un patrón de donores y aceptores de hidrógeno. Lo hacen mediante motivos de unión al ADN: hélice-giro-hélice, homeodominio, dedos de zinc y cremallera de leucina. Muchos actúan como dímeros, lo que aumenta su afinidad y especificidad, y los heterodímeros multiplican las combinaciones posibles. También pueden unirse de forma cooperativa, como NFAT con AP1.",
+    "Los factores de transcripción leen la secuencia sin abrir la doble hélice, sobre todo por el surco mayor, donde los bordes de las bases ofrecen un patrón de donores y aceptores de hidrógeno. Lo hacen mediante motivos de unión al ADN: hélice-giro-hélice, como el homeodominio, dedos de cinc, cremallera de leucina y hélice-bucle-hélice básico. Muchos actúan como dímeros, lo que aumenta su afinidad y especificidad, y los heterodímeros multiplican las combinaciones posibles. También pueden unirse de forma cooperativa; el ejemplo de NFAT con AP1 se dio en el teórico; no está en el Lodish.",
     "Procariontes. El promotor tiene secuencias en las posiciones menos 35 y menos 10 respecto del sitio de inicio. Los genes de una misma vía se agrupan en operones: varios genes con un solo promotor y un operador, transcriptos como una única unidad. El operón triptofano es el ejemplo de control negativo: cuando hay mucho triptofano, este se une al represor, que se activa, se pega al operador y apaga la síntesis. Cuando hay poco triptofano, el represor queda inactivo y los genes se transcriben.",
-    "El operón lactosa tiene dos controles. El represor lac está activo en ausencia de lactosa y bloquea el operador. Cuando hay lactosa, se forma alolactosa, que se une al represor, le cambia la conformación y lo despega: es el inductor. El control positivo es la proteína CAP, activada por AMP cíclico, que aumenta cuando falta glucosa. Entonces el operón se expresa al máximo solo si hay lactosa y no hay glucosa. Además, el represor puede unir un operador principal y uno auxiliar formando un bucle de ADN, que refuerza la represión. Por último, los procariontes tienen control postranscripcional por interruptores ribosómicos: estructuras del ARN mensajero que, al unir un metabolito como la guanina, cortan la transcripción antes de tiempo. Eso se llama atenuación.",
-    "Eucariontes. La regulación es más compleja: hay tres ARN polimerasas, la cromatina, cada gen regulado por muchas proteínas, y un complejo Mediador que integra las señales. Los factores de transcripción tienen una estructura modular: un dominio de unión al ADN y un dominio de activación, o de represión, unidos por una región flexible. Ejemplos de activadores: GAL4 y GCN4 en levaduras, Sp1 en promotores ricos en GC, y el receptor de glucocorticoides.",
-    "Las secuencias reguladoras eucariontes. El promotor puede tener caja TATA y un elemento iniciador, típicos de genes muy activos, o bien islas CpG, regiones ricas en citosina-guanina, típicas de los genes de mantenimiento y pobres en nucleosomas. Además hay elementos proximales al promotor; potenciadores o enhancers, que pueden estar a miles de pares de bases, antes o después del gen o incluso en un intrón, y actúan plegando el ADN; silenciadores, que unen represores; aislantes, que impiden que un potenciador afecte a un gen equivocado; y secuencias barrera, que frenan la expansión de la heterocromatina. Cuando varios factores se ensamblan sobre un potenciador, como en el del interferón beta, ese complejo se llama potencisoma.",
-    "¿Cómo activan los activadores? Por dos mecanismos. Directo: reclutan a los factores generales, al Mediador y a la ARN polimerasa II al promotor. Indirecto: reclutan complejos remodeladores de la cromatina y enzimas modificadoras de histonas. Por ejemplo, GCN4 recluta una histona acetiltransferasa que hiperacetila las colas y deja la cromatina laxa. Los represores hacen lo contrario: Ume6, por ejemplo, recluta una desacetilasa que compacta la cromatina. La metilación de la lisina 9 de la histona H3 es reconocida por HP1, que se oligomeriza y disemina la heterocromatina hasta encontrar un aislante. Cada gen se expresa solo con la combinación correcta de reguladores.",
-    "Epigenética: cambios heredables del fenotipo que no dependen de cambios en la secuencia del ADN. Además de las marcas de histonas, está la metilación del ADN en citosinas de dinucleótidos CpG. Las metilasas de novo establecen el patrón y las de mantenimiento lo copian en cada replicación, así se hereda. La metilación en regiones reguladoras reprime la transcripción, sobre todo reclutando proteínas que se unen al ADN metilado.",
-    "Los ARN no codificantes también regulan. Los largos, de más de 200 nucleótidos, funcionan como guías, andamios o señuelos. El ejemplo de clase es Xist: en las hembras, uno de los dos cromosomas X, elegido al azar, transcribe Xist, que lo recubre y recluta proteínas modificadoras de la cromatina. Así ese X se inactiva y se compensa la dosis génica. Entre los cortos están los microARN, de unos 22 nucleótidos. Se transcriben por la ARN polimerasa II como pri-miARN, Drosha los recorta en el núcleo, la exportina 5 los saca al citosol, Dicer los procesa y una hebra guía se carga en el complejo RISC con Argonauta. El RISC se aparea con la región 3' no traducida del ARN mensajero blanco y bloquea su traducción o lo degrada. Los siARN son parecidos pero suelen venir de ARN doble cadena exógeno, como el de virus o transposones, y funcionan como defensa; también pueden inducir heterocromatina mediante el complejo RITS.",
-    "Controles postranscripcionales. El principal es el splicing alternativo: un mismo pre-ARN mensajero puede incluir u omitir exones según potenciadores y silenciadores de splicing, y generar isoformas distintas en cada tejido. Errores en este proceso causan enfermedades genéticas. También hay sitios de poliadenilación alternativos. La edición del ARN es otro ejemplo clásico: en el intestino, una desaminasa convierte una citosina en uracilo en el ARN mensajero de la apolipoproteína B, se genera un codón stop prematuro y se produce ApoB-48, más corta, mientras que el hígado produce ApoB-100 completa, con el dominio de unión al receptor de LDL.",
-    "Siguen la localización del ARN mensajero, por señales en la región 3' no traducida que lo llevan a donde se necesita la proteína, y su estabilidad, que depende del acortamiento de la cola poli-A, la remoción de la caperuza y exonucleasas. En la iniciación de la traducción conviven la vía dependiente de caperuza y la dependiente de IRES, un sitio interno de entrada al ribosoma que usan algunos virus y la célula durante la apoptosis. Por último, en ovocitos los ARN mensajeros maternos se guardan con colas cortas e inactivos, y al ser fecundados reciben poliadenilación citoplasmática por la proteína CPEB y se traducen.",
+    "El operón lactosa tiene dos controles. El represor lac está activo en ausencia de lactosa y bloquea el operador. Cuando hay lactosa, esta se une al represor, le cambia la conformación y lo despega del operador. En el teórico se precisó que la molécula que se une es la alolactosa, el inductor; eso no está en el Lodish. El control positivo es la proteína CAP, activada por AMP cíclico, que aumenta cuando falta glucosa. Entonces el operón se expresa al máximo solo si hay lactosa y no hay glucosa. Además, el represor lac es un tetrámero, un dímero de dímeros, que suele unir a la vez el operador primario y uno de los dos operadores secundarios, formando un bucle de ADN que refuerza la represión. Por último, hay control de la elongación de la transcripción, llamado atenuación. En el operón triptófano, un ribosoma traduce un péptido líder detrás de la polimerasa: si hay suficiente ARN de transferencia cargado con triptófano, el ARN forma una horquilla seguida de uracilos que termina la transcripción antes de tiempo. Algo parecido hacen los ribosensores, o interruptores ribosómicos: estructuras del ARN naciente que, al unir un metabolito pequeño, forman esa horquilla de terminación. El ejemplo de la guanina se dio en el teórico; no está en el Lodish.",
+    "Eucariontes. La regulación es más compleja: hay tres ARN polimerasas, la cromatina, cada gen regulado por muchas proteínas, y un complejo Mediador que integra las señales. Los factores de transcripción tienen una estructura modular: un dominio de unión al ADN y un dominio de activación, o de represión, unidos por una región flexible. Ejemplos de activadores: GAL4 y GCN4 en levaduras, Sp1 en promotores ricos en GC, que se dio en el teórico y no está en el Lodish, y los receptores nucleares, como el de glucocorticoides.",
+    "Las secuencias reguladoras eucariontes. El promotor puede tener caja TATA y un elemento iniciador, típicos de genes muy activos, o bien islas CpG, regiones ricas en citosina-guanina, típicas de los genes de mantenimiento y pobres en nucleosomas. Además hay elementos proximales al promotor; potenciadores o enhancers, que pueden estar a miles de pares de bases, antes o después del gen o incluso en un intrón, y actúan plegando el ADN; y silenciadores, que unen represores. En el teórico se agregaron los aislantes, que impiden que un potenciador afecte a un gen equivocado, y las secuencias barrera, que frenan la expansión de la heterocromatina; esos nombres no están en el Lodish, que habla de elementos límite. Cuando varios factores se ensamblan sobre un potenciador, como en el del interferón beta, ese complejo se llama potencisoma.",
+    "¿Cómo activan los activadores? Por dos mecanismos. Directo: reclutan a los factores generales, al Mediador y a la ARN polimerasa II al promotor. Indirecto: reclutan complejos remodeladores de la cromatina y enzimas modificadoras de histonas. Por ejemplo, GCN4 recluta el complejo coactivador SAGA, cuya subunidad GCN5 es una histona acetiltransferasa que hiperacetila las colas y deja la cromatina laxa. Los represores hacen lo contrario: Ume6, por ejemplo, recluta el complejo correpresor SIN3-RPD3, con una desacetilasa que compacta la cromatina. La lisina 9 de la histona H3 di o trimetilada es reconocida por HP1, que se oligomeriza y disemina la heterocromatina hasta encontrar un elemento límite. Cada gen se expresa solo con la combinación correcta de reguladores.",
+    "Epigenética: cambios heredables del fenotipo que no dependen de cambios en la secuencia del ADN. Además de las marcas de histonas, está la metilación del ADN en citosinas de dinucleótidos CpG. Las metiltransferasas de novo, DNMT3a y DNMT3b, establecen el patrón, y la de mantenimiento, DNMT1, lo copia en cada replicación; así se hereda. La metilación en regiones reguladoras reprime la transcripción, sobre todo reclutando proteínas que se unen al ADN metilado.",
+    "Los ARN no codificantes también regulan. Los largos, de más de 200 nucleótidos, funcionan como guías, andamios o señuelos; esa clasificación se dio en el teórico y no está en el Lodish. El ejemplo de clase es Xist: en las hembras, uno de los dos cromosomas X, elegido al azar, transcribe Xist, que lo recubre y recluta al complejo Polycomb PRC2, que metila la lisina 27 de la histona H3. Así ese X se inactiva y se compensa la dosis génica. Entre los cortos están los microARN, de unos 22 nucleótidos. Se transcriben por la ARN polimerasa II como pri-miARN, Drosha los recorta en el núcleo, la exportina 5 los saca al citosol, Dicer los procesa y una hebra guía se carga en el complejo RISC con Argonauta. El RISC se aparea con la región 3' no traducida del ARN mensajero blanco y bloquea su traducción o lo degrada. Los siARN son parecidos, pero derivan de ARN doble cadena largo, por ejemplo de virus de ARN o de transposones, que Dicer corta; se aparean de forma perfecta con su blanco y Argonauta lo corta, mientras que el microARN se aparea de forma imperfecta y sobre todo inhibe la traducción. Funcionan como defensa. En la levadura S. pombe, los siARN también inducen heterocromatina en los centrómeros mediante el complejo RITS.",
+    "Controles postranscripcionales. El splicing alternativo es el mecanismo más común para obtener proteínas distintas de un mismo gen: un mismo pre-ARN mensajero puede incluir u omitir exones según potenciadores y silenciadores de splicing, y generar isoformas distintas en cada tejido. Errores en este proceso causan enfermedades genéticas. También hay sitios de poliadenilación alternativos. La edición del ARN es otro ejemplo clásico: en el intestino, una desaminasa convierte una citosina en uracilo en el pre-ARN mensajero de la apolipoproteína B, el codón CAA de glutamina pasa a UAA, un codón stop prematuro, y se produce ApoB-48, más corta, mientras que el hígado produce ApoB-100 completa, con el dominio de unión al receptor de LDL.",
+    "Siguen la localización del ARN mensajero, por señales en la región 3' no traducida que lo llevan a donde se necesita la proteína, y su estabilidad, que depende del acortamiento de la cola poli-A, la remoción de la caperuza y exonucleasas. En la iniciación de la traducción conviven la vía dependiente de caperuza y la dependiente de IRES, un sitio interno de entrada al ribosoma que usan algunos virus y la célula durante la apoptosis; la vía por IRES se dio en el teórico y no está en el Lodish. Por último, en ovocitos muchos ARN mensajeros se guardan con colas cortas, de 20 a 40 adeninas, e inactivos: la proteína CPEB, unida a un elemento rico en uracilos de la región 3' no traducida, se asocia con Maskin, que bloquea la iniciación. Durante la maduración del ovocito, en Xenopus por la progesterona, se fosforila CPEB, se libera Maskin, la poli-A polimerasa alarga la cola en el citoplasma y el ARN mensajero se traduce.",
     "Resumen para la mesa: explicá el operón lac con sus dos controles, la estructura modular de un activador y sus mecanismos directo e indirecto, las secuencias reguladoras eucariontes, la biogénesis y acción de un microARN, la inactivación del X por Xist y el ejemplo de edición de la ApoB."
   ],
   "tarjetas": [
@@ -36,7 +36,7 @@
     ],
     [
       "Proteínas constitutivas vs específicas",
-      "Constitutivas: en todas las células (histonas, polimerasas, glucólisis). Específicas: de cada tipo celular (hemoglobina, insulina)."
+      "Constitutivas: en todas las células (histonas, polimerasas, glucólisis). Específicas: de cada tipo celular (hemoglobina, insulina). (dado en el teórico; no está en el Lodish)"
     ],
     [
       "Principal nivel de control de la expresión",
@@ -44,7 +44,7 @@
     ],
     [
       "Motivos de unión al ADN",
-      "Hélice-giro-hélice, homeodominio, dedos de zinc, cremallera de leucina."
+      "Hélice-giro-hélice (homeodominio), dedos de cinc, cremallera de leucina (bZIP) y hélice-bucle-hélice básico."
     ],
     [
       "¿Por qué muchos factores actúan como dímeros?",
@@ -60,15 +60,15 @@
     ],
     [
       "Operón lac: control negativo",
-      "Sin lactosa, el represor bloquea el operador. La alolactosa (inductor) lo inactiva."
+      "Sin lactosa, el represor (tetrámero) bloquea el operador. La lactosa se une al represor y lo despega (en el teórico: la alolactosa es el inductor; no está en el Lodish)."
     ],
     [
       "Operón lac: control positivo",
       "CAP unida a AMPc (alto cuando falta glucosa) activa la transcripción. Máxima expresión: hay lactosa y no hay glucosa."
     ],
     [
-      "¿Qué es la atenuación por interruptores ribosómicos?",
-      "Una estructura del ARNm que, al unir un metabolito (por ejemplo, guanina), termina la transcripción antes de tiempo."
+      "¿Qué es la atenuación?",
+      "Control de la elongación de la transcripción: en el operón trp (con suficiente ARNt-Trp) o en ribosensores que unen un metabolito, se forma una horquilla seguida de U que termina la transcripción antes de tiempo."
     ],
     [
       "Estructura de un activador eucarionte",
@@ -84,7 +84,7 @@
     ],
     [
       "Aislante vs secuencia barrera",
-      "Aislante: impide que un potenciador actúe sobre un gen equivocado. Barrera: frena la expansión de la heterocromatina."
+      "Aislante: impide que un potenciador actúe sobre un gen equivocado. Barrera: frena la expansión de la heterocromatina. (dado en el teórico; no está en el Lodish) El Lodish habla de «elementos límite»."
     ],
     [
       "¿Qué es el potencisoma?",
@@ -92,19 +92,19 @@
     ],
     [
       "Mecanismos de los activadores",
-      "Directo: reclutan factores generales, Mediador y Pol II. Indirecto: reclutan remodeladores y modificadores de la cromatina (ej.: HAT)."
+      "Directo: reclutan factores generales, Mediador y Pol II. Indirecto: reclutan remodeladores y modificadores de la cromatina (ej.: GCN4 recluta SAGA, con la HAT GCN5)."
     ],
     [
       "¿Cómo actúa HP1?",
-      "Reconoce H3K9 trimetilada, se oligomeriza y disemina la heterocromatina hasta un aislante."
+      "Reconoce H3K9 di- o trimetilada, se oligomeriza y disemina la heterocromatina hasta un elemento límite."
     ],
     [
       "Metilación del ADN: tipos de metilasas",
-      "De novo (establecen el patrón) y de mantenimiento (lo copian en cada replicación: herencia epigenética)."
+      "De novo, DNMT3a y DNMT3b (establecen el patrón), y de mantenimiento, DNMT1 (lo copia en cada replicación: herencia epigenética)."
     ],
     [
       "Inactivación del cromosoma X",
-      "Un X al azar transcribe el lncRNA Xist, que lo recubre y recluta modificadores de la cromatina; compensa la dosis génica."
+      "Un X al azar transcribe el lncRNA Xist, que lo recubre y recluta Polycomb PRC2 (metila H3K27); compensa la dosis génica."
     ],
     [
       "Biogénesis de un miARN",
@@ -116,23 +116,23 @@
     ],
     [
       "miARN vs siARN",
-      "miARN: endógeno, regula genes propios. siARN: suele derivar de ARN doble cadena exógeno (virus, transposones), es una defensa; también puede inducir heterocromatina (RITS)."
+      "miARN: endógeno, apareamiento imperfecto con el 3'UTR, sobre todo inhibe la traducción. siARN: deriva de ARN doble cadena largo (virus, transposones), apareamiento perfecto, Argonauta corta el blanco; es una defensa. En S. pombe, siARN y RITS inducen heterocromatina."
     ],
     [
       "¿Qué es el splicing alternativo?",
-      "Inclusión u omisión de exones de un mismo pre-ARNm según tejido: genera isoformas. Es el principal control del procesamiento."
+      "Inclusión u omisión de exones de un mismo pre-ARNm según tejido: genera isoformas. Es el mecanismo más común para obtener proteínas distintas de un mismo gen."
     ],
     [
       "Edición del ARNm de ApoB",
-      "En el intestino, la desaminación C→U crea un stop prematuro: ApoB-48. El hígado produce ApoB-100, con dominio de unión al receptor de LDL."
+      "En el intestino, la desaminación C→U convierte el codón CAA (Gln) en UAA (stop): ApoB-48. El hígado produce ApoB-100, con dominio de unión al receptor de LDL."
     ],
     [
       "Traducción por IRES",
-      "Sitio interno de entrada al ribosoma, independiente de la caperuza; lo usan virus y la célula en apoptosis."
+      "Sitio interno de entrada al ribosoma, independiente de la caperuza; lo usan virus y la célula en apoptosis. (dado en el teórico; no está en el Lodish)"
     ],
     [
       "Poliadenilación citoplasmática",
-      "En ovocitos, los ARNm maternos con cola corta se guardan inactivos; tras la fecundación CPEB promueve el alargamiento de la cola y se traducen."
+      "En ovocitos, ARNm con cola corta (20–40 A) quedan inactivos: CPEB unida al CPE se asocia con Maskin, que bloquea eIF4E. En la maduración del ovocito (progesterona en Xenopus) se fosforila CPEB, se libera Maskin, se alarga la cola y se traducen."
     ]
   ],
   "quiz": [
@@ -145,7 +145,7 @@
         "Se expresa solo si hay triptofano"
       ],
       1,
-      "La alolactosa inactiva el represor, pero con glucosa el AMPc es bajo y CAP no activa."
+      "La lactosa despega al represor, pero con glucosa el AMPc es bajo y CAP no activa: transcripción baja (Lodish, Fig. 7-3)."
     ],
     [
       "En el operón trp, con triptofano alto:",
@@ -189,18 +189,18 @@
         "Represor"
       ],
       1,
-      "El mecanismo directo es el reclutamiento de factores generales, Mediador y Pol II."
+      "Ej.: GCN4 recluta el complejo SAGA (HAT GCN5). El mecanismo directo es el reclutamiento de factores generales, Mediador y Pol II."
     ],
     [
       "La proteína HP1 reconoce:",
       [
         "H3K4 metilada",
-        "H3K9 trimetilada",
+        "H3K9 di- o trimetilada",
         "Histonas acetiladas",
         "ADN no metilado"
       ],
       1,
-      "Al unirse a H3K9me3 se oligomeriza y extiende la heterocromatina."
+      "Se une por su cromodominio, se oligomeriza y extiende la heterocromatina hasta un elemento límite."
     ],
     [
       "¿Qué enzima procesa el pri-miARN en el núcleo?",
@@ -233,7 +233,7 @@
         "ARNt iniciador"
       ],
       1,
-      "Xist es un lncRNA que recubre el X inactivo y recluta modificadores de la cromatina."
+      "Xist es un lncRNA que recubre el X inactivo y recluta Polycomb PRC2."
     ],
     [
       "La ApoB-48 intestinal se produce por:",
@@ -255,7 +255,7 @@
         "Es la vía normal de todos los ARNm"
       ],
       1,
-      "El ribosoma entra por un sitio interno del ARNm."
+      "El ribosoma entra por un sitio interno del ARNm. (dado en el teórico; no está en el Lodish)"
     ],
     [
       "La metilación de mantenimiento del ADN:",
@@ -266,7 +266,7 @@
         "Ocurre en el ARN"
       ],
       1,
-      "Así el patrón de metilación se hereda: es base de la herencia epigenética."
+      "La hace DNMT1; así el patrón de metilación se hereda: es base de la herencia epigenética."
     ]
   ]
 }
