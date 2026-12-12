@@ -186,6 +186,8 @@ section.v.on{animation:fadeup .35s ease}
 .step.done .st-t{text-decoration:line-through;color:var(--mute)}
 .step .st-t{font-weight:700}.step .st-d{font-size:14px;color:var(--mute)}
 .step .btn{min-height:40px;padding:6px 14px;font-size:15px}
+.step .st-a{display:flex;flex-direction:column;align-items:flex-end;gap:6px;min-width:0}.step .st-a .row{flex-wrap:wrap;margin-top:0!important}
+@media(max-width:640px){.step{grid-template-columns:auto minmax(0,1fr)}.step .st-a{grid-column:1/-1;align-items:stretch}.step .st-a .row{justify-content:flex-start!important}}
 .day-tag{display:inline-block;background:var(--grad-e);color:#fff;font-weight:700;font-size:13px;border-radius:99px;padding:3px 12px;margin-bottom:8px}
 .week{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin-top:14px}
 .wd{border-radius:16px;padding:12px 8px;text-align:center;background:var(--card2);border:1px solid var(--line);font-size:13px}
@@ -624,7 +626,7 @@ function renderHoy(){const t=today();const di=Math.max(0,Math.min(6,Math.round((
  const done=st.filter(Boolean).length;
  $('#todayCard').innerHTML=`<div class="row" style="justify-content:space-between"><span class="day-tag">Plan de hoy</span><span class="small mute">${done}/4 pasos</span></div>
   <h3>${p?p[1].length?p[1].map(i=>esc(SHORT[i])).join(' · '):'Día de simulacro':'Repaso libre'}</h3>${p&&p[2]?`<p class="mute small" style="margin:6px 0 0">${esc(p[2])}</p>`:''}
-  <ul class="steps-today">${STEPS.map((s,i)=>`<li class="step ${st[i]?'done':''}"><button class="chk" data-step="${i}" aria-pressed="${!!st[i]}" aria-label="Marcar paso ${i+1}">✓</button><div><div class="st-t">${s[0]} ${esc(s[1])}</div><div class="st-d">${esc(s[2])}</div></div>${s[3]==='@POD'?podBtns(p)+estBtns(p,'podcast','🔊 Leído en la app: '):s[3]==='@EST'?estBtns(p,'tarjetas','📚 ')+'<a class="btn" href="#tarjetas">Banco</a>':s[3]}</li>`).join('')}</ul>`;
+  <ul class="steps-today">${STEPS.map((s,i)=>`<li class="step ${st[i]?'done':''}"><button class="chk" data-step="${i}" aria-pressed="${!!st[i]}" aria-label="Marcar paso ${i+1}">✓</button><div><div class="st-t">${s[0]} ${esc(s[1])}</div><div class="st-d">${esc(s[2])}</div></div><div class="st-a">${s[3]==='@POD'?podBtns(p)+estBtns(p,'podcast','🔊 Leído en la app: '):s[3]==='@EST'?estBtns(p,'tarjetas','📚 ')+'<a class="btn" href="#tarjetas">Banco</a>':s[3]}</div></li>`).join('')}</ul>`;
  $('#plan').innerHTML=PLAN.map(x=>{const d=new Date(2026,11,x[0]);const isT=d.getTime()===t.getTime(),past=d<t;const g=x[1].reduce((a,ti)=>{const r=topicProg(ti);a.n+=r.n;a.ok+=r.ok;return a},{n:0,ok:0});
   return `<div class="wd ${isT?'today':''} ${past?'past':''}" title="${esc(x[1].length?x[1].map(i=>SHORT[i]).join(', '):'Simulacro completo')}"><span>${esc(d.toLocaleDateString('es-AR',{weekday:'short'}))}</span><b>${x[0]}</b><div class="tps">${x[1].length?x[1].length+' temas':'Simulacro'}</div>${x[1].length?`<div class="mini"><i style="width:${g.n?g.ok/g.n*100:0}%"></i></div>`:''}</div>`}).join('')+`<div class="wd" style="background:var(--grad-e);color:#fff;border:0"><span>mié</span><b>16</b><div class="tps" style="color:#fff">¡FINAL! 🎓</div></div>`;
  const nx=PLAN.find(x=>new Date(2026,11,x[0])>t);$('#nextDay').innerHTML=nx?`<b>Mañana${new Date(2026,11,nx[0]).getTime()-t.getTime()>864e5?' ('+nx[0]+'/12)':''}:</b> ${esc(nx[1].length?nx[1].map(i=>SHORT[i]).join(' · '):'simulacro completo: mesa a la mañana, escrito a la tarde')}`:'<b>¡Mañana es el final!</b> Repasá lo rojo y dormí temprano.'}
